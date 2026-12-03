@@ -4,25 +4,31 @@ description: "Firma PDF en tu Mac en segundos: dibuja tu firma una vez y colóca
 url: https://sheafai.app/es/firmar-pdf-mac
 ---
 
-Herramienta PDF para Mac
-
 # Firmar un PDF en Mac, sin impresora.
 
 Contratos de alquiler, presupuestos, formularios: dibuja tu firma una vez y ponla exactamente donde va.
 
-[Descargar para Mac](https://apps.apple.com/app/id6830258390)
+[Descargar para Mac](https://sheafai.app/download)
 
-**Prueba gratis de 7 días** · después una sola compra, sin suscripción · macOS 14+
+**Prueba gratis de 7 días** · después 14,99 US$ al año · macOS 14+
 
-**En resumen:** Para firmar un PDF en Mac, arrástralo, haz una pausa y elige Firmar en Sheaf; luego arrastra tu firma guardada a la página. Se guarda solo en tu Mac y Sheaf crea una copia firmada nueva.Actualizado el 13 de noviembre de 2026
+**En resumen:** Para firmar un PDF en Mac, arrástralo, haz una pausa y elige Firmar en Sheaf; luego arrastra tu firma guardada a la página. Se guarda solo en tu Mac y Sheaf crea una copia firmada nueva. Actualizado el 13 de noviembre de 2026
 
-**Se queda en tu Mac**Sin subir nada, funciona sin conexión
+Se queda en tu Mac
 
-**Sin cuenta**Nada que registrar
+Sin subir nada, funciona sin conexión
 
-**Originales intactos**Cada resultado es un archivo nuevo
+Sin cuenta
 
-**Pago único**Sin suscripción
+Nada que registrar
+
+Originales intactos
+
+Cada resultado es un archivo nuevo
+
+Precio anual bajo
+
+Cancela cuando quieras
 
 Cómo funciona
 
@@ -30,15 +36,15 @@ Cómo funciona
 
 Sin abrir apps ni buscar ventanas. Ocurre donde ya está el archivo.
 
-1. **Arrastra**
+1. 01**Arrastra**
 
 Empieza a arrastrar el archivo desde el Finder, Mail o el escritorio.
 
-2. **Haz una pausa**
+2. 02**Haz una pausa**
 
 Quédate quieto un momento: las acciones se abren en círculo alrededor del puntero.
 
-3. **Suelta sobre Firmar**
+3. 03**Suelta sobre Firmar**
 
 Coloca tu firma donde va: primera, última o todas las páginas.
 
@@ -80,6 +86,8 @@ En muchos países una firma electrónica simple vale para acuerdos cotidianos. P
 
 La app está totalmente en español.
 
+Preguntas
+
 ## Preguntas
 
 ¿Dónde se guarda mi firma?
@@ -96,7 +104,8 @@ Sí. Arrástralos juntos y elige Firmar; la firma va al mismo sitio en cada uno.
 
 ## Tu próximo PDF tarda un segundo.
 
-Arrastra, haz una pausa, suelta. Gratis 7 días y después tuya con una sola compra. Incluye En familia.
-[Descargar para Mac](https://apps.apple.com/app/id6830258390)
+Arrastra, haz una pausa, suelta. Gratis 7 días y después 14,99 US$ al año en el lanzamiento para un Mac (34,99 US$ para hasta 3 Mac).
 
-Mac App Store · macOS 14 o posterior · Apple Silicon e Intel
+[Descargar para Mac](https://sheafai.app/download)
+
+Descarga en sheafai.app · macOS 14 o posterior · Apple Silicon e Intel

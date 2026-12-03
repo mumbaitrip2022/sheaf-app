@@ -8,9 +8,7 @@ url: https://sheafai.app/pdf-size-limits-government-portals
 
 Tax and immigration portals reject files over their limit, often after you've filled in the whole form. Here are the limits for the most-used portals, and how to get under them.
 
-**In short:** Common per-file limits are 15 MB for the IRS Documentation Upload Tool, 12 MB for USCIS, 6 MB for the ATO's online services, 5 MB for India's Income Tax and GST portals and 5 MB for myGov Child Support. To get a PDF under a limit on a Mac, drag it onto Sheaf and choose Compress › Fit, which compresses until the file is under the size and keeps text sharp.
-
-Updated 9 November 2026
+**In short:** Common per-file limits are 15 MB for the IRS Documentation Upload Tool, 12 MB for USCIS, 6 MB for the ATO's online services, 5 MB for India's Income Tax and GST portals and 5 MB for myGov Child Support. To get a PDF under a limit on a Mac, drag it onto Sheaf and choose Compress › Fit, which compresses until the file is under the size and keeps text sharp. Updated 9 November 2026
 
 ## Limits by portal
 
@@ -37,24 +35,30 @@ Checked 9 November 2026. Portals change their limits; the upload page always has
 
 Sheaf sets the default size from your country: 10 MB in the US, 5 MB in India and Australia. Change it in Settings › Upload limit.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
-
-Free 7-day trial · then one purchase, no subscription
+Questions
 
 ## Questions
 
-### What is the IRS upload file size limit?
+What is the IRS upload file size limit?
 
 The IRS Documentation Upload Tool accepts JPEG, PNG and PDF files up to 15 MB each.
 
-### What is the USCIS file size limit?
+What is the USCIS file size limit?
 
 USCIS online filing accepts files up to 12 MB each for most forms. Check the form's upload page.
 
-### What is the ATO attachment size limit?
+What is the ATO attachment size limit?
 
 ATO online services for business and agents accept up to 6 attachments per message, each up to 6 MB.
 
-### How do I reduce a PDF to 5 MB on a Mac?
+How do I reduce a PDF to 5 MB on a Mac?
 
 Drag it onto Sheaf and choose Compress › Fit 5 MB. If it can't get that small without hurting quality, Split makes parts under the limit.
+
+## Try it on your Mac.
+
+Free for 7 days, every tool unlocked. No account.
+
+[Download for Mac](https://sheafai.app/download)
+
+Free 7-day trial · then US$14.99 a year · [Pricing](https://sheafai.app/pricing)

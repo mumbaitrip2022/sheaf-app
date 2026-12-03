@@ -4,25 +4,31 @@ description: "Split a PDF into single pages, page ranges or email-sized parts on
 url: https://sheafai.app/split-pdf-mac
 ---
 
-PDF tool for Mac
-
 # Split a PDF on Mac any way you need.
 
 Pull out pages 3–7, save every page on its own, or cut a huge scan into parts small enough to email.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** To split a PDF on a Mac, drag it, pause and choose Split in Sheaf, then pick every page, a page range, or email-sized parts. New files appear next to the original. In Preview you can drag thumbnails to the desktop or print a page range to PDF.Updated 13 November 2026
+**In short:** To split a PDF on a Mac, drag it, pause and choose Split in Sheaf, then pick every page, a page range, or email-sized parts. New files appear next to the original. In Preview you can drag thumbnails to the desktop or print a page range to PDF. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 How it works
 
@@ -30,15 +36,15 @@ How it works
 
 No app to open, no window to find. It happens where the file already is.
 
-1. **Drag**
+1. 01**Drag**
 
 Start dragging the file from Finder, Mail, Photos or your desktop.
 
-2. **Pause**
+2. 02**Pause**
 
 Hold still for a moment. Sheaf’s actions open in a circle around your cursor.
 
-3. **Let go on Split**
+3. 03**Let go on Split**
 
 Choose single pages, a range like 3–7, or parts under your email size limit.
 
@@ -70,6 +76,16 @@ Drag the file, pause, let go.
 - Email-sized parts in one step
 - Original stays untouched
 
+**Sheaf for Mac**
+
+Every PDF tool, right where you drag the file.
+
+- Works offline
+- Originals never changed
+- Undo any result
+- Low yearly price, cancel anytime
+[Download for Mac](https://sheafai.app/download)
+
 ## Three ways to split
 
 - **Every page**: one PDF per page, numbered in order.
@@ -84,15 +100,7 @@ If a file is just a little too big, [compress it](https://sheafai.app/compress-p
 
 To delete a few pages and keep the rest as one file, use [Organize](https://sheafai.app/organize-pdf-pages-mac): select the pages and delete them, then save.
 
-**Sheaf for Mac**
-
-Every PDF tool, right where you drag the file.
-
-- Works offline
-- Originals never changed
-- Undo any result
-- One purchase, no subscription
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Questions
 
 ## Questions
 
@@ -112,29 +120,30 @@ Keep going
 
 ## Related tools and guides
 
-[**Compress PDF**
+[01**Compress PDF**
 
 Shrink scans and decks, keep text sharp.
-](https://sheafai.app/compress-pdf-mac)[**Reorder & delete pages**
+](https://sheafai.app/compress-pdf-mac)[02**Reorder & delete pages**
 
 Across several PDFs, then save one.
-](https://sheafai.app/organize-pdf-pages-mac)[**Merge PDFs**
+](https://sheafai.app/organize-pdf-pages-mac)[03**Merge PDFs**
 
 PDFs and images into one file, with bookmarks.
-](https://sheafai.app/merge-pdf-mac)[**PDF too big to email?**
+](https://sheafai.app/merge-pdf-mac)[04**PDF too big to email?**
 
 Get under 25 MB, or split into parts.
-](https://sheafai.app/compress-pdf-for-email-mac)[**PDF to JPG**
+](https://sheafai.app/compress-pdf-for-email-mac)[05**PDF to JPG**
 
 Every page as a JPEG or PNG.
-](https://sheafai.app/pdf-to-jpg-mac)[**Best PDF apps for Mac**
+](https://sheafai.app/pdf-to-jpg-mac)[06**Best PDF apps for Mac**
 
 Eight apps compared, with prices.
 ](https://sheafai.app/best-pdf-apps-for-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

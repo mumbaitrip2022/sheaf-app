@@ -4,25 +4,31 @@ description: "Save every page of a PDF as a JPEG or PNG image on your Mac in one
 url: https://sheafai.app/pdf-to-jpg-mac
 ---
 
-PDF tool for Mac
-
 # PDF to JPG on Mac, every page at once.
 
 For slides on social media, a page in a presentation, or a site that only accepts images. Get all pages as pictures in one go.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** To convert a PDF to JPG on a Mac, drag it, pause and choose Convert › JPEG (or PNG) in Sheaf. Every page is saved as an image named “Page 1”, “Page 2” and so on. Preview exports only the page you’re viewing.Updated 13 November 2026
+**In short:** To convert a PDF to JPG on a Mac, drag it, pause and choose Convert › JPEG (or PNG) in Sheaf. Every page is saved as an image named “Page 1”, “Page 2” and so on. Preview exports only the page you’re viewing. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 How it works
 
@@ -30,15 +36,15 @@ How it works
 
 No app to open, no window to find. It happens where the file already is.
 
-1. **Drag**
+1. 01**Drag**
 
 Start dragging the file from Finder, Mail, Photos or your desktop.
 
-2. **Pause**
+2. 02**Pause**
 
 Hold still for a moment. Sheaf’s actions open in a circle around your cursor.
 
-3. **Choose Convert › JPEG or PNG**
+3. 03**Choose Convert › JPEG or PNG**
 
 A folder of images appears, one per page, in order.
 
@@ -70,6 +76,16 @@ Drag the file, pause, let go.
 - JPEG for photos, PNG for crisp text
 - Named in page order
 
+**Sheaf for Mac**
+
+Every PDF tool, right where you drag the file.
+
+- Works offline
+- Originals never changed
+- Undo any result
+- Low yearly price, cancel anytime
+[Download for Mac](https://sheafai.app/download)
+
 ## JPEG or PNG?
 
 **JPEG** files are smaller and fine for photos and slides. **PNG** keeps text and line drawings perfectly crisp, at a bigger size. If a site asks for “an image of your document”, JPEG is usually what it wants.
@@ -78,15 +94,7 @@ Drag the file, pause, let go.
 
 Have photos or scans you want as one PDF? That’s the reverse: [JPG to PDF](https://sheafai.app/jpg-to-pdf-mac).
 
-**Sheaf for Mac**
-
-Every PDF tool, right where you drag the file.
-
-- Works offline
-- Originals never changed
-- Undo any result
-- One purchase, no subscription
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Questions
 
 ## Questions
 
@@ -106,29 +114,30 @@ Keep going
 
 ## Related tools and guides
 
-[**JPG to PDF**
+[01**JPG to PDF**
 
 Photos and scans into one PDF.
-](https://sheafai.app/jpg-to-pdf-mac)[**HEIC to JPG**
+](https://sheafai.app/jpg-to-pdf-mac)[02**HEIC to JPG**
 
 iPhone photos that open everywhere.
-](https://sheafai.app/heic-to-jpg-mac)[**Split PDF**
+](https://sheafai.app/heic-to-jpg-mac)[03**Split PDF**
 
 By page, by range or by size.
-](https://sheafai.app/split-pdf-mac)[**Compress PDF**
+](https://sheafai.app/split-pdf-mac)[04**Compress PDF**
 
 Shrink scans and decks, keep text sharp.
-](https://sheafai.app/compress-pdf-mac)[**PDF to Word**
+](https://sheafai.app/compress-pdf-mac)[05**PDF to Word**
 
 Get the text into an editable .docx.
-](https://sheafai.app/pdf-to-word-mac)[**Merge PDFs**
+](https://sheafai.app/pdf-to-word-mac)[06**Merge PDFs**
 
 PDFs and images into one file, with bookmarks.
 ](https://sheafai.app/merge-pdf-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

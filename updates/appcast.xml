@@ -1,0 +1,16 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Sheaf</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Wed, 18 Nov 2026 14:29:23 +0530</pubDate>
+            <link>https://sheafai.app/changelog</link>
+            <sparkle:version>202611181355</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!DOCTYPE html><meta charset='utf-8'><style>body{font:13px -apple-system;margin:12px}</style><h3>1.0.0 — 18 November 2026</h3><ul><li>Compress, merge, split, organize, sign, redact, OCR, rotate, protect and convert PDFs, right where you drag them.</li><li>Convert Word, RTF, text, Markdown, web pages, Pages, Keynote and Numbers files to PDF; PDFs to images, text or Word.</li><li>Images: convert (HEIC, PNG, WebP, AVIF…), resize and compress.</li><li>Legal and business tools: Bates and page numbers, watermarks, remove hidden data, court-ready PDFs, fill forms, bank statements to Excel, unlock statements, certified true copies.</li><li>Finder shortcut (⌃⌥S), Services menu, watched folders and Shortcuts actions.</li><li>Automatic updates.</li></ul>]]></description>
+            <enclosure url="https://sheafai.app/download/Sheaf-1.0.0.dmg" length="6637432" type="application/octet-stream" sparkle:edSignature="vIw5ls5qZY/SrsWqS4YGNocrmEDOCdAPtmv1b+ic1S/ioErouyB963Nc++Uq7QEU9v06AAbD2PmfcRJmPEtoDw=="/>
+        </item>
+    </channel>
+</rss>

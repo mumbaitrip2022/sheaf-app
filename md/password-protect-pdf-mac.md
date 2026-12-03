@@ -4,25 +4,31 @@ description: "Add a password to a PDF on your Mac so only people you tell can op
 url: https://sheafai.app/password-protect-pdf-mac
 ---
 
-PDF tool for Mac
-
 # Password-protect a PDF before you send it.
 
 Payslips, tax returns, ID scans and contracts shouldn’t sit unprotected in someone’s inbox. Lock them with a password in seconds.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** To password-protect a PDF on a Mac, drag it, pause and choose Protect in Sheaf, then type a password. Sheaf saves an encrypted copy that asks for the password to open. Preview can also encrypt when you export a PDF.Updated 13 November 2026
+**In short:** To password-protect a PDF on a Mac, drag it, pause and choose Protect in Sheaf, then type a password. Sheaf saves an encrypted copy that asks for the password to open. Preview can also encrypt when you export a PDF. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 How it works
 
@@ -30,15 +36,15 @@ How it works
 
 No app to open, no window to find. It happens where the file already is.
 
-1. **Drag**
+1. 01**Drag**
 
 Start dragging the file from Finder, Mail, Photos or your desktop.
 
-2. **Pause**
+2. 02**Pause**
 
 Hold still for a moment. Sheaf’s actions open in a circle around your cursor.
 
-3. **Choose More › Protect**
+3. 03**Choose More › Protect**
 
 Type a password. An encrypted copy appears next to the original.
 
@@ -70,6 +76,16 @@ Drag the file, pause, let go.
 - Asks for the password to open
 - Nothing uploaded
 
+**Sheaf for Mac**
+
+Every PDF tool, right where you drag the file.
+
+- Works offline
+- Originals never changed
+- Undo any result
+- Low yearly price, cancel anytime
+[Download for Mac](https://sheafai.app/download)
+
 ## Send the password separately
 
 A password is only as safe as how you share it. Send the PDF by email and the password by text message or a call, never in the same email.
@@ -82,15 +98,7 @@ Use something the receiver can type easily but others can’t guess: three rando
 
 Got a statement or payslip locked with your details? See [how to open a password-protected PDF](https://sheafai.app/unlock-password-protected-pdf-mac).
 
-**Sheaf for Mac**
-
-Every PDF tool, right where you drag the file.
-
-- Works offline
-- Originals never changed
-- Undo any result
-- One purchase, no subscription
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Questions
 
 ## Questions
 
@@ -110,29 +118,30 @@ Keep going
 
 ## Related tools and guides
 
-[**Unlock a PDF**
+[01**Unlock a PDF**
 
 Open statements and payslips you’re allowed to.
-](https://sheafai.app/unlock-password-protected-pdf-mac)[**Redact PDF**
+](https://sheafai.app/unlock-password-protected-pdf-mac)[02**Redact PDF**
 
 Removes the text, not just covers it.
-](https://sheafai.app/redact-pdf-mac)[**Remove PDF metadata**
+](https://sheafai.app/redact-pdf-mac)[03**Remove PDF metadata**
 
 Author, history, comments, hidden layers.
-](https://sheafai.app/remove-pdf-metadata-mac)[**Sign PDF**
+](https://sheafai.app/remove-pdf-metadata-mac)[04**Sign PDF**
 
 Draw once, place it anywhere.
-](https://sheafai.app/sign-pdf-mac)[**For HR & payroll**
+](https://sheafai.app/sign-pdf-mac)[05**For HR & payroll**
 
 Payslips, IDs and forms.
-](https://sheafai.app/pdf-tools-for-hr-payroll-mac)[**For job seekers**
+](https://sheafai.app/pdf-tools-for-hr-payroll-mac)[06**For job seekers**
 
 Résumés, applications, offer letters.
 ](https://sheafai.app/pdf-tools-for-job-seekers-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

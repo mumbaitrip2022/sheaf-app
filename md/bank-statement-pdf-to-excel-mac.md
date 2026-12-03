@@ -8,9 +8,7 @@ url: https://sheafai.app/bank-statement-pdf-to-excel-mac
 
 Copying a statement into a spreadsheet by hand is slow, and online converters upload your financial records. Here's how to do it on your Mac, with a check that every row is right.
 
-**In short:** To convert a bank statement PDF to Excel on a Mac, drag the PDF onto Sheaf and choose Excel. Sheaf reads each transaction into date, details, debit, credit and balance columns, checks each row against the running balance, highlights any row that doesn't add up, and saves an .xlsx or CSV file. It works offline, with scanned and password-protected statements.
-
-Updated 9 November 2026
+**In short:** To convert a bank statement PDF to Excel on a Mac, drag the PDF onto Sheaf and choose Excel. Sheaf reads each transaction into date, details, debit, credit and balance columns, checks each row against the running balance, highlights any row that doesn't add up, and saves an .xlsx or CSV file. It works offline, with scanned and password-protected statements. Updated 9 November 2026
 
 ## Steps
 
@@ -40,24 +38,30 @@ Bank names are examples of common layouts; Sheaf isn't affiliated with any bank.
 
 Many banks send statements locked with a password made from your name, date of birth or customer ID. Save those details once and Sheaf opens them for you. See [how to unlock a password-protected PDF](https://sheafai.app/unlock-password-protected-pdf-mac).
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
-
-Free 7-day trial · then one purchase, no subscription
+Questions
 
 ## Questions
 
-### Can I convert a bank statement PDF to Excel without uploading it?
+Can I convert a bank statement PDF to Excel without uploading it?
 
 Yes. Sheaf converts it on your Mac. Nothing is uploaded.
 
-### Does it work with scanned bank statements?
+Does it work with scanned bank statements?
 
 Yes. Sheaf reads the scanned page on the Mac and checks each row against the balance, so misread rows are highlighted.
 
-### Can I convert several statements into one spreadsheet?
+Can I convert several statements into one spreadsheet?
 
 Yes. Drag them together; Sheaf makes one sheet per statement and an All statements sheet.
 
-### Can I get CSV instead of Excel?
+Can I get CSV instead of Excel?
 
 Yes. Choose Save as CSV. Dates are saved as YYYY-MM-DD.
+
+## Try it on your Mac.
+
+Free for 7 days, every tool unlocked. No account.
+
+[Download for Mac](https://sheafai.app/download)
+
+Free 7-day trial · then US$14.99 a year · [Pricing](https://sheafai.app/pricing)

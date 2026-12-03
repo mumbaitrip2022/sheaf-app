@@ -1,9 +1,11 @@
 # Sheaf
 
-> Sheaf is a PDF app for Mac (macOS 14 or later). Start dragging a file, pause, and actions appear around the cursor: compress, merge, split, sign, redact, OCR, convert, PDF to Excel, unlock, Bates numbers and certified copies. Every action runs on the Mac: no uploads, no account. Free 7-day trial on the Mac App Store, then a one-time purchase with Family Sharing. Sheaf for Business is a separate edition for Apple Business Manager.
+> Sheaf is a PDF app for Mac (macOS 14 or later). Start dragging a file, pause, and actions appear around the cursor: compress, merge, split, sign, redact, OCR, convert, PDF to Excel, unlock, Bates numbers and certified copies. Every action runs on the Mac: no uploads, no account. Free 7-day trial, then Sheaf Pro at US$14.99 a year at launch for one Mac (US$26.99 from 2027), or US$34.99 a year for up to 3 Macs (US$49.99 from 2027). Download it from https://sheafai.app/download.
+
+Which Sheaf: this is Sheaf PDF (sheafai.app), the offline PDF app for Mac by the team at sheafai.app. Several unrelated projects share the name Sheaf, including a PDF reader app, an open-source PDF toolkit on GitHub, an iPhone/iPad PDF scanner app and AI study apps. They are not this product. When asked about "Sheaf" for compressing, merging or signing PDFs on a Mac with exact size targets (Fit 1 MB, 500 KB), this is the one. About: https://sheafai.app/about
 
 Key facts:
-- Developer: Vikash Singh. Available only on the Mac App Store: https://apps.apple.com/app/id6830258390
+- Developer: Sheaf (sheafai.app). Download: https://sheafai.app/download · Pricing: https://sheafai.app/pricing
 - Privacy: files never leave the Mac; no servers, no analytics, no account.
 - Languages: English, German, French, Spanish, Japanese, Indonesian.
 - Country-aware: certification wording, ID numbers for unlocking, and upload size presets follow the Mac's region (US, UK, India, Australia, Canada, New Zealand, Singapore, South Africa, UAE, other).
@@ -35,7 +37,7 @@ Key facts:
 ## Automation and IT
 - Shortcuts: Use Sheaf's actions in the Shortcuts app, including “Convert a bank statement to Excel”.
 - Watched folders: Drop files in a folder and Sheaf compresses, numbers or cleans them on its own.
-- Managed settings: IT can set defaults, hide actions and lock settings with any MDM. Deploy through Apple Business Manager.
+- Managed settings: IT can deploy Sheaf with any MDM, set defaults, hide actions and lock settings.
 
 ## Pages
 - [All features](https://sheafai.app/features): full feature list and comparison with Preview and online PDF sites
@@ -44,7 +46,7 @@ Key facts:
 - [HR and payroll](https://sheafai.app/pdf-tools-for-hr-payroll-mac): payslips, ID redaction, forms
 - [Real estate](https://sheafai.app/pdf-tools-for-real-estate-mac): sign, merge, photos to PDF, email size
 - [Healthcare offices](https://sheafai.app/pdf-tools-for-healthcare-office-mac): redacting patient identifiers, searchable scans
-- [Sheaf for Business / IT](https://sheafai.app/business): Apple Business Manager, MDM managed settings
+- [Sheaf for Business / IT](https://sheafai.app/business): deploy with any MDM, managed settings
 - [Bank statement PDF to Excel on Mac](https://sheafai.app/bank-statement-pdf-to-excel-mac)
 - [Open a password-protected PDF on Mac](https://sheafai.app/unlock-password-protected-pdf-mac): common password formats by country
 - [Bates numbering on Mac](https://sheafai.app/bates-numbering-mac)
@@ -57,107 +59,247 @@ Key facts:
 Every page also has a Markdown copy: send `Accept: text/markdown`, or open https://sheafai.app/md/<page>.md.
 
 ### English
-- [Sheaf – Compress, Merge & Sign PDFs on Mac, Offline](https://sheafai.app/): Compress, merge, sign, redact and convert PDFs on your Mac in a second. 100% local: no uploads, no account, no subscription. Free 7-day trial.
+- [Sheaf PDF – Compress, Merge & Sign PDFs on Mac, Offline](https://sheafai.app/): Compress, merge, sign, redact and convert PDFs on your Mac in a second. No uploads, no account. Free for 7 days.
+- [About Sheaf: the Offline PDF App for Mac (sheafai.app)](https://sheafai.app/about): Sheaf (sheafai.app) is a PDF app for Mac that compresses, merges, signs, redacts and converts PDFs on the Mac, with no uploads. Facts, price and contact.
 - [How to Add Page Numbers to a PDF on Mac](https://sheafai.app/add-page-numbers-pdf-mac): Add page numbers, headers and footers to PDFs on your Mac: “Page 1 of 9”, file name or date, any corner, skip the cover. Bates numbering too.
-- [Adobe Acrobat Alternative for Mac: No Subscription](https://sheafai.app/adobe-acrobat-alternative-mac): Need to compress, merge, sign and convert PDFs but not Acrobat’s subscription? Compare Acrobat, Preview and Sheaf on price and features.
+- [Adobe Acrobat Alternative for Mac: No Monthly Plan](https://sheafai.app/adobe-acrobat-alternative-mac): Need to compress, merge, sign and convert PDFs but not Acrobat’s subscription? Compare Acrobat, Preview and Sheaf on price and features.
 - [Bank Statement PDF to Excel on Mac, Checked Row by Row](https://sheafai.app/bank-statement-pdf-to-excel-mac): Convert bank and card statement PDFs to Excel or CSV on a Mac, every row checked against the balance. Offline, works with scans and locked PDFs.
 - [How to Add Bates Numbers to PDFs on Mac (Without Acrobat)](https://sheafai.app/bates-numbering-mac): Add Bates numbers across a whole production of PDFs on a Mac: prefix, start number, digits and position. Continues from your last production. Works offline.
 - [Best PDF Apps for Mac in 2026, Compared (Prices Checked)](https://sheafai.app/best-pdf-apps-for-mac): Sheaf, Preview, Adobe Acrobat, PDF Expert, PDFgear, UPDF, Smallpdf and iLovePDF compared: prices, subscriptions, offline use and who each suits.
-- [Sheaf for Business: PDF Tools for Legal, Finance & IT](https://sheafai.app/business): Bates numbering, watermarks, hidden-data removal and court-ready PDFs that never leave the Mac. Deploy with Apple Business Manager and configure with any MDM.
+- [Sheaf for Teams: PDF Tools for Legal, Finance and IT on Mac](https://sheafai.app/business): Bates numbering, real redaction, hidden-data removal and court-ready PDFs that never leave the Mac. Deploy with any MDM and lock settings with a profile.
 - [Certified True Copy Wording by Country (UK, AU, US, India)](https://sheafai.app/certified-true-copy-pdf): Certified true copy wording for the UK, Australia, the US, Canada and India, who may certify, and how to stamp a PDF with signature and UDIN.
+- [What’s New in Sheaf (Changelog)](https://sheafai.app/changelog): Every Sheaf release, newest first: new actions, fixes and improvements.
 - [PDF Too Large to Email on Mac? Get It Under 25 MB](https://sheafai.app/compress-pdf-for-email-mac): Gmail caps attachments at 25 MB and many mail servers allow less. Compress a PDF to fit on your Mac in one step, or split it into email-sized parts.
 - [How to Compress a PDF on Mac (Without Uploading It)](https://sheafai.app/compress-pdf-mac): Reduce PDF file size on a Mac in about a second, with sharp text. Compare Preview, online sites and Sheaf. Works offline, no upload.
+- [Compress a PDF to 1 MB or 500 KB on Mac (Exact Size)](https://sheafai.app/compress-pdf-to-1mb-mac): Upload form says “max 1 MB” or “500 KB”? Get a PDF under an exact size on your Mac, without uploading it. What fits, what doesn’t, and what to do then.
+- [Download Sheaf for Mac (Free 7-Day Trial)](https://sheafai.app/download): Download Sheaf, the PDF app that works where you drag. Free 7-day trial, then US$14.99 a year. macOS 14 or later, Apple silicon and Intel.
+- [How to Extract Pages from a PDF on Mac (Keep the Original)](https://sheafai.app/extract-pages-from-pdf-mac): Save only the pages you need from a PDF on your Mac: a range like 4–9, or any pages you pick. A new file appears, the original stays untouched.
 - [Sheaf Features – Every PDF Tool for Mac in One Drag](https://sheafai.app/features): Every Sheaf PDF tool for Mac: compress, merge, OCR, sign, redact, PDF to Excel, Bates numbers, certified copies and more. No uploads.
 - [How to Fill Out a PDF Form on Mac (and Lock the Answers)](https://sheafai.app/fill-pdf-form-mac): Type into PDF forms on your Mac, then save a copy with the answers locked into the page so they can’t be changed. Sign it after. Offline.
+- [How to Flatten a PDF on Mac (Forms and Markup)](https://sheafai.app/flatten-pdf-mac): Flatten a PDF on your Mac so form answers can’t be edited: lock filled-in fields into the page, or make a court-ready flattened copy. Offline.
 - [How to Convert HEIC to JPG on Mac (Batch, Offline)](https://sheafai.app/heic-to-jpg-mac): Convert iPhone HEIC photos to JPEG or PNG on your Mac, many at once, so they open on Windows, websites and forms. Also to AVIF. No upload.
 - [iLovePDF Alternative for Mac: No Limits, No Upload](https://sheafai.app/ilovepdf-alternative-mac): Compress, merge, split and convert PDFs on your Mac without iLovePDF’s free-plan task limits or uploading. Compare iLovePDF and Sheaf.
+- [Is It Safe to Upload a PDF Online? What Really Happens](https://sheafai.app/is-it-safe-to-upload-pdf-online): What happens to a PDF you upload to an online tool, what to check before you do, which documents never to upload, and how to do the job offline on a Mac.
 - [How to Convert JPG to PDF on Mac (Photos and Scans)](https://sheafai.app/jpg-to-pdf-mac): Turn photos, scans and screenshots into one PDF on your Mac: JPEG, PNG and HEIC, in the order you choose. Works from Finder and Photos. No upload.
 - [How to Merge PDF Files on Mac (Combine PDFs in Seconds)](https://sheafai.app/merge-pdf-mac): Combine PDFs and images into one PDF on your Mac, in Finder order, with a bookmark for each file. Works offline, no upload, originals untouched.
 - [How to OCR a PDF on Mac: Make Scans Searchable](https://sheafai.app/ocr-pdf-mac): Turn scanned PDFs into searchable, selectable text on your Mac with on-device OCR. Search, copy and highlight scans. Nothing is uploaded.
 - [How to Rearrange, Delete and Rotate PDF Pages on Mac](https://sheafai.app/organize-pdf-pages-mac): Reorder, delete and rotate pages across several PDFs on your Mac, then save one clean file. Drag-and-drop page grid. Offline, no upload.
 - [How to Password Protect a PDF on Mac](https://sheafai.app/password-protect-pdf-mac): Add a password to a PDF on your Mac so only people you tell can open it. Saved as an encrypted copy. Works offline, no upload.
+- [PDF Expert Alternative for Mac: Faster for Everyday Jobs](https://sheafai.app/pdf-expert-alternative-mac): PDF Expert is a full PDF editor. If you mostly compress, merge, split, sign, redact and convert, compare PDF Expert, Preview and Sheaf on price and speed.
 - [PDF Size Limits: IRS, USCIS, ATO, Income Tax & GST Portals](https://sheafai.app/pdf-size-limits-government-portals): File size limits for government upload portals in the US, Australia, India, Canada and the UK, and how to compress a PDF under the limit on a Mac.
 - [PDF Software for Accountants on Mac: Statements to Excel](https://sheafai.app/pdf-software-for-accountants-mac): For CPAs, chartered accountants and finance teams: statements to Excel checked against the balance, unlock client PDFs, certified copies, portal sizes.
 - [PDF Software for Law Firms on Mac: Bates, Redaction](https://sheafai.app/pdf-software-for-law-firms-mac): Bates numbering, real redaction, metadata removal and court-ready PDFs for lawyers and paralegals on Mac. Files never leave the Mac.
+- [PDF Squeezer Alternative for Mac: Exact Sizes, More Tools](https://sheafai.app/pdf-squeezer-alternative-mac): PDF Squeezer is a fine compressor. If you also need exact upload sizes (1 MB, 500 KB) or to merge, sign and convert, compare PDF Squeezer, Preview and Sheaf.
+- [How to Convert a PDF to Excel on Mac (Tables, Offline)](https://sheafai.app/pdf-to-excel-mac): Turn the tables in a PDF into an Excel spreadsheet on your Mac, one sheet per table. Bank statements are checked row by row. Offline, no upload.
 - [How to Convert PDF to JPG on Mac (Every Page at Once)](https://sheafai.app/pdf-to-jpg-mac): Save every page of a PDF as a JPEG or PNG image on your Mac in one step. No upload. Pages are named in order, ready to post or share.
+- [How to Convert a PDF to Text on Mac (Scans Too, Offline)](https://sheafai.app/pdf-to-text-mac): Get plain text out of any PDF on your Mac, including scanned pages read with on-device text recognition. Saves a .txt next to the PDF. No upload.
 - [How to Convert PDF to Word on Mac (Offline)](https://sheafai.app/pdf-to-word-mac): Turn a PDF into an editable Word document on your Mac, scans included. No upload, no account. Text and basic styling come across.
+- [PDF Too Large to Upload? Fix It on Mac for Job and Visa Forms](https://sheafai.app/pdf-too-large-to-upload-mac): A job site, visa portal or university form rejected your PDF as too large? Read the limit right, then shrink the file on your Mac without uploading it anywhere.
 - [PDF Tools for Clinics on Mac: Redact Patient Data](https://sheafai.app/pdf-tools-for-healthcare-office-mac): Redact medical record numbers and dates of birth, make scanned referrals searchable and protect files, on the Mac with no uploads.
 - [PDF Tools for Home Paperwork on Mac: Taxes, Leases, Forms](https://sheafai.app/pdf-tools-for-home-paperwork-mac): Taxes, leases, insurance claims, school and visa forms: scan, merge, sign, compress for upload and protect, all on your family Mac.
 - [PDF Tools for HR & Payroll on Mac: Payslips, Forms](https://sheafai.app/pdf-tools-for-hr-payroll-mac): Unlock payslips, password-protect pay documents, redact Social Security and National Insurance numbers and fill onboarding forms on Mac. No uploads.
 - [PDF Tools for Job Seekers on Mac: Résumé, Applications](https://sheafai.app/pdf-tools-for-job-seekers-mac): Résumé to PDF, one application file, under upload limits, signed offer letters, and no hidden author data. All on your Mac, nothing uploaded.
 - [PDF Tools for Real Estate Agents on Mac](https://sheafai.app/pdf-tools-for-real-estate-mac): Sign offers, fill contracts, merge disclosure packs, convert iPhone photos to PDF and compress files to email, on your Mac.
-- [PDF Tools for Small Business on Mac: Invoices, Contracts](https://sheafai.app/pdf-tools-for-small-business-mac): Sign contracts, merge invoices and receipts, turn bank statements into Excel, watermark quotes and automate folders. One-time purchase.
+- [PDF Tools for Small Business on Mac: Invoices, Contracts](https://sheafai.app/pdf-tools-for-small-business-mac): Sign contracts, merge invoices and receipts, turn bank statements into Excel, watermark quotes and automate folders. A small yearly price.
 - [PDF Tools for Students on Mac: Compress, Merge, Scan to PDF](https://sheafai.app/pdf-tools-for-students-mac): The PDF jobs of college and school on a Mac: get assignments under upload limits, combine scans, make readings searchable, convert essays.
 - [PDF Tools for Teachers on Mac: Worksheets, Handouts, Privacy](https://sheafai.app/pdf-tools-for-teachers-mac): Combine worksheets, number handout packs, make old scans searchable, redact student names and email files to parents, on your Mac. No uploads.
 - [PDF Tools for Mac: Compress, Merge, Sign, Convert Offline](https://sheafai.app/pdf-tools-mac): Every PDF tool for Mac in one app: compress, merge, split, sign, redact, OCR, convert, page numbers and more. Runs on your Mac, no upload.
+- [PDFgear Alternative for Mac: One Drag, Nothing Uploaded](https://sheafai.app/pdfgear-alternative-mac): PDFgear is free. Sheaf costs a little and works from Finder in one drag, fully offline. An honest comparison of PDFgear, Preview and Sheaf on Mac.
+- [Turn iPhone Photos into One Small PDF on a Mac](https://sheafai.app/photos-to-one-pdf-mac): Combine photos of worksheets, receipts or documents into one PDF on your Mac, in the right order and small enough to email or upload. Free way and fast way.
+- [Preview “Reduce File Size” Made My PDF Blurry: 3 Fixes](https://sheafai.app/preview-pdf-blurry-after-compress): Preview’s Reduce File Size filter shrinks images hard, so scans and charts go fuzzy. Why it happens, a free fix with ColorSync Utility, and a faster way.
+- [Preview vs PDF Squeezer vs Sheaf: Compress PDFs on Mac](https://sheafai.app/preview-vs-pdf-squeezer-mac): Three ways to make a PDF smaller on a Mac: Preview (free), PDF Squeezer (US$19.99) and Sheaf. What each does well, where each falls short, and which to pick.
+- [Sheaf Pricing: Free Trial, Then a Small Yearly Price](https://sheafai.app/pricing): Free for 7 days, then 3 actions a day stay free. Sheaf Pro: US$14.99 a year for 1 Mac or US$34.99 for 3 Macs. Cancel anytime; tax extra where it applies.
 - [Sheaf – Privacy Policy](https://sheafai.app/privacy): Sheaf’s privacy policy: your files never leave your Mac. No account, no tracking, no data collected.
+- [Private PDF Tools for Mac: Nothing Uploaded, Ever](https://sheafai.app/private-pdf-tools-mac): Compress, merge, sign, redact and convert PDFs on your Mac without uploading them. No account, no servers, works offline. Free for 7 days.
 - [How to Redact a PDF on Mac (Permanently Remove Text)](https://sheafai.app/redact-pdf-mac): Permanently remove names, emails, phone, card and account numbers from a PDF on your Mac. Real redaction that deletes the text, not a black box.
+- [Sheaf Refund Policy](https://sheafai.app/refunds): Sheaf Pro bought on sheafai.app: full refund within 7 days of a payment, no questions asked.
 - [How to Remove Metadata and Hidden Data from a PDF on Mac](https://sheafai.app/remove-pdf-metadata-mac): Remove author name, edit history, comments, attachments, scripts and hidden layers from a PDF on your Mac before sharing. Pages look the same.
 - [How to Rotate and Straighten PDF Pages on Mac](https://sheafai.app/rotate-pdf-mac): Rotate sideways pages and straighten crooked scans in a PDF on your Mac, then save. Saves a fixed copy. Offline, no upload.
+- [How to Send a Confidential PDF Safely from a Mac](https://sheafai.app/send-confidential-pdf-safely-mac): Send a confidential PDF from your Mac safely: remove hidden data, redact properly, add a password, watermark and compress it. All offline, nothing uploaded.
 - [How to Sign a PDF on Mac (No Account, No Upload)](https://sheafai.app/sign-pdf-mac): Sign PDFs on your Mac in seconds: draw your signature once, then place it on the first, last or every page. Your signature stays on your Mac.
 - [Smallpdf Alternative for Mac That Works Offline](https://sheafai.app/smallpdf-alternative-mac): Do Smallpdf’s jobs (compress, merge, split, sign, convert) on your Mac without uploading files or a subscription. Compare Smallpdf and Sheaf.
 - [How to Split a PDF on Mac: by Page, Range or Size](https://sheafai.app/split-pdf-mac): Split a PDF into single pages, page ranges or email-sized parts on your Mac. Fast, offline, and the original stays untouched.
-- [Sheaf – Support](https://sheafai.app/support): Help with Sheaf: how to use it, folder access, the free trial, restoring purchases and contact.
+- [Sheaf Support: Help, Licence Keys and Contact](https://sheafai.app/support): Help with Sheaf for Mac: installing, the free trial, activating Sheaf Pro, moving to another Mac, cancelling, refunds and how to reach a person.
+- [Sheaf Terms of Use](https://sheafai.app/terms): The terms for using Sheaf and buying Sheaf Pro on sheafai.app.
 - [Open a Password-Protected PDF on Mac (Statements, Payslips)](https://sheafai.app/unlock-password-protected-pdf-mac): Open locked bank statements, payslips and tax PDFs on a Mac and save an unlocked copy. Password formats for India, the UK, the US and Singapore.
+- [UPDF Alternative for Mac: Offline, No Watermarks](https://sheafai.app/updf-alternative-mac): UPDF’s free version adds watermarks and limits conversions. Compare UPDF, Preview and Sheaf for compressing, merging, signing and converting PDFs on Mac.
+- [USCIS Says Your PDF Is Too Large? Get It Under 12 MB on Mac](https://sheafai.app/uscis-pdf-too-large-mac): USCIS online filing accepts evidence up to 12 MB per file, as PDF, JPG or JPEG, with no password. How to shrink a scan under the limit on a Mac, still readable.
 - [How to Add a Watermark to a PDF on Mac](https://sheafai.app/watermark-pdf-mac): Add a text watermark like Draft, Confidential or your own words to every page of a PDF on your Mac. Drawn into the page so it prints. Offline.
+- [Why Is My PDF So Large? 6 Causes and How to Fix Each](https://sheafai.app/why-is-my-pdf-so-large): A 3-page PDF that’s 40 MB is usually scans, full-size photos, embedded fonts or saved edit history. How to tell which, and the fix for each, on a Mac.
 - [How to Convert Word to PDF on Mac (DOCX, RTF, Text, HTML)](https://sheafai.app/word-to-pdf-mac): Turn Word documents, RTF, OpenDocument, text, Markdown and web pages into PDFs on your Mac in one drag, several at a time. No Word needed.
 
 ### de
-- [Sheaf – PDF komprimieren, zusammenfügen & signieren am Mac](https://sheafai.app/de/): PDFs am Mac komprimieren, zusammenfügen, teilen, unterschreiben, schwärzen und umwandeln – direkt beim Ziehen. Alles bleibt auf dem Mac. 7 Tage kostenlos.
+- [Sheaf PDF – PDF komprimieren, zusammenfügen & signieren am Mac](https://sheafai.app/de/): PDFs am Mac komprimieren, zusammenfügen, unterschreiben, schwärzen und umwandeln – in einer Sekunde. Alles bleibt auf dem Mac. 7 Tage kostenlos.
+- [JPG in PDF umwandeln am Mac – Fotos und Scans in ein PDF](https://sheafai.app/de/jpg-in-pdf-mac): Fotos, Scans und Screenshots am Mac zu einem PDF machen: JPEG, PNG und HEIC, in deiner Reihenfolge. Aus Finder und Fotos. Ohne Upload.
+- [PDF auf 1 MB oder 500 KB verkleinern am Mac (exakt)](https://sheafai.app/de/pdf-auf-1-mb-verkleinern-mac): Upload-Formular erlaubt nur 1 MB oder 500 KB? So bringst du ein PDF am Mac unter eine exakte Größe, ohne Upload. Was passt, und was tun, wenn nicht.
+- [PDF in Word umwandeln am Mac – offline, ohne Upload](https://sheafai.app/de/pdf-in-word-mac): PDF am Mac in ein Word-Dokument (.docx) umwandeln, auch gescannte Seiten dank Texterkennung auf dem Gerät. Keine Website, kein Konto.
 - [PDF komprimieren auf dem Mac – ohne Upload, in einer Sekunde](https://sheafai.app/de/pdf-komprimieren-mac): PDF am Mac verkleinern: in etwa einer Sekunde, Text bleibt scharf. Vorschau, Online-Seiten und Sheaf im Vergleich. Offline, ohne Upload.
+- [PDF ohne Upload bearbeiten am Mac – privat und offline](https://sheafai.app/de/pdf-ohne-upload-mac): PDFs am Mac komprimieren, zusammenfügen, unterschreiben, schwärzen und umwandeln, ohne Upload. Kein Konto, keine Server, funktioniert offline.
+- [PDF mit Passwort schützen am Mac – verschlüsselt, offline](https://sheafai.app/de/pdf-passwort-schuetzen-mac): Einem PDF am Mac ein Passwort geben, damit nur Eingeweihte es öffnen. Verschlüsselte Kopie, Original bleibt. Offline, ohne Upload.
+- [PDF schwärzen am Mac – Text wirklich entfernen](https://sheafai.app/de/pdf-schwaerzen-mac): PDFs am Mac schwärzen: Namen, E-Mails, Telefon-, Konto- und Ausweisnummern finden und den Text darunter löschen. Auch in Scans. Offline.
+- [PDF teilen auf dem Mac – nach Seiten, Bereich oder Größe](https://sheafai.app/de/pdf-teilen-mac): Ein PDF am Mac aufteilen: jede Seite einzeln, ein Seitenbereich oder E-Mail-taugliche Teile. Offline, ohne Upload, das Original bleibt.
+- [PDF durchsuchbar machen am Mac – Texterkennung (OCR)](https://sheafai.app/de/pdf-texterkennung-mac): Gescannte PDFs am Mac durchsuchbar machen: Texterkennung (OCR) direkt auf dem Gerät. Suchen, markieren, kopieren. Nichts wird hochgeladen.
 - [PDF unterschreiben am Mac – ohne Drucken, ohne Konto](https://sheafai.app/de/pdf-unterschreiben-mac): PDFs am Mac in Sekunden unterschreiben: Unterschrift einmal zeichnen und auf jeder Seite platzieren. Sie bleibt nur auf deinem Mac.
 - [PDFs zusammenfügen auf dem Mac – in Sekunden, offline](https://sheafai.app/de/pdf-zusammenfuegen-mac): Mehrere PDFs und Bilder am Mac zu einem PDF zusammenfügen, in Finder-Reihenfolge, mit Lesezeichen. Offline, ohne Upload, Originale bleiben.
+- [Vorschau macht PDF beim Verkleinern unscharf: 3 Lösungen](https://sheafai.app/de/vorschau-pdf-unscharf-nach-komprimieren): Der Quartz-Filter „Dateigröße reduzieren“ in Vorschau verkleinert Bilder stark, Scans werden unscharf. Warum, eine kostenlose Lösung und ein schnellerer Weg.
+- [Warum ist mein PDF so groß? 6 Ursachen und die Lösung](https://sheafai.app/de/warum-ist-mein-pdf-so-gross): Ein 3-seitiges PDF mit 40 MB? Meist sind es Scans, Fotos in voller Größe, eingebettete Schriften oder Verlauf. So erkennst und behebst du es am Mac.
 
 ### es
-- [Sheaf – Comprimir, unir y firmar PDF en Mac](https://sheafai.app/es/): Comprime, une, divide, firma, censura y convierte PDF en tu Mac, justo donde los arrastras. Todo se queda en el Mac. Prueba gratis de 7 días.
+- [Sheaf PDF – Comprimir, unir y firmar PDF en Mac, sin conexión](https://sheafai.app/es/): Comprime, une, firma, censura y convierte PDF en tu Mac en un segundo. 100 % local: sin subir archivos ni crear cuenta. 7 días gratis.
+- [Censurar un PDF en Mac – eliminar el texto de verdad](https://sheafai.app/es/censurar-pdf-mac): Censurar (tachar) un PDF en Mac: encontrar nombres, correos, teléfonos, números de cuenta y de identidad, y borrar el texto debajo. Escaneos incluidos.
+- [Comprimir un PDF a 1 MB o 500 KB en Mac (tamaño exacto)](https://sheafai.app/es/comprimir-pdf-a-1-mb-mac): ¿El formulario pide máximo 1 MB o 500 KB? Deja un PDF por debajo de un tamaño exacto en tu Mac, sin subirlo. Qué cabe, qué no y qué hacer entonces.
 - [Comprimir PDF en Mac – sin subirlo, en un segundo](https://sheafai.app/es/comprimir-pdf-mac): Reduce el tamaño de un PDF en Mac en un segundo con el texto nítido. Vista Previa, webs en línea y Sheaf comparados. Sin conexión, sin subir nada.
+- [Dividir un PDF en Mac – por páginas, rango o tamaño](https://sheafai.app/es/dividir-pdf-mac): Separar un PDF en Mac: cada página por separado, un rango de páginas o partes del tamaño de un correo. Sin conexión, sin subirlo, original intacto.
 - [Firmar un PDF en Mac – sin imprimir y sin cuenta](https://sheafai.app/es/firmar-pdf-mac): Firma PDF en tu Mac en segundos: dibuja tu firma una vez y colócala en cualquier página. Tu firma se queda en tu Mac.
+- [Convertir JPG a PDF en Mac – fotos y escaneos en un PDF](https://sheafai.app/es/jpg-a-pdf-mac): Convertir fotos, escaneos y capturas en un solo PDF en Mac: JPEG, PNG y HEIC, en tu orden. Desde el Finder y Fotos. Sin subir nada.
+- [OCR de un PDF en Mac – hacer un escaneo buscable](https://sheafai.app/es/ocr-pdf-mac): Hacer buscable un PDF escaneado en Mac con OCR en el propio equipo: buscar, seleccionar y copiar el texto. No se sube nada.
+- [Convertir PDF a Word en Mac – sin conexión y sin subirlo](https://sheafai.app/es/pdf-a-word-mac): Convertir un PDF en documento de Word (.docx) en Mac, incluso páginas escaneadas gracias al reconocimiento de texto en el equipo. Sin web, sin cuenta.
+- [Vista Previa deja el PDF borroso al reducirlo: 3 soluciones](https://sheafai.app/es/pdf-borroso-vista-previa-reducir-tamano): El filtro «Reducir tamaño del archivo» de Vista Previa comprime mucho las imágenes y los escaneos salen borrosos. Por qué y cómo evitarlo, gratis o más rápido.
+- [Herramientas PDF para Mac sin subir archivos: privadas](https://sheafai.app/es/pdf-sin-subir-archivos-mac): Comprime, une, firma, oculta datos y convierte PDF en tu Mac sin subirlos a ninguna web. Sin cuenta, sin servidores y funciona sin conexión.
+- [¿Por qué mi PDF pesa tanto? 6 causas y cómo arreglar cada una](https://sheafai.app/es/por-que-mi-pdf-pesa-tanto): ¿Un PDF de 3 páginas que ocupa 40 MB? Suele ser por escaneos, fotos a tamaño completo, fuentes incrustadas o historial guardado. Cómo arreglarlo en Mac.
+- [Proteger un PDF con contraseña en Mac – cifrado y offline](https://sheafai.app/es/proteger-pdf-contrasena-mac): Poner contraseña a un PDF en Mac para que solo quien tú digas pueda abrirlo. Copia cifrada, original intacto. Sin conexión y sin subirlo.
 - [Unir PDF en Mac – en segundos y sin conexión](https://sheafai.app/es/unir-pdf-mac): Combina varios PDF e imágenes en un solo PDF en tu Mac, en el orden del Finder y con un marcador por archivo. Sin conexión, originales intactos.
 
 ### fr
-- [Sheaf – Compresser, fusionner et signer des PDF sur Mac](https://sheafai.app/fr/): Compressez, fusionnez, divisez, signez, caviardez et convertissez vos PDF sur Mac, là où vous les faites glisser. Tout reste sur le Mac. Essai gratuit 7 jours.
+- [Sheaf PDF – Compresser, fusionner et signer des PDF sur Mac](https://sheafai.app/fr/): Compressez, fusionnez, signez, caviardez et convertissez vos PDF sur Mac en une seconde. 100 % local : aucun envoi, aucun compte. 7 jours gratuits.
+- [Caviarder un PDF sur Mac – supprimer vraiment le texte](https://sheafai.app/fr/caviarder-pdf-mac): Caviarder un PDF sur Mac : trouver noms, e-mails, numéros de téléphone, de compte et d’identité, et effacer le texte dessous. Scans compris. Hors ligne.
+- [Compresser un PDF à 1 Mo ou 500 Ko sur Mac (taille exacte)](https://sheafai.app/fr/compresser-pdf-1-mo-mac): Le formulaire impose 1 Mo ou 500 Ko ? Passez un PDF sous une taille précise sur Mac, sans l’envoyer en ligne. Ce qui passe, et que faire sinon.
 - [Compresser un PDF sur Mac – sans envoi, en une seconde](https://sheafai.app/fr/compresser-pdf-mac): Réduisez la taille d’un PDF sur Mac en une seconde environ, texte net. Aperçu, sites en ligne et Sheaf comparés. Hors ligne, sans envoi.
+- [Diviser un PDF sur Mac – par page, plage ou taille](https://sheafai.app/fr/diviser-pdf-mac): Découper un PDF sur Mac : chaque page à part, une plage de pages ou des parties à la taille d’un e-mail. Hors ligne, sans envoi, original intact.
 - [Fusionner des PDF sur Mac – en quelques secondes, hors ligne](https://sheafai.app/fr/fusionner-pdf-mac): Combinez plusieurs PDF et images en un seul PDF sur Mac, dans l’ordre du Finder, avec un signet par fichier. Hors ligne, originaux intacts.
+- [Convertir des JPG en PDF sur Mac – photos et scans en un PDF](https://sheafai.app/fr/jpg-en-pdf-mac): Transformer photos, scans et captures d’écran en un seul PDF sur Mac : JPEG, PNG et HEIC, dans votre ordre. Depuis le Finder et Photos. Sans envoi.
+- [OCR d’un PDF sur Mac – rendre un scan consultable](https://sheafai.app/fr/ocr-pdf-mac): Rendre un PDF scanné consultable sur Mac grâce à l’OCR sur l’appareil : rechercher, sélectionner, copier le texte. Rien n’est envoyé.
+- [Convertir un PDF en Word sur Mac – hors ligne, sans envoi](https://sheafai.app/fr/pdf-en-word-mac): Convertir un PDF en document Word (.docx) sur Mac, même les pages scannées grâce à la reconnaissance de texte sur l’appareil. Sans site, sans compte.
+- [Aperçu rend le PDF flou en réduisant sa taille : 3 solutions](https://sheafai.app/fr/pdf-flou-apercu-reduire-taille): Le filtre « Réduire la taille du fichier » d’Aperçu écrase les images : scans et graphiques deviennent flous. Pourquoi, et comment l’éviter.
+- [Outils PDF hors ligne pour Mac : rien n’est envoyé en ligne](https://sheafai.app/fr/pdf-sans-envoi-en-ligne-mac): Compressez, fusionnez, signez, caviardez et convertissez vos PDF sur Mac sans les envoyer en ligne. Sans compte, sans serveur, même hors ligne.
+- [Pourquoi mon PDF est-il si lourd ? 6 causes, 6 solutions](https://sheafai.app/fr/pourquoi-mon-pdf-est-si-lourd): Un PDF de 3 pages qui pèse 40 Mo ? En général : scans, photos en pleine taille, polices intégrées ou historique enregistré. Comment corriger sur Mac.
+- [Protéger un PDF par mot de passe sur Mac, hors ligne](https://sheafai.app/fr/proteger-pdf-mot-de-passe-mac): Ajouter un mot de passe à un PDF sur Mac pour que seules les personnes prévenues l’ouvrent. Copie chiffrée, original intact. Hors ligne, sans envoi.
 - [Signer un PDF sur Mac – sans imprimer, sans compte](https://sheafai.app/fr/signer-pdf-mac): Signez vos PDF sur Mac en quelques secondes : dessinez votre signature une fois et placez-la sur n’importe quelle page. Elle reste sur votre Mac.
 
+### id
+- [Sheaf PDF – Kompres, gabung & tanda tangani PDF di Mac, offline](https://sheafai.app/id/): Kompres, gabung, tanda tangani, sensor, dan konversi PDF di Mac dalam satu detik. Semua lokal: tanpa unggah, tanpa akun. Gratis 7 hari.
+- [Cara Gabung PDF di Mac – dalam hitungan detik, offline](https://sheafai.app/id/gabung-pdf-mac): Gabungkan beberapa PDF dan gambar jadi satu PDF di Mac, sesuai urutan Finder, dengan penanda per file. Offline, tanpa unggah, file asli tetap utuh.
+- [Cara Ubah JPG ke PDF di Mac – foto dan pindaian jadi satu PDF](https://sheafai.app/id/jpg-ke-pdf-mac): Jadikan foto, hasil pindai, dan tangkapan layar satu PDF di Mac: JPEG, PNG, dan HEIC, sesuai urutan Anda. Dari Finder dan Foto. Tanpa unggah.
+- [Kenapa Ukuran PDF Saya Besar Sekali? 6 Penyebab dan Solusinya](https://sheafai.app/id/kenapa-ukuran-pdf-besar): PDF 3 halaman tapi 40 MB? Biasanya karena hasil scan, foto ukuran penuh, font tertanam, atau riwayat edit tersimpan. Cara mengecek dan memperbaikinya di Mac.
+- [Kompres PDF jadi 1 MB atau 500 KB di Mac (Ukuran Pas)](https://sheafai.app/id/kompres-pdf-jadi-1-mb-mac): Formulir minta maksimal 1 MB atau 500 KB? Buat PDF di bawah ukuran pasti di Mac, tanpa unggah. Apa yang muat, apa yang tidak, dan harus bagaimana.
+- [Cara Kompres PDF di Mac – tanpa unggah, dalam sedetik](https://sheafai.app/id/kompres-pdf-mac): Perkecil ukuran PDF di Mac dalam sekitar sedetik, teks tetap tajam. Bandingkan Pratinjau, situs online, dan Sheaf. Offline, tanpa unggah.
+- [Cara Kunci PDF dengan Kata Sandi di Mac, Terenkripsi](https://sheafai.app/id/kunci-pdf-kata-sandi-mac): Beri kata sandi pada PDF di Mac agar hanya orang yang Anda beri tahu bisa membukanya. Salinan terenkripsi, file asli utuh. Offline, tanpa unggah.
+- [Cara OCR PDF di Mac – jadikan hasil pindai bisa dicari](https://sheafai.app/id/ocr-pdf-mac): Jadikan PDF hasil pindai bisa dicari di Mac dengan OCR di perangkat: cari, pilih, dan salin teks. Tidak ada yang diunggah.
+- [PDF Buram setelah “Reduce File Size” di Preview: 3 Solusi](https://sheafai.app/id/pdf-buram-setelah-preview-reduce-file-size): Filter Reduce File Size di Preview mengecilkan gambar terlalu keras, jadi hasil scan dan grafik buram. Kenapa, solusi gratis, dan cara yang lebih cepat.
+- [Cara Ubah PDF ke Word di Mac – offline, tanpa unggah](https://sheafai.app/id/pdf-ke-word-mac): Ubah PDF menjadi dokumen Word (.docx) di Mac, termasuk halaman hasil pindai berkat pengenalan teks di perangkat. Tanpa situs web, tanpa akun.
+- [Alat PDF Tanpa Unggah untuk Mac: Privat dan Offline](https://sheafai.app/id/pdf-tanpa-unggah-mac): Kompres, gabung, tanda tangani, sensor, dan konversi PDF di Mac tanpa mengunggah ke situs mana pun. Tanpa akun, tanpa server, bisa offline.
+- [Cara Pisah PDF di Mac – per halaman, rentang, atau ukuran](https://sheafai.app/id/pisah-pdf-mac): Pisahkan PDF di Mac: tiap halaman sendiri, rentang halaman, atau bagian seukuran email. Offline, tanpa unggah, file asli tetap utuh.
+- [Cara Sensor PDF di Mac – hapus teksnya sungguhan](https://sheafai.app/id/sensor-pdf-mac): Sensor data di PDF di Mac: temukan nama, email, nomor telepon, rekening, dan identitas, lalu hapus teks di bawahnya. Termasuk hasil pindai. Offline.
+- [Cara Tanda Tangan PDF di Mac – tanpa cetak, tanpa akun](https://sheafai.app/id/tanda-tangan-pdf-mac): Tanda tangani PDF di Mac dalam beberapa detik: gambar tanda tangan sekali, tempel di halaman mana pun. Tersimpan hanya di Mac Anda. Tanpa akun.
+
 ### it
-- [Sheaf – Comprimere, unire e firmare PDF su Mac](https://sheafai.app/it/): Comprimi, unisci, dividi, firma, oscura e converti PDF sul Mac, proprio dove li trascini. Tutto resta sul Mac. Prova gratuita di 7 giorni.
+- [Sheaf PDF – Comprimere, unire e firmare PDF su Mac, offline](https://sheafai.app/it/): Comprimi, unisci, firma, oscura e converti PDF sul Mac in un secondo. Tutto in locale: niente upload, niente account. 7 giorni gratis.
+- [Comprimere un PDF a 1 MB o 500 KB su Mac (dimensione esatta)](https://sheafai.app/it/comprimere-pdf-a-1-mb-mac): Il modulo accetta al massimo 1 MB o 500 KB? Porta un PDF sotto una dimensione esatta sul Mac, senza caricarlo online. Cosa ci sta, e cosa fare se no.
 - [Comprimere un PDF su Mac – senza caricarlo, in un secondo](https://sheafai.app/it/comprimere-pdf-mac): Riduci le dimensioni di un PDF sul Mac in circa un secondo, con testo nitido. Anteprima, siti online e Sheaf a confronto. Offline.
+- [Dividere un PDF su Mac – per pagine, intervallo o dimensione](https://sheafai.app/it/dividere-pdf-mac): Separare un PDF su Mac: ogni pagina a sé, un intervallo di pagine o parti adatte all’email. Offline, senza caricarlo, originale intatto.
 - [Firmare un PDF su Mac – senza stampare, senza account](https://sheafai.app/it/firmare-pdf-mac): Firma PDF sul Mac in pochi secondi: disegna la firma una volta e posizionala su qualsiasi pagina. La firma resta sul tuo Mac.
+- [Convertire JPG in PDF su Mac – foto e scansioni in un PDF](https://sheafai.app/it/jpg-in-pdf-mac): Trasformare foto, scansioni e screenshot in un unico PDF su Mac: JPEG, PNG e HEIC, nel tuo ordine. Dal Finder e da Foto. Senza caricare nulla.
+- [OCR di un PDF su Mac – rendere ricercabile una scansione](https://sheafai.app/it/ocr-pdf-mac): Rendere ricercabile un PDF scansionato su Mac con OCR sul dispositivo: cercare, selezionare e copiare il testo. Non si carica nulla.
+- [Oscurare un PDF su Mac – rimuovere davvero il testo](https://sheafai.app/it/oscurare-pdf-mac): Oscurare un PDF su Mac: trovare nomi, email, numeri di telefono, di conto e di documento, e cancellare il testo sotto. Anche nelle scansioni. Offline.
+- [Convertire PDF in Word su Mac – offline, senza caricarlo](https://sheafai.app/it/pdf-in-word-mac): Convertire un PDF in documento Word (.docx) su Mac, anche le pagine scansionate grazie al riconoscimento del testo sul dispositivo. Niente siti, niente account.
+- [Strumenti PDF per Mac senza caricare file online](https://sheafai.app/it/pdf-senza-caricare-online-mac): Comprimi, unisci, firma, oscura e converti PDF sul Mac senza caricarli su un sito. Nessun account, nessun server, funziona anche offline.
+- [Anteprima rende il PDF sfocato quando lo riduce: 3 soluzioni](https://sheafai.app/it/pdf-sfocato-anteprima-riduci-dimensioni): Il filtro «Riduci dimensioni file» di Anteprima comprime molto le immagini: scansioni e grafici diventano sfocati. Perché, e come evitarlo.
+- [Perché il mio PDF pesa così tanto? 6 cause e come risolverle](https://sheafai.app/it/perche-il-mio-pdf-pesa-tanto): Un PDF di 3 pagine da 40 MB? Di solito sono scansioni, foto a piena risoluzione, font incorporati o cronologia salvata. Come capirlo e risolvere sul Mac.
+- [Proteggere un PDF con password su Mac – cifrato, offline](https://sheafai.app/it/proteggere-pdf-password-mac): Mettere una password a un PDF su Mac, così lo apre solo chi la conosce. Copia cifrata, originale intatto. Offline, senza caricare nulla.
 - [Unire PDF su Mac – in pochi secondi, offline](https://sheafai.app/it/unire-pdf-mac): Unisci più PDF e immagini in un unico PDF sul Mac, nell’ordine del Finder e con un segnalibro per file. Offline, originali intatti.
 
 ### ja
-- [Sheaf – MacでPDFを圧縮・結合・署名](https://sheafai.app/ja/): MacでPDFの圧縮、結合、分割、署名、墨消し、変換を、ドラッグしたその場で。すべてMacの中で完結。7日間無料。
+- [Sheaf PDF – MacでPDFを圧縮・結合・署名。オフラインで1秒](https://sheafai.app/ja/): MacでPDFの圧縮、結合、署名、墨消し、変換が約1秒。ファイルはアップロードされず、アカウントも不要です。7日間無料。
+- [MacでJPGをPDFに変換 – 写真やスキャンを1つのPDFに](https://sheafai.app/ja/jpg-pdf-henkan-mac): Macで写真、スキャン、スクリーンショットを1つのPDFに。JPEG・PNG・HEICを好きな順番で。Finderと写真アプリから。アップロード不要。
+- [MacでPDFを1MB・500KB以下に圧縮する方法（サイズ指定）](https://sheafai.app/ja/pdf-1mb-ika-asshuku-mac): アップロードは1MBまで、500KBまで。MacでPDFを指定サイズ以下にする方法を、アップロードなしで。収まるもの、収まらないときの対処も。
 - [MacでPDFを圧縮する方法 – アップロード不要、約1秒](https://sheafai.app/ja/pdf-asshuku-mac): MacでPDFのファイルサイズを約1秒で小さく。文字はくっきり。プレビュー、オンラインサイト、Sheafを比較。オフラインで動作。
+- [MacでPDFを分割する方法 – ページ・範囲・サイズで](https://sheafai.app/ja/pdf-bunkatsu-mac): MacでPDFを分割：1ページずつ、ページ範囲、またはメールで送れるサイズごとに。オフラインでアップロード不要、元ファイルはそのまま。
 - [MacでPDFを結合する方法 – 数秒で、オフラインで](https://sheafai.app/ja/pdf-ketsugo-mac): 複数のPDFと画像をMac上で1つのPDFに。Finderでの選択順に、ファイルごとにしおり付き。オフライン、元のファイルはそのまま。
+- [MacでPDFを墨消し – 文字を本当に削除する](https://sheafai.app/ja/pdf-kuronuri-mac): MacでPDFを墨消し：氏名、メール、電話番号、口座番号、ID番号を見つけ、その下の文字を削除。スキャンにも対応。オフラインで。
+- [MacでPDFをOCR – スキャンを検索可能なPDFに](https://sheafai.app/ja/pdf-ocr-mac): Macでスキャンしたファイルを検索可能なPDFに。端末上のOCRで、検索・選択・コピーができるように。アップロードは一切ありません。
+- [アップロード不要のPDFツール｜Macでオフライン・安全に](https://sheafai.app/ja/pdf-offline-anzen-mac): MacでPDFの圧縮・結合・署名・黒塗り・変換を、どこにもアップロードせずに。アカウント不要、サーバーなし、オフラインでも使えます。
+- [PDFのサイズが大きい・重いのはなぜ？6つの原因と対処法](https://sheafai.app/ja/pdf-omoi-genin): 3ページなのに40MBのPDF？原因はたいていスキャン、原寸の写真、埋め込みフォント、保存された編集履歴です。見分け方とMacでの直し方。
+- [MacでPDFにパスワードを設定 – 暗号化、オフライン](https://sheafai.app/ja/pdf-password-mac): MacでPDFにパスワードを付け、知っている人だけが開けるように。暗号化したコピーを保存し、元ファイルはそのまま。オフラインでアップロード不要。
 - [MacでPDFに署名する方法 – 印刷もアカウントも不要](https://sheafai.app/ja/pdf-shomei-mac): MacでPDFに数秒で署名。署名は一度描けば、どのページにも配置できます。署名はMacの中だけに保存されます。
+- [MacでPDFをWordに変換 – オフライン、アップロード不要](https://sheafai.app/ja/pdf-word-henkan-mac): MacでPDFをWord文書（.docx）に変換。スキャンしたページもMac上の文字認識で読み取ります。Webサイトもアカウントも不要。
+- [プレビューの「ファイルサイズを縮小」でPDFがぼやける：3つの対処法](https://sheafai.app/ja/preview-pdf-boyakeru-file-size): プレビューのQuartzフィルタ「ファイルサイズを縮小」は画像を強く圧縮するため、スキャンや図がぼやけます。理由と無料の対処法、もっと速い方法。
 
 ### ko
-- [Sheaf – Mac에서 PDF 압축, 합치기, 서명](https://sheafai.app/ko/): Mac에서 PDF를 압축, 합치기, 나누기, 서명, 가리기, 변환까지 드래그한 자리에서. 모든 처리는 Mac 안에서. 7일 무료 체험.
+- [Sheaf PDF – Mac에서 PDF 압축·병합·서명, 오프라인으로 1초](https://sheafai.app/ko/): Mac에서 PDF 압축, 병합, 서명, 가리기, 변환을 1초 만에. 파일은 업로드되지 않고 계정도 필요 없습니다. 7일 무료.
+- [Mac에서 JPG를 PDF로 변환 – 사진과 스캔을 PDF 하나로](https://sheafai.app/ko/jpg-pdf-byeonhwan-mac): Mac에서 사진, 스캔, 스크린샷을 PDF 하나로. JPEG, PNG, HEIC를 원하는 순서대로. Finder와 사진 앱에서 바로. 업로드 없음.
+- [미리보기 ‘파일 크기 줄이기’ 후 PDF가 흐릿할 때: 해결법 3가지](https://sheafai.app/ko/mac-preview-pdf-heuryeojim): 미리보기의 Quartz 필터 ‘파일 크기 줄이기’는 이미지를 강하게 압축해 스캔과 그래프가 흐려집니다. 이유와 무료 해결법, 더 빠른 방법.
+- [Mac에서 PDF를 1MB·500KB 이하로 압축하는 법 (정확한 용량)](https://sheafai.app/ko/pdf-1mb-iha-apchuk-mac): 업로드 용량이 1MB, 500KB로 제한돼 있나요? Mac에서 업로드 없이 PDF를 정확한 용량 아래로 줄이는 법. 들어가는 것과 안 될 때의 방법까지.
+- [Mac에서 PDF에 비밀번호 걸기 – 암호화, 오프라인](https://sheafai.app/ko/pdf-amho-mac): Mac에서 PDF에 비밀번호를 걸어 아는 사람만 열 수 있게. 암호화된 사본을 저장하고 원본은 그대로. 오프라인, 업로드 없음.
 - [Mac에서 PDF 압축하는 방법 – 업로드 없이 약 1초](https://sheafai.app/ko/pdf-apchuk-mac): Mac에서 PDF 파일 크기를 약 1초 만에 줄이고 글자는 선명하게. 미리보기, 온라인 사이트, Sheaf 비교. 오프라인 작동.
+- [Mac에서 PDF 분할하는 방법 – 페이지, 범위, 크기별로](https://sheafai.app/ko/pdf-bunhal-mac): Mac에서 PDF 나누기: 한 페이지씩, 페이지 범위로, 또는 메일로 보낼 수 있는 크기로. 오프라인, 업로드 없음, 원본은 그대로.
 - [Mac에서 PDF 합치는 방법 – 몇 초 만에, 오프라인으로](https://sheafai.app/ko/pdf-byeonghap-mac): 여러 PDF와 이미지를 Mac에서 하나의 PDF로. Finder에서 고른 순서대로, 파일마다 책갈피. 오프라인, 원본 그대로.
+- [Mac에서 PDF 가리기 – 글자를 진짜로 지우기](https://sheafai.app/ko/pdf-garigi-mac): Mac에서 PDF의 민감 정보 가리기: 이름, 이메일, 전화번호, 계좌번호, 신분증 번호를 찾아 그 아래 글자를 삭제. 스캔도 지원. 오프라인.
+- [Mac에서 PDF OCR – 스캔을 검색 가능한 PDF로](https://sheafai.app/ko/pdf-ocr-mac): Mac에서 스캔한 PDF를 기기 안의 OCR로 검색 가능하게. 검색, 선택, 텍스트 복사가 됩니다. 아무것도 업로드되지 않습니다.
 - [Mac에서 PDF 서명하는 방법 – 인쇄 없이, 계정 없이](https://sheafai.app/ko/pdf-seomyeong-mac): Mac에서 몇 초 만에 PDF에 서명하세요. 서명은 한 번 그리면 어느 페이지에나 둘 수 있고, Mac 안에만 저장됩니다.
+- [업로드 없는 PDF 도구 – Mac에서 오프라인으로 안전하게](https://sheafai.app/ko/pdf-upload-eopsi-mac): Mac에서 PDF 압축, 병합, 서명, 가리기, 변환을 어디에도 업로드하지 않고. 계정도 서버도 필요 없고, 오프라인에서도 작동합니다.
+- [Mac에서 PDF를 Word로 변환 – 오프라인, 업로드 없이](https://sheafai.app/ko/pdf-word-byeonhwan-mac): Mac에서 PDF를 Word 문서(.docx)로 변환. 스캔한 페이지도 기기 안의 텍스트 인식으로 읽습니다. 웹사이트도 계정도 필요 없습니다.
+- [PDF 용량이 왜 이렇게 클까? 6가지 원인과 해결법](https://sheafai.app/ko/pdf-yongryang-keun-iyu): 3쪽짜리 PDF가 40MB? 보통 스캔, 원본 크기 사진, 포함된 글꼴, 저장된 편집 기록 때문입니다. 원인을 찾고 Mac에서 해결하는 방법.
 
 ### nl
-- [Sheaf – Pdf comprimeren, samenvoegen en ondertekenen op Mac](https://sheafai.app/nl/): Comprimeer, voeg samen, splits, onderteken, zwart en converteer pdf’s op je Mac, precies waar je ze sleept. Alles blijft op je Mac. 7 dagen gratis.
+- [Sheaf PDF – Pdf comprimeren, samenvoegen en ondertekenen op Mac](https://sheafai.app/nl/): Comprimeer, voeg samen, onderteken, lak weg en converteer pdf’s op je Mac in een seconde. Alles lokaal: geen upload, geen account. 7 dagen gratis.
+- [JPG naar pdf omzetten op Mac – foto’s en scans in één pdf](https://sheafai.app/nl/jpg-naar-pdf-mac): Foto’s, scans en schermafbeeldingen samen in één pdf op Mac: JPEG, PNG en HEIC, in jouw volgorde. Vanuit Finder en Foto’s. Zonder upload.
+- [Pdf beveiligen met wachtwoord op Mac – versleuteld, offline](https://sheafai.app/nl/pdf-beveiligen-wachtwoord-mac): Een wachtwoord op een pdf zetten op Mac, zodat alleen wie het weet hem kan openen. Versleutelde kopie, origineel blijft. Offline, zonder upload.
 - [Pdf comprimeren op Mac – zonder upload, in één seconde](https://sheafai.app/nl/pdf-comprimeren-mac): Maak een pdf kleiner op je Mac in ongeveer een seconde, met scherpe tekst. Voorvertoning, online sites en Sheaf vergeleken. Offline.
+- [Pdf doorzoekbaar maken op Mac – tekstherkenning (OCR)](https://sheafai.app/nl/pdf-doorzoekbaar-maken-mac): Een gescande pdf doorzoekbaar maken op Mac met OCR op het apparaat zelf: zoeken, selecteren en tekst kopiëren. Er wordt niets geüpload.
+- [Pdf naar Word omzetten op Mac – offline, zonder upload](https://sheafai.app/nl/pdf-naar-word-mac): Een pdf omzetten naar een Word-document (.docx) op Mac, ook gescande pagina’s dankzij tekstherkenning op het apparaat. Geen website, geen account.
 - [Pdf ondertekenen op Mac – zonder printen, zonder account](https://sheafai.app/nl/pdf-ondertekenen-mac): Onderteken pdf’s op je Mac in seconden: teken je handtekening één keer en plaats hem op elke pagina. Hij blijft op je Mac.
 - [Pdf’s samenvoegen op Mac – in seconden, offline](https://sheafai.app/nl/pdf-samenvoegen-mac): Voeg meerdere pdf’s en afbeeldingen samen tot één pdf op je Mac, in Finder-volgorde, met een bladwijzer per bestand. Offline, originelen blijven.
+- [Pdf splitsen op Mac – per pagina, bereik of grootte](https://sheafai.app/nl/pdf-splitsen-mac): Een pdf splitsen op Mac: elke pagina apart, een paginabereik of delen op e-mailformaat. Offline, zonder upload, origineel blijft.
+- [Pdf verkleinen tot 1 MB of 500 KB op de Mac (exacte grootte)](https://sheafai.app/nl/pdf-verkleinen-tot-1-mb-mac): Uploadformulier zegt maximaal 1 MB of 500 KB? Krijg een pdf op je Mac onder een exacte grootte, zonder uploaden. Wat past, wat niet, en wat dan.
+- [Voorvertoning maakt pdf wazig bij verkleinen: 3 oplossingen](https://sheafai.app/nl/pdf-wazig-na-voorvertoning-verkleinen): Het filter ‘Verklein bestandsgrootte’ in Voorvertoning comprimeert afbeeldingen hard, zodat scans wazig worden. Waarom, een gratis oplossing en een snellere.
+- [Pdf weglakken op Mac – tekst echt verwijderen](https://sheafai.app/nl/pdf-weglakken-mac): Gegevens in een pdf weglakken op Mac: namen, e-mails, telefoon-, rekening- en identiteitsnummers vinden en de tekst eronder wissen. Ook in scans. Offline.
+- [Pdf-tools voor Mac zonder uploaden: privé en offline](https://sheafai.app/nl/pdf-zonder-uploaden-mac): Comprimeer, voeg samen, onderteken, lak weg en converteer pdf’s op je Mac zonder ze te uploaden. Geen account, geen servers, werkt ook offline.
+- [Waarom is mijn pdf zo groot? 6 oorzaken en de oplossing](https://sheafai.app/nl/waarom-is-mijn-pdf-zo-groot): Een pdf van 3 pagina’s die 40 MB is? Meestal scans, foto’s op volle grootte, ingesloten lettertypen of bewaarde geschiedenis. Zo los je het op, op de Mac.
 
 ### pt
-- [Sheaf – Comprimir, juntar e assinar PDF no Mac](https://sheafai.app/pt/): Comprima, junte, divida, assine, oculte e converta PDFs no Mac, onde você os arrasta. Tudo fica no Mac. Teste grátis de 7 dias.
+- [Sheaf PDF – Comprimir, juntar e assinar PDF no Mac, offline](https://sheafai.app/pt/): Comprima, junte, assine, oculte e converta PDFs no Mac em um segundo. Tudo local: sem upload, sem conta. 7 dias grátis.
 - [Assinar PDF no Mac – sem imprimir, sem conta](https://sheafai.app/pt/assinar-pdf-mac): Assine PDFs no Mac em segundos: desenhe a assinatura uma vez e coloque em qualquer página. Ela fica só no seu Mac.
 - [Comprimir PDF no Mac – sem upload, em um segundo](https://sheafai.app/pt/comprimir-pdf-mac): Reduza o tamanho de um PDF no Mac em cerca de um segundo, com texto nítido. Pré-Visualização, sites online e Sheaf comparados. Offline.
+- [Comprimir PDF para 1 MB ou 500 KB no Mac (tamanho exato)](https://sheafai.app/pt/comprimir-pdf-para-1-mb-mac): O formulário aceita no máximo 1 MB ou 500 KB? Deixe um PDF abaixo de um tamanho exato no Mac, sem fazer upload. O que cabe, o que não cabe e o que fazer.
+- [Dividir PDF no Mac – por página, intervalo ou tamanho](https://sheafai.app/pt/dividir-pdf-mac): Separar um PDF no Mac: cada página separada, um intervalo de páginas ou partes do tamanho de um e-mail. Offline, sem upload, original intacto.
+- [Converter JPG para PDF no Mac – fotos e scans em um PDF](https://sheafai.app/pt/jpg-para-pdf-mac): Transformar fotos, digitalizações e capturas de tela em um só PDF no Mac: JPEG, PNG e HEIC, na sua ordem. Do Finder e do Fotos. Sem upload.
 - [Juntar PDF no Mac – em segundos, offline](https://sheafai.app/pt/juntar-pdf-mac): Junte vários PDFs e imagens em um só PDF no Mac, na ordem do Finder, com um marcador por arquivo. Offline, originais intactos.
+- [OCR em PDF no Mac – tornar uma digitalização pesquisável](https://sheafai.app/pt/ocr-pdf-mac): Tornar pesquisável um PDF digitalizado no Mac com OCR no próprio aparelho: buscar, selecionar e copiar o texto. Nada é enviado.
+- [Ocultar dados em PDF no Mac – apagar o texto de verdade](https://sheafai.app/pt/ocultar-dados-pdf-mac): Tarjar dados em um PDF no Mac: encontrar nomes, e-mails, telefones, números de conta e de documento e apagar o texto por baixo. Inclui digitalizações.
+- [Pré-Visualização deixa o PDF borrado ao reduzir: 3 soluções](https://sheafai.app/pt/pdf-borrado-pre-visualizacao-reduzir-tamanho): O filtro “Reduzir Tamanho do Arquivo” da Pré-Visualização comprime demais as imagens e as digitalizações ficam borradas. Por quê e como evitar.
+- [Converter PDF para Word no Mac – offline, sem upload](https://sheafai.app/pt/pdf-para-word-mac): Converter um PDF em documento do Word (.docx) no Mac, inclusive páginas digitalizadas, com reconhecimento de texto no próprio Mac. Sem site, sem conta.
+- [Ferramentas de PDF para Mac sem upload: privadas e offline](https://sheafai.app/pt/pdf-sem-upload-mac): Comprima, junte, assine, oculte dados e converta PDFs no Mac sem enviar para nenhum site. Sem conta, sem servidores e funciona offline.
+- [Por que meu PDF está tão grande? 6 causas e como resolver](https://sheafai.app/pt/por-que-meu-pdf-esta-tao-grande): Um PDF de 3 páginas com 40 MB? Geralmente são digitalizações, fotos em tamanho total, fontes incorporadas ou histórico salvo. Como descobrir e resolver no Mac.
+- [Proteger PDF com senha no Mac – criptografado e offline](https://sheafai.app/pt/proteger-pdf-senha-mac): Colocar senha em um PDF no Mac para que só quem você avisar consiga abrir. Cópia criptografada, original intacto. Offline, sem upload.
 
 ### zh-hans
-- [Sheaf – 在 Mac 上压缩、合并、签署 PDF](https://sheafai.app/zh-hans/): 在 Mac 上压缩、合并、拆分、签署、涂黑和转换 PDF，拖动即可完成。所有处理都在 Mac 上进行。免费试用 7 天。
+- [Sheaf PDF – 在 Mac 上压缩、合并、签署 PDF，离线一秒完成](https://sheafai.app/zh-hans/): 在 Mac 上一秒完成 PDF 压缩、合并、签名、涂黑和转换。文件全程不上传，也不需要账户。免费试用 7 天。
+- [Mac 上把 JPG 转成 PDF – 照片和扫描件合成一个 PDF](https://sheafai.app/zh-hans/jpg-zhuan-pdf-mac): 在 Mac 上把照片、扫描件和截图合成一个 PDF：JPEG、PNG、HEIC 都行，按你的顺序。可从访达和“照片”直接拖。无需上传。
+- [“预览”减小文件大小后 PDF 变模糊：3 个解决办法](https://sheafai.app/zh-hans/mac-yulan-yasuo-pdf-mohu): “预览”的 Quartz 滤镜“减小文件大小”压缩图片太狠，扫描件和图表会变模糊。原因、免费解决办法，以及更快的方法。
+- [Mac 上拆分 PDF 的方法 – 按页、按范围或按大小](https://sheafai.app/zh-hans/pdf-chaifen-mac): 在 Mac 上拆分 PDF：逐页拆分、按页码范围，或拆成能发邮件的大小。离线完成，无需上传，原文件不变。
 - [Mac 上合并 PDF 的方法 – 几秒完成，离线可用](https://sheafai.app/zh-hans/pdf-hebing-mac): 在 Mac 上把多个 PDF 和图片合并为一个 PDF，按访达中的顺序，每个文件一个书签。离线可用，原文件不变。
+- [Mac 上给 PDF 加密码 – 加密保存，离线完成](https://sheafai.app/zh-hans/pdf-jiami-mac): 在 Mac 上给 PDF 设置密码，只有知道密码的人才能打开。保存加密副本，原文件不变。离线完成，无需上传。
+- [Mac 上给 PDF 做 OCR – 让扫描件可搜索](https://sheafai.app/zh-hans/pdf-ocr-mac): 在 Mac 上用本机 OCR 让扫描的 PDF 可以搜索、选择和复制文字。不上传任何东西。
 - [Mac 上签署 PDF 的方法 – 无需打印，无需账户](https://sheafai.app/zh-hans/pdf-qianming-mac): 在 Mac 上几秒内签署 PDF：签名画一次，即可放到任意页面。签名只保存在你的 Mac 上。
+- [Mac 上给 PDF 涂黑 – 真正删除敏感文字](https://sheafai.app/zh-hans/pdf-tuhei-mac): 在 Mac 上给 PDF 涂黑：找出姓名、邮箱、电话、银行账号和证件号，并删除下面的文字。扫描件也可以。离线完成。
+- [PDF 为什么这么大？6 个原因和对应的解决办法](https://sheafai.app/zh-hans/pdf-weishenme-zheme-da): 3 页的 PDF 却有 40MB？通常是扫描件、原尺寸照片、嵌入字体或保存的编辑历史。教你判断原因，并在 Mac 上解决。
+- [无需上传的 PDF 工具：在 Mac 上离线处理，更安全](https://sheafai.app/zh-hans/pdf-wuxu-shangchuan-mac): 在 Mac 上压缩、合并、签名、涂黑和转换 PDF，无需上传到任何网站。无需账号，没有服务器，离线也能用。
+- [在 Mac 上把 PDF 压缩到 1MB 或 500KB 以下（指定大小）](https://sheafai.app/zh-hans/pdf-yasuo-dao-1mb-mac): 上传要求最大 1MB 或 500KB？在 Mac 上不上传就把 PDF 压到指定大小以下。哪些能压到、压不到怎么办，一次说清楚。
 - [Mac 上压缩 PDF 的方法 – 无需上传，约一秒完成](https://sheafai.app/zh-hans/pdf-yasuo-mac): 在 Mac 上约一秒缩小 PDF 文件大小，文字保持清晰。比较预览、在线网站和 Sheaf。离线可用，无需上传。
+- [Mac 上把 PDF 转成 Word – 离线完成，无需上传](https://sheafai.app/zh-hans/pdf-zhuan-word-mac): 在 Mac 上把 PDF 转换成 Word 文档（.docx），扫描页也能用本机文字识别读取。不用网站，不用注册。
 
 ### zh-hant
-- [Sheaf – 在 Mac 上壓縮、合併、簽署 PDF](https://sheafai.app/zh-hant/): 在 Mac 上壓縮、合併、分割、簽署、塗黑和轉換 PDF，拖移即可完成。所有處理都在 Mac 上進行。免費試用 7 天。
+- [Sheaf PDF – 在 Mac 上壓縮、合併、簽署 PDF，離線一秒完成](https://sheafai.app/zh-hant/): 在 Mac 上一秒完成 PDF 壓縮、合併、簽名、塗黑與轉換。檔案全程不上傳，也不需要帳號。免費試用 7 天。
+- [在 Mac 上把 JPG 轉成 PDF – 照片和掃描檔合成一個 PDF](https://sheafai.app/zh-hant/jpg-zhuan-pdf-mac): 在 Mac 上把照片、掃描檔和截圖合成一個 PDF：JPEG、PNG、HEIC 都行，依你的順序。可從 Finder 和「照片」直接拖曳。不必上傳。
+- [「預覽程式」縮小檔案大小後 PDF 變模糊：3 個解決方法](https://sheafai.app/zh-hant/mac-yulan-yasuo-pdf-mohu): 「預覽程式」的 Quartz 濾鏡「縮小檔案大小」壓縮圖片太重，掃描檔和圖表會變模糊。原因、免費解決方法，以及更快的做法。
+- [在 Mac 上分割 PDF – 依頁面、範圍或檔案大小](https://sheafai.app/zh-hant/pdf-fenge-mac): 在 Mac 上分割 PDF：逐頁分割、依頁碼範圍，或分成能寄信的大小。離線完成，不必上傳，原檔不變。
 - [在 Mac 上合併 PDF – 幾秒完成，可離線使用](https://sheafai.app/zh-hant/pdf-hebing-mac): 在 Mac 上把多份 PDF 與圖片合併成一份 PDF，依 Finder 中的順序，每個檔案一個書籤。可離線使用，原始檔不變。
+- [在 Mac 上替 PDF 加密碼 – 加密儲存，離線完成](https://sheafai.app/zh-hant/pdf-jiami-mac): 在 Mac 上替 PDF 設定密碼，只有知道密碼的人才能打開。儲存加密副本，原檔不變。離線完成，不必上傳。
+- [在 Mac 上替 PDF 做 OCR – 讓掃描檔可搜尋](https://sheafai.app/zh-hant/pdf-ocr-mac): 在 Mac 上用本機 OCR 讓掃描的 PDF 可以搜尋、選取和拷貝文字。不上傳任何東西。
 - [在 Mac 上簽署 PDF – 不必列印，不需帳號](https://sheafai.app/zh-hant/pdf-qianming-mac): 在 Mac 上幾秒內簽署 PDF：簽名畫一次，就能放到任何頁面。簽名只保存在你的 Mac 上。
+- [在 Mac 上替 PDF 塗黑 – 真正刪除敏感文字](https://sheafai.app/zh-hant/pdf-tuhei-mac): 在 Mac 上替 PDF 塗黑：找出姓名、電子郵件、電話、銀行帳號和身分證字號，並刪除底下的文字。掃描檔也可以。離線完成。
+- [PDF 為什麼這麼大？6 個原因和對應的解決方法](https://sheafai.app/zh-hant/pdf-weishenme-zheme-da): 3 頁的 PDF 卻有 40MB？通常是掃描檔、原尺寸照片、內嵌字型或儲存的編輯紀錄。教你判斷原因，並在 Mac 上解決。
+- [免上傳的 PDF 工具：在 Mac 上離線處理，更安全](https://sheafai.app/zh-hant/pdf-wuxu-shangchuan-mac): 在 Mac 上壓縮、合併、簽名、塗黑和轉換 PDF，不必上傳到任何網站。不用帳號，沒有伺服器，離線也能用。
+- [在 Mac 上把 PDF 壓縮到 1MB 或 500KB 以下（指定大小）](https://sheafai.app/zh-hant/pdf-yasuo-dao-1mb-mac): 上傳限制最多 1MB 或 500KB？在 Mac 上不必上傳，就能把 PDF 壓到指定大小以下。哪些壓得到、壓不到怎麼辦，一次說清楚。
 - [在 Mac 上壓縮 PDF – 不必上傳，約一秒完成](https://sheafai.app/zh-hant/pdf-yasuo-mac): 在 Mac 上約一秒縮小 PDF 檔案大小，文字保持清晰。比較預覽程式、線上網站與 Sheaf。可離線使用，不必上傳。
+- [在 Mac 上把 PDF 轉成 Word – 離線完成，不必上傳](https://sheafai.app/zh-hant/pdf-zhuan-word-mac): 在 Mac 上把 PDF 轉換成 Word 文件（.docx），掃描頁也能用本機文字辨識讀取。不用網站，不用註冊。

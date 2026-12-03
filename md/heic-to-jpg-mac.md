@@ -4,25 +4,31 @@ description: "Convert iPhone HEIC photos to JPEG or PNG on your Mac, many at onc
 url: https://sheafai.app/heic-to-jpg-mac
 ---
 
-Image tool for Mac
-
 # HEIC to JPG on Mac, a whole batch at once.
 
 iPhone photos are HEIC, and plenty of websites, forms and Windows PCs still won’t take them. Convert them all in one drag.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** To convert HEIC to JPG on a Mac, select the photos, drag, pause and choose Convert › JPEG in Sheaf; a JPEG appears next to each one. macOS also has a Convert Image Quick Action in Finder’s right-click menu.Updated 13 November 2026
+**In short:** To convert HEIC to JPG on a Mac, select the photos, drag, pause and choose Convert › JPEG in Sheaf; a JPEG appears next to each one. macOS also has a Convert Image Quick Action in Finder’s right-click menu. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 How it works
 
@@ -30,15 +36,15 @@ How it works
 
 No app to open, no window to find. It happens where the file already is.
 
-1. **Drag**
+1. 01**Drag**
 
 Start dragging the file from Finder, Mail, Photos or your desktop.
 
-2. **Pause**
+2. 02**Pause**
 
 Hold still for a moment. Sheaf’s actions open in a circle around your cursor.
 
-3. **Choose Convert › JPEG**
+3. 03**Choose Convert › JPEG**
 
 A JPEG appears beside each HEIC photo. Originals stay as they are.
 
@@ -70,6 +76,16 @@ Drag the file, pause, let go.
 - Resize in the same step (2560, 1600, 1080 px)
 - Works on photos dragged from Photos
 
+**Sheaf for Mac**
+
+Every PDF tool, right where you drag the file.
+
+- Works offline
+- Originals never changed
+- Undo any result
+- Low yearly price, cancel anytime
+[Download for Mac](https://sheafai.app/download)
+
 ## Why HEIC causes trouble
 
 HEIC files are about half the size of JPEGs at the same quality, which is why iPhones use them. But many upload forms, older Windows PCs and some websites only accept JPEG or PNG. Converting before you upload avoids “unsupported file” errors.
@@ -78,15 +94,7 @@ HEIC files are about half the size of JPEGs at the same quality, which is why iP
 
 Choose **Resize** to make the long side 2560, 1600 or 1080 pixels: ideal for email and web forms. Or turn the photos into one PDF with [Make PDF](https://sheafai.app/jpg-to-pdf-mac).
 
-**Sheaf for Mac**
-
-Every PDF tool, right where you drag the file.
-
-- Works offline
-- Originals never changed
-- Undo any result
-- One purchase, no subscription
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Questions
 
 ## Questions
 
@@ -106,29 +114,30 @@ Keep going
 
 ## Related tools and guides
 
-[**JPG to PDF**
+[01**JPG to PDF**
 
 Photos and scans into one PDF.
-](https://sheafai.app/jpg-to-pdf-mac)[**PDF to JPG**
+](https://sheafai.app/jpg-to-pdf-mac)[02**PDF to JPG**
 
 Every page as a JPEG or PNG.
-](https://sheafai.app/pdf-to-jpg-mac)[**Compress PDF**
+](https://sheafai.app/pdf-to-jpg-mac)[03**Compress PDF**
 
 Shrink scans and decks, keep text sharp.
-](https://sheafai.app/compress-pdf-mac)[**For home paperwork**
+](https://sheafai.app/compress-pdf-mac)[04**For home paperwork**
 
 Taxes, leases, school forms.
-](https://sheafai.app/pdf-tools-for-home-paperwork-mac)[**For real estate**
+](https://sheafai.app/pdf-tools-for-home-paperwork-mac)[05**For real estate**
 
 Sign, merge, photos to PDF.
-](https://sheafai.app/pdf-tools-for-real-estate-mac)[**Merge PDFs**
+](https://sheafai.app/pdf-tools-for-real-estate-mac)[06**Merge PDFs**
 
 PDFs and images into one file, with bookmarks.
 ](https://sheafai.app/merge-pdf-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

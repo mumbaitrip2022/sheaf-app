@@ -4,25 +4,31 @@ description: "Reduza o tamanho de um PDF no Mac em cerca de um segundo, com text
 url: https://sheafai.app/pt/comprimir-pdf-mac
 ---
 
-Ferramenta de PDF para Mac
-
 # Comprimir PDF no Mac, em um segundo.
 
 Anexos de e-mail costumam ter limite de 20–25 MB, e um PDF digitalizado passa disso rápido. Veja como reduzir qualquer PDF no Mac sem enviá-lo a um site.
 
-[Baixar para Mac](https://apps.apple.com/app/id6830258390)
+[Baixar para Mac](https://sheafai.app/download)
 
-**7 dias grátis** · depois uma única compra, sem assinatura · macOS 14+
+**7 dias grátis** · depois US$ 14,99 por ano · macOS 14+
 
-**Resumindo:** Para comprimir um PDF no Mac, arraste-o, pause e escolha Comprimir no Sheaf: a cópia menor aparece ao lado do original, com o texto nítido. O filtro Quartz “Reduzir Tamanho do Arquivo” da Pré-Visualização também funciona, mas costuma borrar o texto.Atualizado em 13 de novembro de 2026
+**Resumindo:** Para comprimir um PDF no Mac, arraste-o, pause e escolha Comprimir no Sheaf: a cópia menor aparece ao lado do original, com o texto nítido. O filtro Quartz “Reduzir Tamanho do Arquivo” da Pré-Visualização também funciona, mas costuma borrar o texto. Atualizado em 13 de novembro de 2026
 
-**Fica no seu Mac**Sem upload, funciona offline
+Fica no seu Mac
 
-**Sem conta**Nada para cadastrar
+Sem upload, funciona offline
 
-**Originais intactos**Cada resultado é um novo arquivo
+Sem conta
 
-**Compra única**Sem assinatura
+Nada para cadastrar
+
+Originais intactos
+
+Cada resultado é um novo arquivo
+
+Preço anual baixo
+
+Cancele quando quiser
 
 Como funciona
 
@@ -30,15 +36,15 @@ Como funciona
 
 Nenhum app para abrir, nenhuma janela para procurar. Acontece onde o arquivo já está.
 
-1. **Arraste**
+1. 01**Arraste**
 
 Comece a arrastar o arquivo do Finder, do Mail ou da mesa.
 
-2. **Pause**
+2. 02**Pause**
 
 Fique parado um instante: as ações se abrem em círculo ao redor do cursor.
 
-3. **Solte em Comprimir**
+3. 03**Solte em Comprimir**
 
 A cópia menor aparece ao lado do original, com o resultado, ex.: “42,7 MB → 3,3 MB”.
 
@@ -80,6 +86,8 @@ Compressores online funcionam, mas seu arquivo vai para o servidor de outra empr
 
 Por enquanto o app está em inglês; funciona com documentos em qualquer idioma.
 
+Perguntas
+
 ## Perguntas
 
 Comprimir um PDF reduz a qualidade?
@@ -96,7 +104,8 @@ Serviços online enviam seu documento para os servidores deles. Para documentos 
 
 ## Seu próximo PDF leva um segundo.
 
-Arraste, pause, solte. Grátis por 7 dias e depois seu com uma única compra. Compartilhamento Familiar incluído.
-[Baixar para Mac](https://apps.apple.com/app/id6830258390)
+Arraste, pause, solte. Grátis por 7 dias e depois US$ 14,99 por ano no lançamento, para um Mac (US$ 34,99 para até 3 Macs).
 
-Mac App Store · macOS 14 ou posterior · Apple Silicon e Intel
+[Baixar para Mac](https://sheafai.app/download)
+
+Download em sheafai.app · macOS 14 ou posterior · Apple Silicon e Intel

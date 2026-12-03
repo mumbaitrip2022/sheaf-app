@@ -4,25 +4,31 @@ description: "PDF am Mac verkleinern: in etwa einer Sekunde, Text bleibt scharf.
 url: https://sheafai.app/de/pdf-komprimieren-mac
 ---
 
-PDF-Werkzeug für Mac
-
 # PDF komprimieren auf dem Mac, in einer Sekunde.
 
 E-Mail-Anhänge sind oft auf 20–25 MB begrenzt, und gescannte PDFs sind schnell größer. So verkleinerst du jedes PDF direkt am Mac, ohne es auf eine Website zu laden.
 
-[Für Mac laden](https://apps.apple.com/app/id6830258390)
+[Für Mac laden](https://sheafai.app/download)
 
-**7 Tage kostenlos** · danach einmal kaufen, kein Abo · macOS 14+
+**7 Tage kostenlos** · danach 14,99 US$ pro Jahr · macOS 14+
 
-**Kurz gesagt:** Um ein PDF am Mac zu komprimieren, zieh es, warte kurz und wähle in Sheaf „Komprimieren“: Die kleinere Kopie erscheint neben dem Original, der Text bleibt scharf. Der Filter „Dateigröße reduzieren“ in Vorschau geht auch, macht Text aber oft unscharf.Aktualisiert am 13. November 2026
+**Kurz gesagt:** Um ein PDF am Mac zu komprimieren, zieh es, warte kurz und wähle in Sheaf „Komprimieren“: Die kleinere Kopie erscheint neben dem Original, der Text bleibt scharf. Der Filter „Dateigröße reduzieren“ in Vorschau geht auch, macht Text aber oft unscharf. Aktualisiert am 13. November 2026
 
-**Bleibt auf deinem Mac**Kein Upload, auch offline
+Bleibt auf deinem Mac
 
-**Kein Konto**Keine Anmeldung
+Kein Upload, auch offline
 
-**Original bleibt**Jedes Ergebnis ist eine neue Datei
+Kein Konto
 
-**Einmal kaufen**Kein Abo
+Keine Anmeldung
+
+Original bleibt
+
+Jedes Ergebnis ist eine neue Datei
+
+Kleiner Jahrespreis
+
+Jederzeit kündbar
 
 So geht’s
 
@@ -30,15 +36,15 @@ So geht’s
 
 Keine App öffnen, kein Fenster suchen. Es passiert genau dort, wo die Datei schon ist.
 
-1. **Ziehen**
+1. 01**Ziehen**
 
 Zieh die Datei aus dem Finder, aus Mail oder vom Schreibtisch.
 
-2. **Kurz warten**
+2. 02**Kurz warten**
 
 Halt einen Moment still: Die Aktionen öffnen sich im Kreis um den Zeiger.
 
-3. **Auf „Komprimieren“ loslassen**
+3. 03**Auf „Komprimieren“ loslassen**
 
 Die kleinere Kopie erscheint neben dem Original, mit dem Ergebnis, z. B. „42,7 MB → 3,3 MB“.
 
@@ -80,6 +86,8 @@ Online-Kompressoren funktionieren, aber deine Datei landet auf einem fremden Ser
 
 Die App ist vollständig auf Deutsch.
 
+Fragen
+
 ## Fragen
 
 Verliert ein komprimiertes PDF an Qualität?
@@ -96,7 +104,8 @@ Online-Dienste laden dein Dokument auf ihre Server. Für private Dokumente nimm 
 
 ## Dein nächstes PDF dauert eine Sekunde.
 
-Ziehen, kurz warten, loslassen. 7 Tage kostenlos, danach mit einem Kauf für immer. Mit Familienfreigabe.
-[Für Mac laden](https://apps.apple.com/app/id6830258390)
+Ziehen, kurz warten, loslassen. 7 Tage kostenlos, danach zum Start 14,99 US$ pro Jahr für einen Mac (34,99 US$ für bis zu 3 Macs).
 
-Mac App Store · macOS 14 oder neuer · Apple Silicon und Intel
+[Für Mac laden](https://sheafai.app/download)
+
+Download von sheafai.app · macOS 14 oder neuer · Apple Silicon und Intel

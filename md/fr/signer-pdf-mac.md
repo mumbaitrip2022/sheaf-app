@@ -4,25 +4,31 @@ description: "Signez vos PDF sur Mac en quelques secondes : dessinez votre signa
 url: https://sheafai.app/fr/signer-pdf-mac
 ---
 
-Outil PDF pour Mac
-
 # Signer un PDF sur Mac, sans imprimante.
 
 Baux, devis, formulaires : dessinez votre signature une fois et placez-la exactement où il faut.
 
-[Télécharger pour Mac](https://apps.apple.com/app/id6830258390)
+[Télécharger pour Mac](https://sheafai.app/download)
 
-**Essai gratuit de 7 jours** · puis un seul achat, sans abonnement · macOS 14+
+**Essai gratuit de 7 jours** · puis 14,99 $ US par an · macOS 14+
 
-**En bref :** Pour signer un PDF sur Mac, faites-le glisser, marquez une pause et choisissez Signer dans Sheaf, puis glissez votre signature enregistrée sur la page. Elle reste uniquement sur votre Mac ; Sheaf enregistre une nouvelle copie signée.Mis à jour le 13 novembre 2026
+**En bref :** Pour signer un PDF sur Mac, faites-le glisser, marquez une pause et choisissez Signer dans Sheaf, puis glissez votre signature enregistrée sur la page. Elle reste uniquement sur votre Mac ; Sheaf enregistre une nouvelle copie signée. Mis à jour le 13 novembre 2026
 
-**Reste sur votre Mac**Aucun envoi, fonctionne hors ligne
+Reste sur votre Mac
 
-**Aucun compte**Rien à créer
+Aucun envoi, fonctionne hors ligne
 
-**Originaux intacts**Chaque résultat est un nouveau fichier
+Aucun compte
 
-**Achat unique**Sans abonnement
+Rien à créer
+
+Originaux intacts
+
+Chaque résultat est un nouveau fichier
+
+Petit prix annuel
+
+Résiliable à tout moment
 
 Comment ça marche
 
@@ -30,15 +36,15 @@ Comment ça marche
 
 Aucune app à ouvrir, aucune fenêtre à chercher. Tout se passe là où se trouve le fichier.
 
-1. **Glissez**
+1. 01**Glissez**
 
 Commencez à faire glisser le fichier depuis le Finder, Mail ou le bureau.
 
-2. **Marquez une pause**
+2. 02**Marquez une pause**
 
 Restez immobile un instant : les actions s’ouvrent en cercle autour du pointeur.
 
-3. **Relâchez sur Signer**
+3. 03**Relâchez sur Signer**
 
 Placez votre signature où il faut : première, dernière ou chaque page.
 
@@ -80,6 +86,8 @@ Dans de nombreux pays, une signature électronique simple suffit pour les accord
 
 L’app est entièrement en français.
 
+Questions
+
 ## Questions
 
 Où ma signature est-elle stockée ?
@@ -96,7 +104,8 @@ Oui. Glissez-les ensemble et choisissez Signer ; la signature va au même endroi
 
 ## Votre prochain PDF prendra une seconde.
 
-Glissez, marquez une pause, relâchez. Gratuit 7 jours, puis à vous pour un seul achat. Partage familial inclus.
-[Télécharger pour Mac](https://apps.apple.com/app/id6830258390)
+Glissez, marquez une pause, relâchez. Gratuit 7 jours, puis 14,99 $ US par an au lancement pour un Mac (34,99 $ US pour 3 Mac maximum).
 
-Mac App Store · macOS 14 ou ultérieur · Apple Silicon et Intel
+[Télécharger pour Mac](https://sheafai.app/download)
+
+Téléchargement sur sheafai.app · macOS 14 ou ultérieur · Apple Silicon et Intel

@@ -4,25 +4,31 @@ description: "Riduci le dimensioni di un PDF sul Mac in circa un secondo, con te
 url: https://sheafai.app/it/comprimere-pdf-mac
 ---
 
-Strumento PDF per Mac
-
 # Comprimere un PDF su Mac, in un secondo.
 
 Gli allegati email sono spesso limitati a 20–25 MB e un PDF scansionato li supera in fretta. Ecco come ridurre qualsiasi PDF sul Mac senza caricarlo su un sito.
 
-[Scarica per Mac](https://apps.apple.com/app/id6830258390)
+[Scarica per Mac](https://sheafai.app/download)
 
-**Prova gratuita di 7 giorni** · poi un solo acquisto, nessun abbonamento · macOS 14+
+**Prova gratuita di 7 giorni** · poi 14,99 US$ all’anno · macOS 14+
 
-**In breve:** Per comprimere un PDF su Mac, trascinalo, fermati un attimo e scegli Comprimi in Sheaf: la copia più leggera compare accanto all’originale, con il testo nitido. Anche il filtro «Riduci dimensioni file» di Anteprima funziona, ma spesso sfoca il testo.Aggiornato il 13 novembre 2026
+**In breve:** Per comprimere un PDF su Mac, trascinalo, fermati un attimo e scegli Comprimi in Sheaf: la copia più leggera compare accanto all’originale, con il testo nitido. Anche il filtro «Riduci dimensioni file» di Anteprima funziona, ma spesso sfoca il testo. Aggiornato il 13 novembre 2026
 
-**Resta sul tuo Mac**Nessun caricamento, funziona offline
+Resta sul tuo Mac
 
-**Nessun account**Niente registrazione
+Nessun caricamento, funziona offline
 
-**Originali intatti**Ogni risultato è un nuovo file
+Nessun account
 
-**Acquisto unico**Nessun abbonamento
+Niente registrazione
+
+Originali intatti
+
+Ogni risultato è un nuovo file
+
+Prezzo annuale basso
+
+Disdici quando vuoi
 
 Come funziona
 
@@ -30,15 +36,15 @@ Come funziona
 
 Nessuna app da aprire, nessuna finestra da cercare. Succede dove si trova già il file.
 
-1. **Trascina**
+1. 01**Trascina**
 
 Inizia a trascinare il file dal Finder, da Mail o dalla scrivania.
 
-2. **Fermati**
+2. 02**Fermati**
 
 Resta fermo un istante: le azioni si aprono in cerchio intorno al puntatore.
 
-3. **Rilascia su Comprimi**
+3. 03**Rilascia su Comprimi**
 
 La copia più leggera compare accanto all’originale, con il risultato, es. «42,7 MB → 3,3 MB».
 
@@ -80,6 +86,8 @@ I compressori online funzionano, ma il file finisce sul server di altri. Per con
 
 Per ora l’app è in inglese; funziona con documenti in qualsiasi lingua.
 
+Domande
+
 ## Domande
 
 Comprimere un PDF riduce la qualità?
@@ -96,7 +104,8 @@ I servizi online caricano il documento sui loro server. Per documenti privati us
 
 ## Il tuo prossimo PDF richiede un secondo.
 
-Trascina, fermati un attimo, rilascia. Gratis per 7 giorni, poi tua con un solo acquisto. In famiglia incluso.
-[Scarica per Mac](https://apps.apple.com/app/id6830258390)
+Trascina, fermati un attimo, rilascia. Gratis per 7 giorni, poi 14,99 US$ all’anno al lancio per un Mac (34,99 US$ per un massimo di 3 Mac).
 
-Mac App Store · macOS 14 o successivo · Apple Silicon e Intel
+[Scarica per Mac](https://sheafai.app/download)
+
+Download da sheafai.app · macOS 14 o successivo · Apple Silicon e Intel

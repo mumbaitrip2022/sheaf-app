@@ -4,25 +4,31 @@ description: "Reduce PDF file size on a Mac in about a second, with sharp text. 
 url: https://sheafai.app/compress-pdf-mac
 ---
 
-PDF tool for Mac
-
 # Compress a PDF on Mac in one second.
 
 Email limits are usually 20–25 MB and scanned PDFs blow past that fast. Shrink any PDF right where it is, without sending it to a website.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** To compress a PDF on a Mac, drag it, pause, and choose Compress in Sheaf: the smaller copy appears next to the original, with text kept sharp. Preview’s Reduce File Size filter also works, but often blurs text.Updated 13 November 2026
+**In short:** To compress a PDF on a Mac, drag it, pause, and choose Compress in Sheaf: the smaller copy appears next to the original, with text kept sharp. Preview’s Reduce File Size filter also works, but often blurs text. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 How it works
 
@@ -30,15 +36,15 @@ How it works
 
 No app to open, no window to find. It happens where the file already is.
 
-1. **Drag**
+1. 01**Drag**
 
 Start dragging the file from Finder, Mail, Photos or your desktop.
 
-2. **Pause**
+2. 02**Pause**
 
 Hold still for a moment. Sheaf’s actions open in a circle around your cursor.
 
-3. **Let go on Compress**
+3. 03**Let go on Compress**
 
 The smaller copy appears beside the original, with the result, like “42.7 MB → 3.3 MB”.
 
@@ -70,6 +76,16 @@ Drag the file, pause, let go.
 - Text stays sharp; images and scans shrink most
 - Fit 25 MB for email, Fit 5 MB for upload forms
 
+**Sheaf for Mac**
+
+Every PDF tool, right where you drag the file.
+
+- Works offline
+- Originals never changed
+- Undo any result
+- Low yearly price, cancel anytime
+[Download for Mac](https://sheafai.app/download)
+
 ## What actually makes a PDF big
 
 Almost always it’s images: scanned pages, photos and slide backgrounds saved at full camera resolution. Text and vector drawings are tiny by comparison. A good compressor shrinks the images and leaves the text alone, so the file gets smaller while the words stay crisp when you zoom in or print.
@@ -90,15 +106,7 @@ On a Mac with Apple silicon, a 42.7 MB slide deck becomes 3.3 MB in about 0.6 se
 
 Online compressors work, but the file is uploaded to someone else’s server. That’s a bad trade for contracts, IDs, tax returns, medical records and bank statements, which are exactly the files that tend to be large scans. Sheaf never uploads anything; it works with Wi-Fi off.
 
-**Sheaf for Mac**
-
-Every PDF tool, right where you drag the file.
-
-- Works offline
-- Originals never changed
-- Undo any result
-- One purchase, no subscription
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Questions
 
 ## Questions
 
@@ -122,29 +130,30 @@ Keep going
 
 ## Related tools and guides
 
-[**PDF too big to email?**
+[01**PDF too big to email?**
 
 Get under 25 MB, or split into parts.
-](https://sheafai.app/compress-pdf-for-email-mac)[**Split PDF**
+](https://sheafai.app/compress-pdf-for-email-mac)[02**Split PDF**
 
 By page, by range or by size.
-](https://sheafai.app/split-pdf-mac)[**Merge PDFs**
+](https://sheafai.app/split-pdf-mac)[03**Merge PDFs**
 
 PDFs and images into one file, with bookmarks.
-](https://sheafai.app/merge-pdf-mac)[**Upload size limits**
+](https://sheafai.app/merge-pdf-mac)[04**Upload size limits**
 
 IRS, USCIS, ATO and more, with sources.
-](https://sheafai.app/pdf-size-limits-government-portals)[**OCR a scanned PDF**
+](https://sheafai.app/pdf-size-limits-government-portals)[05**OCR a scanned PDF**
 
 Make scans searchable and copyable.
-](https://sheafai.app/ocr-pdf-mac)[**Best PDF apps for Mac**
+](https://sheafai.app/ocr-pdf-mac)[06**Best PDF apps for Mac**
 
 Eight apps compared, with prices.
 ](https://sheafai.app/best-pdf-apps-for-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

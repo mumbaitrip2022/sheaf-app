@@ -8,9 +8,7 @@ url: https://sheafai.app/pdf-software-for-law-firms-mac
 
 Productions, filings and exhibits involve the same PDF chores every day. Sheaf does them where you drag the file, without uploading privileged documents anywhere.
 
-**In short:** Sheaf gives lawyers and paralegals on Mac Bates numbering across a whole production, redaction that deletes the text underneath, removal of metadata and hidden data, court-ready PDFs under the e-filing size limit, watermarks, headers and footers, and certified copies. Everything runs on the Mac.
-
-Updated 9 November 2026
+**In short:** Sheaf gives lawyers and paralegals on Mac Bates numbering across a whole production, redaction that deletes the text underneath, removal of metadata and hidden data, court-ready PDFs under the e-filing size limit, watermarks, headers and footers, and certified copies. Everything runs on the Mac. Updated 9 November 2026
 
 ## What it does for you
 
@@ -41,29 +39,35 @@ Updated 9 November 2026
 
 - **Nothing is uploaded.** Every action runs on the Mac; Sheaf has no servers and no account.
 - **Originals are never changed.** Each result is a new file next to the original, with Undo.
-- **Sandboxed and reviewed by Apple.** Sheaf is sold only on the Mac App Store and opens only the files you give it.
-- **Ready for IT.** [Sheaf for Business](https://sheafai.app/business) deploys through Apple Business Manager with managed settings.
+- **Signed and notarized by Apple.** Sheaf opens only the files you give it, and needs no account.
+- **Ready for IT.** [Sheaf for teams](https://sheafai.app/business) deploys with any MDM and managed settings.
 
 See [every feature](https://sheafai.app/features).
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
-
-Free 7-day trial · then one purchase, no subscription
+Questions
 
 ## Questions
 
-### Does Sheaf's redaction remove the text or just cover it?
+Does Sheaf's redaction remove the text or just cover it?
 
 It removes it. The text under each redaction is deleted from the new file, so it can't be copied or recovered from that file.
 
-### Can Bates numbers continue across productions?
+Can Bates numbers continue across productions?
 
 Yes. Sheaf remembers the next number for each prefix on that Mac, and you can set the start number yourself.
 
-### What size limit does Court-ready use?
+What size limit does Court-ready use?
 
 35 MB by default, which suits many US federal courts. Change it in Settings to match your court.
 
-### Is it safe for privileged documents?
+Is it safe for privileged documents?
 
 Sheaf doesn't upload anything; every action runs on the Mac and Sheaf has no servers.
+
+## Try it on your Mac.
+
+Free for 7 days, every tool unlocked. No account.
+
+[Download for Mac](https://sheafai.app/download)
+
+Free 7-day trial · then US$14.99 a year · [Pricing](https://sheafai.app/pricing)

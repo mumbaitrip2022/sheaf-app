@@ -4,25 +4,31 @@ description: "Combine PDFs and images into one PDF on your Mac, in Finder order,
 url: https://sheafai.app/merge-pdf-mac
 ---
 
-PDF tool for Mac
-
 # Merge PDFs on Mac, in the order you picked.
 
 Receipts, scans, contracts and photos into one clean PDF. Select them in Finder, drag, and they’re combined before you’d find the menu in Preview.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** To merge PDFs on a Mac, select them in Finder, drag, pause and choose Merge in Sheaf. You get one new PDF with a bookmark per file; the originals stay as they were. Preview can also merge by dragging files into its thumbnail sidebar.Updated 13 November 2026
+**In short:** To merge PDFs on a Mac, select them in Finder, drag, pause and choose Merge in Sheaf. You get one new PDF with a bookmark per file; the originals stay as they were. Preview can also merge by dragging files into its thumbnail sidebar. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 How it works
 
@@ -30,15 +36,15 @@ How it works
 
 No app to open, no window to find. It happens where the file already is.
 
-1. **Drag**
+1. 01**Drag**
 
 Start dragging the file from Finder, Mail, Photos or your desktop.
 
-2. **Pause**
+2. 02**Pause**
 
 Hold still for a moment. Sheaf’s actions open in a circle around your cursor.
 
-3. **Let go on Merge**
+3. 03**Let go on Merge**
 
 One new PDF appears, in the order of your selection, with a bookmark for each file.
 
@@ -70,6 +76,16 @@ Drag the file, pause, let go.
 - A bookmark for every original file
 - Originals untouched; Undo puts it all back
 
+**Sheaf for Mac**
+
+Every PDF tool, right where you drag the file.
+
+- Works offline
+- Originals never changed
+- Undo any result
+- Low yearly price, cancel anytime
+[Download for Mac](https://sheafai.app/download)
+
 ## Merge PDFs and images together
 
 Sheaf accepts PDFs and pictures (JPEG, PNG, HEIC) in the same drag, so a scanned form, two photos of receipts and a signed contract become one PDF. Images are placed on pages sized to fit them.
@@ -86,15 +102,7 @@ Drag the merged file again and choose [Compress](https://sheafai.app/compress-pd
 
 The merged PDF is saved next to the originals (or in Downloads, if you haven’t given Sheaf folder access), and it’s shown right away with buttons to open it, show it in Finder or undo.
 
-**Sheaf for Mac**
-
-Every PDF tool, right where you drag the file.
-
-- Works offline
-- Originals never changed
-- Undo any result
-- One purchase, no subscription
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Questions
 
 ## Questions
 
@@ -118,29 +126,30 @@ Keep going
 
 ## Related tools and guides
 
-[**Reorder & delete pages**
+[01**Reorder & delete pages**
 
 Across several PDFs, then save one.
-](https://sheafai.app/organize-pdf-pages-mac)[**Split PDF**
+](https://sheafai.app/organize-pdf-pages-mac)[02**Split PDF**
 
 By page, by range or by size.
-](https://sheafai.app/split-pdf-mac)[**JPG to PDF**
+](https://sheafai.app/split-pdf-mac)[03**JPG to PDF**
 
 Photos and scans into one PDF.
-](https://sheafai.app/jpg-to-pdf-mac)[**Compress PDF**
+](https://sheafai.app/jpg-to-pdf-mac)[04**Compress PDF**
 
 Shrink scans and decks, keep text sharp.
-](https://sheafai.app/compress-pdf-mac)[**Add page numbers**
+](https://sheafai.app/compress-pdf-mac)[05**Add page numbers**
 
 “Page 1 of 9”, headers, footers, Bates.
-](https://sheafai.app/add-page-numbers-pdf-mac)[**For students**
+](https://sheafai.app/add-page-numbers-pdf-mac)[06**For students**
 
 Assignments, scans and forms.
 ](https://sheafai.app/pdf-tools-for-students-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel
