@@ -1,107 +1,238 @@
 ---
-title: "Sheaf for Business: PDF Tools for Legal, Finance & IT"
-description: "Bates numbering, watermarks, hidden-data removal and court-ready PDFs that never leave the Mac. Deploy with Apple Business Manager and configure with any MDM."
+title: "Sheaf for Teams: PDF Tools for Legal, Finance and IT on Mac"
+description: "Bates numbering, real redaction, hidden-data removal and court-ready PDFs that never leave the Mac. Deploy with any MDM and lock settings with a profile."
 url: https://sheafai.app/business
 ---
 
-# Sheaf for Business
+[Sheaf](https://sheafai.app/)  **For teams**
 
-The PDF work legal, finance and HR teams do every day, right where they drag the file. Nothing is uploaded, so there is nothing to approve with your security team except the app.
+# PDF work your security team  can say yes to.
+
+The PDF jobs legal, finance and HR teams do every day, right where they drag the file. Nothing is uploaded, so there’s no new vendor holding your clients’ documents.
+
+[Download for Mac](https://sheafai.app/download)[Talk to us about a rollout](mailto:support@sheafai.app?subject=Sheaf%20for%20teams)
+
+Nothing uploadedNo accountsNotarized by AppleAny MDM
+
+Sheaf gives teams Bates numbering, real redaction, hidden-data removal, court-ready PDFs and statement-to-Excel on every Mac, with nothing uploaded and no accounts. IT can deploy it with any MDM and lock its settings with a configuration profile.
+
+Online PDF tools upload every file to someone else’s server. Sheaf does the work on the Mac, so there’s no client document on a third-party server, no processor agreement to review and no accounts to provision.
 
 ## What your team gets
 
-**Bates numbering**One sequence across every PDF in a production, like ACME000001. Continues from your last production with the same prefix.
+09
 
-**Page numbers, headers and footers**“Page 1 of 9”, file name, date, in any corner. Skip the cover page. Text and links keep working.
+[01**Bates numbering**
 
-**Watermarks**Confidential, Draft or your own words, drawn into every page so they print and can’t be clicked away.
+One sequence across a whole production, like ACME000001, continuing from the last one.
+](https://sheafai.app/bates-numbering-mac)[02**Real redaction**
 
-**Remove hidden data**Shows and removes author and edit history, comments, attached files, scripts and hidden layers. Pages look the same.
+Finds names, emails, phone, card, account and ID numbers, and deletes the text underneath.
+](https://sheafai.app/redact-pdf-mac)[03**Remove hidden data**
 
-**Court-ready PDF**Flattens, removes hidden data, makes scans searchable and keeps each file under the e-filing limit, in parts if needed.
+Author, edit history, comments, attachments, scripts and hidden layers. Pages look the same.
+](https://sheafai.app/remove-pdf-metadata-mac)[04**Court-ready PDF**
 
-**Real redaction**Finds names, emails, phone, card, account and ID numbers, and deletes the text underneath.
+Flattened, searchable, cleaned and under the e-filing limit, in parts if needed.
+](https://sheafai.app/flatten-pdf-mac)[05**Statements to Excel**
 
-**Fill and lock forms**Type into a PDF form, then save a copy with the answers locked into the page.
+Every row checked against the running balance. Other tables become one sheet each.
+](https://sheafai.app/bank-statement-pdf-to-excel-mac)[06**Unlock client PDFs**
 
-**PDF to Excel**Bank statements become a spreadsheet with every row checked against the running balance. Other tables become one sheet each.
+Opens protected statements and payslips with client details kept in the Mac’s keychain.
+](https://sheafai.app/unlock-password-protected-pdf-mac)[07**Certified true copies**
 
-**Unlock client statements**Opens password-protected statements, payslips and tax forms using client details kept in the Mac’s keychain.
+Signature, name, membership number and date in one stamp, in each country’s wording.
+](https://sheafai.app/certified-true-copy-pdf)[08**Watermarks**
 
-**Certified true copies**Signature, name, membership number and date in one stamp, in each country’s wording. UDIN for Indian CAs.
+Confidential, Draft or your own words, drawn into every page.
+](https://sheafai.app/watermark-pdf-mac)[09**Upload size presets**
 
-**Upload size presets**Fit 10 MB for IRS and USCIS, 5 MB for India’s Income Tax and GST portals or Australia’s ATO and myGov.
+Fit 10 MB for IRS and USCIS, 5 MB for India’s tax portals or Australia’s ATO.
+](https://sheafai.app/pdf-size-limits-government-portals)
 
-**Shortcuts and folder automations**Every action works in Shortcuts, and a watched folder can number, clean or prepare files on its own.
+## Built for the work your team does
 
-## By team
+06
 
-**[Law firms](https://sheafai.app/pdf-software-for-law-firms-mac)**Bates numbering, redaction, metadata removal, court-ready PDFs.
+[01**Law firms**
 
-**[Accounting & finance](https://sheafai.app/pdf-software-for-accountants-mac)**Statements to Excel, unlocking client PDFs, certified copies, portal sizes.
+Bates, redaction, metadata removal, court-ready PDFs.
+](https://sheafai.app/pdf-software-for-law-firms-mac)[02**Accounting & finance**
 
-**[HR & payroll](https://sheafai.app/pdf-tools-for-hr-payroll-mac)**Protect payslips, redact ID numbers, fill and sign forms.
+Statements to Excel, client PDFs, certified copies.
+](https://sheafai.app/pdf-software-for-accountants-mac)[03**HR & payroll**
 
-**[Real estate](https://sheafai.app/pdf-tools-for-real-estate-mac)**Sign, merge disclosure packs, photos to PDF, email size.
+Protect payslips, redact ID numbers, fill and sign.
+](https://sheafai.app/pdf-tools-for-hr-payroll-mac)[04**Real estate**
 
-**[Healthcare offices](https://sheafai.app/pdf-tools-for-healthcare-office-mac)**Redact patient identifiers, searchable scans, protected files.
+Sign, merge disclosure packs, photos to PDF.
+](https://sheafai.app/pdf-tools-for-real-estate-mac)[05**Healthcare offices**
 
-## Why security teams say yes
+Redact patient identifiers, searchable scans.
+](https://sheafai.app/pdf-tools-for-healthcare-office-mac)[06**Small business**
 
-- **Files never leave the Mac.** Every action runs on the device. Sheaf has no servers, no account and no analytics.
-- **Sandboxed by Apple.** Sheaf ships only through the Mac App Store, signed and reviewed by Apple, and can open only the files a person drops or picks.
-- **Originals are never changed.** Every result is a new file, with Undo.
-- **One network use, and it’s optional.** When converting a web page file (HTML) to PDF, macOS may load the images that page links to. No other action touches the network.
+Invoices, contracts and receipts.
+](https://sheafai.app/pdf-tools-for-small-business-mac)
 
-## Buying for a team
+## For the security questionnaire
 
-Buy **Sheaf for Business** in Apple Business Manager (or Apple School Manager) with volume purchasing, then assign it to Macs or people from your MDM. Everything is included, there is nothing to unlock and no trial reminders, so it’s ready on first launch.
+Short answers
 
-Individuals can keep using the regular Sheaf with its free trial and one-time purchase.
+Where documents are processed
+
+On the Mac. Every action.Nothing is uploaded, so no document reaches us or any other vendor.
+
+Network use
+
+Three things, none of them documents.Checking the licence with Dodo Payments (the key and the Mac’s name, about once a day), checking sheafai.app for updates, and, when someone converts a web page file (HTML) to PDF, loading the images that page links to. See the [privacy policy](https://sheafai.app/privacy).
+
+Accounts
+
+None in the app.Nobody on the team signs in to use Sheaf.
+
+Analytics and ads
+
+None.Sheaf doesn’t report how anyone uses it.
+
+Code signing
+
+Signed and notarized by Apple.Deploy it with Jamf, Kandji, Intune, Mosyle or any MDM, like any notarized app.
+
+Originals
+
+Never changed.Every result is a new file next to the original, and every result can be undone.
+
+Requirements
+
+macOS 14 Sonoma or later.Apple silicon or Intel. The app speaks English, German, French, Spanish, Japanese and Indonesian.
+
+## Rolling it out
+
+Three steps
+
+1. 01**Install**
+
+Deploy the notarized Sheaf app with your MDM (Jamf, Kandji, Intune, Mosyle) or let people download it.
+
+2. 02**Configure**
+
+Send a configuration profile for com.vikashsingh.sheaf.direct. Settings you set are locked in Sheaf.
+
+3. 03**License**
+
+The 3-Mac plan covers up to 3 Macs per key. Rolling out to more? Email us and we’ll set your team up.
 
 ## Managed settings
 
-Send a configuration profile with the payload type com.vikashsingh.sheaf.business (or com.vikashsingh.sheaf for the regular app) from Jamf, Kandji, Intune, Mosyle or any MDM. A setting you set is locked in Sheaf’s Settings, and Settings shows “Managed by” your organization.
+com.vikashsingh.sheaf.direct
 
-| Key | Type | What it does |
-| --- | --- | --- |
-| OrganizationName | String | Shown in Settings as “Managed by …”. |
-| HiddenActions | Array of strings | Actions to remove, e.g. protect, sign. IDs: merge, compress, split, rotate, searchable, organize, sign, redact, protect, makePDF, toPDF, export, convertImage, resizeImage, number, watermark, clean, filing, fillForm, excel, unlock, certify. |
-| outputMode | String | beside (next to the original) or folder. |
-| outputFolderPath | String | Folder for results when outputMode is folder. |
-| stripMetadata | Boolean | Remove author and document info from every result. |
-| defaultCompression | String | high, balanced or small. |
-| emailLimitMB | Integer | Size for “split into email-sized parts”. Default 25. |
-| FilingLimitMB | Integer | Size limit for Court-ready PDFs. Default 35. |
-| PortalLimitKB | Integer | Size for Compress › Fit upload presets, in KB. Default follows the country: 10000 in the US, 5000 elsewhere. |
-| Country | String | Two-letter code (US, GB, IN, AU, CA, NZ, SG, ZA, AE) for certification wording, ID labels and upload size. Default: the Mac’s region. |
-| DefaultWatermarkText | String | Words for the one-tap watermark, e.g. Privileged & Confidential. |
-| BatesPrefix | String | Default Bates prefix, e.g. your matter code. |
-| DisableReviewPrompts | Boolean | Never ask for an App Store rating. |
-| DisableWatchedFolders | Boolean | Turn off folder automations. |
+Send a configuration profile with this payload type from any MDM. A key you set is locked in Sheaf’s Settings, and Settings shows “Managed by” your organization.
 
-[Download a sample configuration profile](https://sheafai.app/sheaf-managed.mobileconfig) and edit the values before you upload it to your MDM.
+sheaf-managed.mobileconfig[Download sample](https://sheafai.app/sheaf-managed.mobileconfig)
 
-## Requirements
+OrganizationName
 
-macOS 14 Sonoma or later, Apple silicon or Intel. English, German, French, Spanish, Japanese and Indonesian.
+String
 
-Questions about a rollout? [Email us](mailto:singh.vikash2310@gmail.com).
+Shown in Settings as “Managed by …”.
+
+HiddenActions
+
+Array
+
+Actions to remove, e.g. protect, sign. IDs: merge, compress, split, rotate, searchable, organize, sign, redact, protect, makePDF, toPDF, export, convertImage, resizeImage, number, watermark, clean, filing, fillForm, excel, unlock, certify.
+
+outputMode
+
+String
+
+beside (next to the original) or folder.
+
+outputFolderPath
+
+String
+
+Folder for results when outputMode is folder.
+
+stripMetadata
+
+Boolean
+
+Remove author and document info from every result.
+
+defaultCompression
+
+String
+
+high, balanced or small.
+
+emailLimitMB
+
+Integer
+
+Size for “split into email-sized parts”. Default 25.
+
+FilingLimitMB
+
+Integer
+
+Size limit for Court-ready PDFs. Default 35.
+
+PortalLimitKB
+
+Integer
+
+Size for Compress › Fit upload presets, in KB.
+
+Country
+
+String
+
+Two-letter code for certification wording, ID labels and upload sizes. Default: the Mac’s region.
+
+DefaultWatermarkText
+
+String
+
+Words for the one-tap watermark, e.g. Privileged & Confidential.
+
+BatesPrefix
+
+String
+
+Default Bates prefix, e.g. your matter code.
+
+DisableWatchedFolders
+
+Boolean
+
+Turn off folder automations.
 
 ## Questions
 
-### Does Sheaf send any document data anywhere?
+04
 
-No. Every action runs on the Mac. Sheaf has no servers and collects no data.
+Does Sheaf send any document data anywhere?
 
-### Why is there a separate business app?
+No. Every action runs on the Mac. Sheaf goes online only to check its licence and for updates, and neither sends documents.
 
-Apple’s volume purchasing doesn’t support in-app purchases, so the regular Sheaf can’t be unlocked for a whole team. Sheaf for Business is paid once per Mac with everything included.
+Can IT lock Sheaf’s settings?
 
-### Is the Bates sequence shared between people?
+Yes. Any key in the configuration profile is locked in Sheaf’s Settings, and Settings shows that it’s managed by your organization.
 
-Each Mac remembers its own next number per prefix. For a shared production, give each person their own prefix or set the start number when numbering.
+How do we license a whole team?
 
-### Does removing hidden data change how pages look?
+Each 3-Mac plan covers up to 3 Macs. For larger teams, email us and we’ll arrange licensing that fits.
 
-No. Pages look the same; author info, edit history, comments, attachments, scripts and hidden layers are removed.
+Is the Bates sequence shared between people?
+
+Each Mac remembers its own next number per prefix. For a shared production, give each person their own prefix or set the start number.
+
+## Try it on your own Mac first.
+
+Free for 7 days, every tool unlocked. No account.
+
+[Download for Mac](https://sheafai.app/download)[Talk to us about a rollout](mailto:support@sheafai.app?subject=Sheaf%20for%20teams)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

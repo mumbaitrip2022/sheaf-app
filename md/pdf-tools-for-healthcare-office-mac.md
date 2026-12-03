@@ -8,9 +8,7 @@ url: https://sheafai.app/pdf-tools-for-healthcare-office-mac
 
 Referrals, scanned records and insurance forms carry patient data. Sheaf works on them without sending them anywhere.
 
-**In short:** Sheaf helps clinics and healthcare offices on Mac redact patient names, medical record numbers, NHS and Medicare numbers and dates of birth, make scanned referrals searchable, compress scans for email and password-protect files, with everything processed on the Mac. Sheaf doesn't upload files, which keeps patient data off third-party servers; your own privacy obligations still apply.
-
-Updated 9 November 2026
+**In short:** Sheaf helps clinics and healthcare offices on Mac redact patient names, medical record numbers, NHS and Medicare numbers and dates of birth, make scanned referrals searchable, compress scans for email and password-protect files, with everything processed on the Mac. Sheaf doesn't upload files, which keeps patient data off third-party servers; your own privacy obligations still apply. Updated 9 November 2026
 
 ## What it does for you
 
@@ -34,21 +32,27 @@ Updated 9 November 2026
 
 - **Nothing is uploaded.** Every action runs on the Mac; Sheaf has no servers and no account.
 - **Originals are never changed.** Each result is a new file next to the original, with Undo.
-- **Sandboxed and reviewed by Apple.** Sheaf is sold only on the Mac App Store and opens only the files you give it.
-- **Ready for IT.** [Sheaf for Business](https://sheafai.app/business) deploys through Apple Business Manager with managed settings.
+- **Signed and notarized by Apple.** Sheaf opens only the files you give it, and needs no account.
+- **Ready for IT.** [Sheaf for teams](https://sheafai.app/business) deploys with any MDM and managed settings.
 
 See [every feature](https://sheafai.app/features).
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
-
-Free 7-day trial · then one purchase, no subscription
+Questions
 
 ## Questions
 
-### Is Sheaf HIPAA compliant?
+Is Sheaf HIPAA compliant?
 
 HIPAA applies to how your organization handles data, not to an app on its own. Sheaf processes files only on the Mac and has no servers, so it doesn't store or transmit patient data.
 
-### Does redaction work on scanned documents?
+Does redaction work on scanned documents?
 
 Yes. Sheaf reads the scanned text on the Mac, finds identifiers and deletes them from the new file.
+
+## Try it on your Mac.
+
+Free for 7 days, every tool unlocked. No account.
+
+[Download for Mac](https://sheafai.app/download)
+
+Free 7-day trial · then US$14.99 a year · [Pricing](https://sheafai.app/pricing)

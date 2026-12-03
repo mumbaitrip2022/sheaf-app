@@ -4,25 +4,31 @@ description: "Voeg meerdere pdf’s en afbeeldingen samen tot één pdf op je Ma
 url: https://sheafai.app/nl/pdf-samenvoegen-mac
 ---
 
-Pdf-tool voor Mac
-
 # Pdf’s samenvoegen op Mac, in jouw volgorde.
 
 Bonnetjes, scans, contracten en foto’s in één nette pdf. Selecteer ze in de Finder, sleep, en het is klaar voordat je het menu in Voorvertoning vindt.
 
-[Download voor Mac](https://apps.apple.com/app/id6830258390)
+[Download voor Mac](https://sheafai.app/download)
 
-**7 dagen gratis** · daarna één keer kopen, geen abonnement · macOS 14+
+**7 dagen gratis** · daarna US$ 14,99 per jaar · macOS 14+
 
-**Kort gezegd:** Om pdf’s samen te voegen op een Mac selecteer je ze in de Finder, sleep je ze, wacht je even en kies je Voeg samen in Sheaf. Je krijgt een nieuwe pdf met een bladwijzer per bestand; de originelen blijven ongewijzigd.Bijgewerkt op 13 november 2026
+**Kort gezegd:** Om pdf’s samen te voegen op een Mac selecteer je ze in de Finder, sleep je ze, wacht je even en kies je Voeg samen in Sheaf. Je krijgt een nieuwe pdf met een bladwijzer per bestand; de originelen blijven ongewijzigd. Bijgewerkt op 13 november 2026
 
-**Blijft op je Mac**Geen upload, werkt offline
+Blijft op je Mac
 
-**Geen account**Niets om aan te maken
+Geen upload, werkt offline
 
-**Origineel blijft**Elk resultaat is een nieuw bestand
+Geen account
 
-**Eenmalige aankoop**Geen abonnement
+Niets om aan te maken
+
+Origineel blijft
+
+Elk resultaat is een nieuw bestand
+
+Lage jaarprijs
+
+Altijd opzegbaar
 
 Zo werkt het
 
@@ -30,15 +36,15 @@ Zo werkt het
 
 Geen app openen, geen venster zoeken. Het gebeurt waar het bestand al staat.
 
-1. **Slepen**
+1. 01**Slepen**
 
 Begin het bestand te slepen vanuit de Finder, Mail of het bureaublad.
 
-2. **Even wachten**
+2. 02**Even wachten**
 
 Houd de aanwijzer even stil: de acties openen in een cirkel eromheen.
 
-3. **Loslaten op Voeg samen**
+3. 03**Loslaten op Voeg samen**
 
 Er verschijnt een nieuwe pdf, in de volgorde van je selectie, met bladwijzers.
 
@@ -80,6 +86,8 @@ Er wordt samengevoegd in de volgorde van je selectie. Wil je pagina’s verplaat
 
 De app is voorlopig in het Engels; hij werkt met documenten in elke taal.
 
+Vragen
+
 ## Vragen
 
 Kan ik pdf’s en JPG’s samenvoegen?
@@ -96,7 +104,8 @@ Ja. Sheaf maakt een nieuw bestand en laat de originelen ongemoeid.
 
 ## Je volgende pdf kost één seconde.
 
-Slepen, even wachten, loslaten. 7 dagen gratis, daarna van jou met één aankoop. Met Delen met gezin.
-[Download voor Mac](https://apps.apple.com/app/id6830258390)
+Slepen, even wachten, loslaten. 7 dagen gratis, daarna US$ 14,99 per jaar bij de lancering voor één Mac (US$ 34,99 voor maximaal 3 Macs).
 
-Mac App Store · macOS 14 of nieuwer · Apple silicon en Intel
+[Download voor Mac](https://sheafai.app/download)
+
+Download via sheafai.app · macOS 14 of nieuwer · Apple silicon en Intel

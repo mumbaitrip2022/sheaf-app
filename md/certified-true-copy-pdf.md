@@ -8,9 +8,7 @@ url: https://sheafai.app/certified-true-copy-pdf
 
 A certified copy is a copy that someone qualified has compared with the original and signed. The wording and who may sign depend on the country, and on who will receive it.
 
-**In short:** A certified true copy is usually marked with a sentence such as “I certify that this is a true copy of the original document seen by me”, plus the certifier's signature, name, occupation or qualification, registration number, contact details and the date. Australia expects “…sighted by me” on every page; Indian chartered accountants add a UDIN. On a Mac, Sheaf's Certify action stamps a PDF with this wording, your saved signature and details.
-
-Updated 9 November 2026
+**In short:** A certified true copy is usually marked with a sentence such as “I certify that this is a true copy of the original document seen by me”, plus the certifier's signature, name, occupation or qualification, registration number, contact details and the date. Australia expects “…sighted by me” on every page; Indian chartered accountants add a UDIN. On a Mac, Sheaf's Certify action stamps a PDF with this wording, your saved signature and details. Updated 9 November 2026
 
 ## Usual wording and certifiers
 
@@ -44,20 +42,26 @@ For Indian chartered accountants, Sheaf checks that the UDIN has 18 characters a
 - [National Notary Association: copy certification](https://www.nationalnotary.org/notary-bulletin/blog/2015/10/important-facts-notaries-copy-certification)
 - [Mondaq: commissioning vs notarizing in Canada](https://www.mondaq.com/canada/trials-amp-appeals-amp-compensation/172206/faqs-commissioning-vs-notarizing-a-document)
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
-
-Free 7-day trial · then one purchase, no subscription
+Questions
 
 ## Questions
 
-### What should a certified true copy say?
+What should a certified true copy say?
 
 Commonly “I certify that this is a true copy of the original document seen by me”, followed by the certifier's signature, name, occupation, registration number, contact details and date.
 
-### Can an accountant certify a copy?
+Can an accountant certify a copy?
 
 In the UK, Australia, New Zealand and India, accountants who are members of a professional body are commonly accepted. Check with the recipient.
 
-### What is a UDIN?
+What is a UDIN?
 
 A Unique Document Identification Number that Indian chartered accountants generate on udin.icai.org for each certificate. It has 18 characters and includes the membership number.
+
+## Try it on your Mac.
+
+Free for 7 days, every tool unlocked. No account.
+
+[Download for Mac](https://sheafai.app/download)
+
+Free 7-day trial · then US$14.99 a year · [Pricing](https://sheafai.app/pricing)

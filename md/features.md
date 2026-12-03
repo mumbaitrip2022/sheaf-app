@@ -8,9 +8,7 @@ url: https://sheafai.app/features
 
 Sheaf is a Mac app for PDF work. Start dragging a file, pause, and the actions appear around your cursor. Every action runs on your Mac: files aren't uploaded, there's no account, and the original is never changed.
 
-**In short:** Sheaf is a PDF app for macOS 14 or later that compresses, merges, splits, signs, redacts, converts and OCRs PDFs, turns bank statements into Excel, unlocks password-protected statements, adds Bates numbers and stamps certified true copies. It works offline and keeps files on the Mac. It has a free 7-day trial, then a one-time purchase.
-
-Updated 9 November 2026
+**In short:** Sheaf is a PDF app for macOS 14 or later that compresses, merges, splits, signs, redacts, converts and OCRs PDFs, turns bank statements into Excel, unlocks password-protected statements, adds Bates numbers and stamps certified true copies. It works offline and keeps files on the Mac. It has a free 7-day trial, then a yearly plan (US$14.99 a year at launch). Updated 9 November 2026
 
 ## Everyday PDF tools
 
@@ -62,7 +60,7 @@ Updated 9 November 2026
 
 **Watched folders**Drop files in a folder and Sheaf compresses, numbers or cleans them on its own.
 
-**Managed settings**IT can set defaults, hide actions and lock settings with any MDM. Deploy through Apple Business Manager.
+**Managed settings**IT can deploy Sheaf with any MDM, set defaults, hide actions and lock settings.
 
 ## How Sheaf compares
 
@@ -75,7 +73,7 @@ Updated 9 November 2026
 | Bates numbering | Yes | No | Varies |
 | Certified true copy stamp | Yes | No | No |
 | Account needed | No | No | Often |
-| Price | Free trial, then one purchase | Free | Free tiers, subscriptions |
+| Price | Free trial, then US$14.99 a year at launch | Free | Free tiers, subscriptions |
 
 ## Built for teams in
 
@@ -83,26 +81,32 @@ Updated 9 November 2026
 
 ## Requirements
 
-macOS 14 Sonoma or later, Apple silicon or Intel. In English, German, French, Spanish, Japanese and Indonesian. Family Sharing included.
+macOS 14 Sonoma or later, Apple silicon or Intel. In English, German, French, Spanish, Japanese and Indonesian. A plan covers 1 Mac, or up to 3 Macs.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
-
-Free 7-day trial · then one purchase, no subscription
+Questions
 
 ## Questions
 
-### Does Sheaf upload my PDFs?
+Does Sheaf upload my PDFs?
 
 No. Every action runs on your Mac. Sheaf has no servers and collects no data.
 
-### Is Sheaf a subscription?
+Is Sheaf a subscription?
 
-No. After the free 7-day trial, Sheaf is a one-time purchase on the Mac App Store, shared with your family through Family Sharing.
+Sheaf Pro is a yearly plan. After the free 7-day trial it is US$14.99 a year at launch (US$26.99 from 2027 for new buyers), plus tax where it applies, for one Mac (US$34.99 a year at launch for up to 3 Macs). Without it, 3 actions a day stay free.
 
-### Which countries does Sheaf support?
+Which countries does Sheaf support?
 
 All of them. Sheaf follows your Mac's region for certification wording, ID numbers and upload sizes, with built-in conventions for the United States, United Kingdom, India, Australia, Canada, New Zealand, Singapore, South Africa and the UAE.
 
-### Does Sheaf work with scanned PDFs?
+Does Sheaf work with scanned PDFs?
 
 Yes. Sheaf reads scanned pages on the Mac, so it can make them searchable, find data to redact and read scanned bank statements into Excel.
+
+## Try it on your Mac.
+
+Free for 7 days, every tool unlocked. No account.
+
+[Download for Mac](https://sheafai.app/download)
+
+Free 7-day trial · then US$14.99 a year · [Pricing](https://sheafai.app/pricing)

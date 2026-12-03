@@ -1,18 +1,20 @@
 ---
-title: "Sheaf – Compress, Merge & Sign PDFs on Mac, Offline"
-description: "Compress, merge, sign, redact and convert PDFs on your Mac in a second. 100% local: no uploads, no account, no subscription. Free 7-day trial."
+title: "Sheaf PDF – Compress, Merge & Sign PDFs on Mac, Offline"
+description: "Compress, merge, sign, redact and convert PDFs on your Mac in a second. No uploads, no account. Free for 7 days."
 url: https://sheafai.app/
 ---
 
-Works offlineNothing leaves your Mac
+PDF tools for Mac
 
 # Stop googling “compress PDF”, “merge PDF”, “sign PDF” and the rest.
 
-Drag a PDF and pause. It’s done in a second, right on your Mac. No internet needed.
+Drag a PDF. Pause. Pick what happens. Done in a second, and nothing leaves your Mac.
 
- [Download for Mac](https://apps.apple.com/app/id6830258390) [See what it does ](#actions)
+[Download](https://sheafai.app/download) [From US$14.99 a year](https://sheafai.app/pricing)
 
-Free 7-day trial · No account · macOS 14 or later
+- 7 days free
+- No account
+- macOS 14+
 
 **Finder**FileEditViewGoWindow Thu 9:41
 
@@ -32,219 +34,358 @@ Pause to see actions
 1. 1
 **Drag**
 
-Pick up any PDF, from Finder, Mail or your desktop.
+Any PDF, from anywhere.
 
 2. 2
 **Pause**
 
-Slow down for a beat. The actions open around it.
+Your actions appear.
 
 3. 3
 **Drop**
 
-Let go on one. 77.8 MB becomes 9.6 MB, right there.
+77.8 MB → 9.6 MB. Done.
 
-0.6 s42.7 MB → 3.3 MB
+01The problem
 
-100%on your Mac
+## PDF chores shouldn’t need a website.
 
-7 daysfree, unlimited
+Upload, wait, dodge ads, download. And your contract sits on a stranger’s server. Same 42.7 MB file, two ways:
 
-175countries
+**Online PDF site**Upload · process · download
 
-1purchase, forever
+**0 s**
 
-0accounts needed
+**Sheaf**On your Mac
 
-## Choose what happensto your PDF.
+**0 s**
 
-Drop files on Sheaf, pick an action, and the result appears beside the original.
+42.7 MB at a typical 10 Mbps upload. Shown at 8× speed.
 
-1.
-2.
-3.
-4.
-5.
+### Online tools
 
-**Compress**3 PDFs · 77.8 MB
+1. 01Search “compress PDF”
+2. 02Dodge the cookie banner
+3. 03Upload your file
+4. 04Sit through an ad
+5. 05Hunt in Downloads
+6. 06Hope they deleted it
 
-Saved next to the originals
+### Sheaf
 
--
+1. 01Drag
+2. 02Pause, drop on Compress
+3. 03Done, beside the original
 
-Site photos.pdf**41.2**
+One second.No upload. No account. No ads.
 
--
+02What it does
 
-Contract scan.pdf**28.4**
+## One gesture. Every PDF job.
 
--
+Compress, merge, sign, redact, OCR and convert. All on your Mac.
 
-Quarterly review.pdf**8.2**
+01/ 06
 
-Total
+### Compress
 
-**77.8** MB
+Small enough to email. Text stays sharp.
+[How to compress on Mac](https://sheafai.app/compress-pdf-mac)
 
-−88%
+02/ 06
 
-Text stays sharp and selectable.
+### Merge
 
-**Merge**4 files → Client pack.pdf
+Many files, one PDF, bookmarked.
+[How to merge on Mac](https://sheafai.app/merge-pdf-mac)
 
-22 pages · 4 bookmarks
+03/ 06
 
-Bookmarks
-1. Letter1
-2. Contract3
-3. Site photos9
-4. Quarterly review17
+### Sign
 
-**Sign**Client letter.pdf · 2 pages
+Draw it once. Sign anything in a second.
+[How to sign on Mac](https://sheafai.app/sign-pdf-mac)
 
-Signed on page 1
+04/ 06
 
-Place on
-- First page
-- Last page
-- Every page
-- Pages I choose
- Pages
+### Redact
 
-**Redact**Client letter.pdf
+Gone for real, not hidden under a box.
+[How to redact on Mac](https://sheafai.app/redact-pdf-mac)
 
-8 items removed for good
+05/ 06
 
-- Emails **2**
-- Phones **2**
-- ID numbers **1**
-- Addresses **1**
-- Bank accounts **2**
+### Make searchable
 
-**Convert**5 files
+Scans you can search, select and copy.
+[How to make searchable on Mac](https://sheafai.app/ocr-pdf-mac)
 
-5 PDFs ready
+06/ 06
 
-- **DOCX**Report.docx
-- **MD**Notes.md
-- **HTML**Article.html
-- **RTF**Minutes.rtf
-- **HEIC**IMG_2041.heic
+### Convert
 
-- **PDF**Report.pdf
-- **PDF**Notes.pdf
-- **PDF**Article.pdf
-- **PDF**Minutes.pdf
-- **PDF**IMG_2041.pdf
+PDF to Word and back. Images, web pages, more.
+[How to convert on Mac](https://sheafai.app/pdf-to-word-mac)
 
-And back againJPEGPNGHEICTextWord
+[See every action](https://sheafai.app/pdf-tools-mac)
 
-## Signatures. OCR.Passwords. And more.
+03Why Sheaf
 
-Split, straighten, protect, make searchable and automate, in the same circle.
+## Nothing leaves your Mac.
 
- **Saturday**– Sign the lease– Shrink the scans– Send to Ann
+Contracts. Payslips. Passports. The files you’d never post online are the ones PDF websites ask you to upload. Sheaf never does.
 
- **Watched**– Downloads– Scans– Invoices
+A PDF website
 
- “
+****Their server
 
-Your files never leave your Mac.
+Uploaded**0.0 MB**
 
- **Make searchable**
+Sheaf
 
-28 scanned pages**19 done**
+****Your Mac
 
-Password added. Only people you tell can open it.
+Uploaded**0 bytes**Wi-Fi off
 
- **Split**Into email-sized parts · 3 of 4
+0
 
-**Shortcuts**2/3
- Compress PDFMerge PDFsMake Searchable
+accounts
 
-## Made for Macsaround the world.
+No sign-up. No tracking.
 
-Sheaf speaks English, German, French, Spanish and Japanese. Its App Store page is in 16 languages.
+0.6 s
 
-**Ways in**Wherever your files are
+for 42.7 MB
 
-- **Drag from Finder**Any window, any screen
-- **Mail attachments**Straight from the message
-- **Photos**Drag photos out, get a PDF
-- **Menu bar**Choose files, see recent results
-- **⌃⌥S in Finder**Acts on the files you selected
+Your Mac’s chip does the work, not a server.
 
-## Your Finder, one shortcut away.
+Offline
 
-Select files and press ⌃⌥S, or drag from Mail and Photos. Sheaf works with the apps you already use.
+every action
 
-## Why people leaveonline PDF sites.
+On a plane. Behind a firewall. Anywhere.
 
-The same 42.7 MB contract, compressed two ways.
+[Why it matters](https://sheafai.app/private-pdf-tools-mac)
 
-**Online PDF site**Ready
+Starts from FinderMailPhotosMenu bar⌃⌥SServices
 
- **0 s**
+Works with PDFWordRTFMarkdownTextWeb pagesHEICJPEGPNGWebP
 
-**Sheaf**Ready
+04For your work
 
-Done in 0.6 s
- **0 s**
+## Built for the work you actually do.
 
-Upload time for 42.7 MB at 10 Mbps, a common home upload speed. Both lanes are sped up 8×.
+Pick your job.
 
-Online PDF sitesSheaf
+Law firms
 
-- Where your file goesUploaded to a company’s serverStays on your Mac
-- Big filesOften capped or behind a paywallNo size limit
-- No internetDoesn’t workWorks the same
-- AccountOften needed after a few filesNever
-- PriceOften a monthly subscriptionPay once, share with family
-- Ads and trackingCommon on free sitesNone
+Paralegal · Friday, 4:50 pm
 
-## Questions, answered.
+1,200 pages due tonight. Every one needs a Bates number. No client detail can slip through.
 
-###
+#### Today
 
-A Mac app that puts PDF tools right where you drag. Start dragging a PDF, pause, and a circle of actions opens around your cursor: compress, merge, split, sign, redact, convert, make searchable and more.
+- Acrobat Pro seats, just for Bates
+- Black boxes that leave the text underneath
+- E-filing rejects oversized files
 
-###
+#### With Sheaf
 
-No. Everything runs on your Mac, even offline. Sheaf has no account and no server that sees your files.
+- Bates-number every PDF in one pass
+- Redaction that deletes the text, scans included
+- Court-ready, under the size limit
 
-###
+ [Sheaf for law firms](https://sheafai.app/pdf-software-for-law-firms-mac)
 
-Download Sheaf free and start the 7-day trial to use everything, unlimited, without paying. After the trial you keep 3 free actions a day.
+Accountants
 
-###
+Bookkeeper · month-end
 
-One purchase, no subscription. The launch price is $14.99 (US) until December 31, then $24.99. Prices vary by country. Family Sharing is included.
+Thirty locked bank statements. Thirty spreadsheets that have to balance.
 
-###
+#### Today
 
-PDFs, Word, RTF, text, Markdown and web pages, plus images such as HEIC, PNG, WebP and JPEG.
+- Retyping rows by hand
+- A different password per client
+- Copy-paste that quietly drops a row
 
-###
+#### With Sheaf
 
-Yes. Every result can be undone, and your original files are never changed.
+- Statements to Excel, checked against the balance
+- Locked PDFs opened with saved client details
+- Rows that don’t add up, flagged
 
-###
+ [Sheaf for accountants](https://sheafai.app/pdf-software-for-accountants-mac)
 
-Yes. Drag the statement and choose Excel. Every row is checked against the running balance and any row that doesn’t add up is highlighted. Scanned and password-protected statements work too.
+HR & payroll
 
-###
+Payroll lead · payday
 
-Yes. It adds Bates numbering, real redaction, metadata removal and court-ready PDFs for legal work, and statements to Excel, unlocking client PDFs and certified true copies for accounting and finance teams.
+Forty payslips to lock. Onboarding forms full of ID numbers.
 
-###
+#### Today
 
-Yes. Certification wording, ID numbers and upload sizes follow your Mac’s region, with built-in conventions for the US, UK, India, Australia, Canada, New Zealand, Singapore, South Africa and the UAE.
+- Locking payslips one by one
+- Locked tax forms you can’t open
+- ID numbers in shared files
 
-[All questions ](https://sheafai.app/support)
+#### With Sheaf
 
-## Your PDFs, donein a second.
+- All 40 password-protected in one pass
+- Locked files opened with saved details
+- ID numbers redacted before sharing
 
-Everything free for 7 days. Then keep it with one purchase, launch price until December 31.
- [Download for Mac](https://apps.apple.com/app/id6830258390)
+ [Sheaf for HR and payroll](https://sheafai.app/pdf-tools-for-hr-payroll-mac)
 
-macOS 14 or later · No account · Nothing leaves your Mac
+Real estate
+
+Agent · offer night
+
+Offer, disclosures, twelve iPhone photos. The seller’s agent needs them tonight.
+
+#### Today
+
+- Photos aren’t PDFs
+- Too big to email
+- Bank details in the proof of funds
+
+#### With Sheaf
+
+- Photos into one clean PDF
+- Merged and shrunk to email
+- Account numbers redacted
+
+ [Sheaf for real estate](https://sheafai.app/pdf-tools-for-real-estate-mac)
+
+Healthcare
+
+Practice manager · referrals
+
+A scanned referral, a specialist waiting, and patient data that can’t go astray.
+
+#### Today
+
+- Patient data on free PDF sites
+- Scans you can’t search
+- Too big for the portal
+
+#### With Sheaf
+
+- Names, MRNs and birth dates redacted on the Mac
+- Scans made searchable
+- No uploads. Sheaf has no servers.
+
+ [Sheaf for clinics](https://sheafai.app/pdf-tools-for-healthcare-office-mac)
+
+Students
+
+Student · 11:58 pm
+
+Five photos of handwritten pages. The portal closes at midnight. Limit: 10 MB.
+
+#### Today
+
+- Five photos, not one PDF
+- “File too large”
+- Converters with daily caps
+
+#### With Sheaf
+
+- One PDF, in the right order
+- Squeezed under the limit
+- Works offline
+
+ [Sheaf for students](https://sheafai.app/pdf-tools-for-students-mac)
+
+[IT and team deployment](https://sheafai.app/business)
+
+05Pricing
+
+## Free to try. Less than a coffee a month to keep.
+
+7 days unlimited. Then 3 free actions a day, or go Pro.
+
+### Free
+
+**US$0**
+
+- 7 days, unlimited
+- Then 3 actions a day
+- No account, no card
+[Download](https://sheafai.app/download)
+
+Launch price
+
+### Sheaf Pro · 1 Mac
+
+US$26.99**US$14.99**/ year
+
+about US$1.25 a month
+
+- Unlimited actions
+- Watched folders and Shortcuts
+- Every update
+[Get Sheaf Pro](https://sheafai.app/buy)
+
+### Sheaf Pro · 3 Macs
+
+US$49.99**US$34.99**/ year
+
+- Everything in Pro
+- One key, 3 Macs
+- Laptop, desktop, family Mac
+[Get 3 Macs](https://sheafai.app/buy-3)
+
+Launch price for subscriptions started by Dec 31, 2026, locked in while you stay subscribed. From Jan 1, 2027: US$26.99 and US$49.99 a year. US dollars. Tax added at checkout where it applies. Cancel anytime. 7-day refund. [Full pricing](https://sheafai.app/pricing)
+
+- **Notarized by Apple**Opens without warnings
+- **No account**Nothing to sign up for
+- **7-day refund**Not for you? Money back
+- **Undo anything**Originals never change
+- **Made for Mac**Apple silicon and Intel
+
+06Questions
+
+## Questions.
+
+What is Sheaf?
+
+A Mac app that puts PDF tools where you drag. Pause mid-drag and a ring of actions appears: compress, merge, split, sign, redact, convert and more.
+
+Do my files get uploaded?
+
+Never. Everything runs on your Mac, even offline. No account, no servers.
+
+How does the free trial work?
+
+7 days, everything unlimited, no card. After that, 3 free actions a day.
+
+How much is Sheaf Pro?
+
+US$14.99 a year for one Mac, US$34.99 for up to three, if you subscribe by Dec 31, 2026. Your price holds while you stay subscribed. After that: US$26.99 and US$49.99. Tax added where it applies.
+
+Which files does it work with?
+
+PDF, Word, RTF, text, Markdown and web pages, plus HEIC, PNG, WebP and JPEG images.
+
+Can I undo a result?
+
+Yes. Every result can be undone. Originals are never touched.
+
+Can Sheaf turn a bank statement PDF into Excel?
+
+Yes. Drag the statement, choose Excel. Every row is checked against the running balance, and mismatches are flagged. Scanned and locked statements work too.
+
+Is Sheaf good for law firms and accountants?
+
+Yes. Bates numbering, true redaction, metadata removal and court-ready PDFs for legal. Statements to Excel, unlocking client PDFs and certified true copies for finance.
+
+[All questions and help](https://sheafai.app/support)
+
+## Your next PDF takes a second.
+
+Drag. Pause. Done. Free for 7 days.
+
+[Download](https://sheafai.app/download)
+
+macOS 14+ · Notarized by Apple · Nothing leaves your Mac

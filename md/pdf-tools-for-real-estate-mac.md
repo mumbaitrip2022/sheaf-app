@@ -8,9 +8,7 @@ url: https://sheafai.app/pdf-tools-for-real-estate-mac
 
 Offers, disclosures, leases and ID checks move fast. Sheaf turns each one into a single drag.
 
-**In short:** Sheaf helps real estate agents and property managers on Mac sign offers and leases, fill contract forms, merge disclosure packs into one PDF, turn iPhone photos of documents into PDFs, compress large files to email and redact bank details, all without uploading client documents.
-
-Updated 9 November 2026
+**In short:** Sheaf helps real estate agents and property managers on Mac sign offers and leases, fill contract forms, merge disclosure packs into one PDF, turn iPhone photos of documents into PDFs, compress large files to email and redact bank details, all without uploading client documents. Updated 9 November 2026
 
 ## What it does for you
 
@@ -36,21 +34,27 @@ Updated 9 November 2026
 
 - **Nothing is uploaded.** Every action runs on the Mac; Sheaf has no servers and no account.
 - **Originals are never changed.** Each result is a new file next to the original, with Undo.
-- **Sandboxed and reviewed by Apple.** Sheaf is sold only on the Mac App Store and opens only the files you give it.
-- **Ready for IT.** [Sheaf for Business](https://sheafai.app/business) deploys through Apple Business Manager with managed settings.
+- **Signed and notarized by Apple.** Sheaf opens only the files you give it, and needs no account.
+- **Ready for IT.** [Sheaf for teams](https://sheafai.app/business) deploys with any MDM and managed settings.
 
 See [every feature](https://sheafai.app/features).
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
-
-Free 7-day trial · then one purchase, no subscription
+Questions
 
 ## Questions
 
-### Can I combine photos and PDFs into one file?
+Can I combine photos and PDFs into one file?
 
 Yes. Select both in Finder, drag, and choose Merge.
 
-### How do I make a PDF small enough to email?
+How do I make a PDF small enough to email?
 
 Choose Compress › Fit 25 MB. If it's still too big, Split makes email-sized parts.
+
+## Try it on your Mac.
+
+Free for 7 days, every tool unlocked. No account.
+
+[Download for Mac](https://sheafai.app/download)
+
+Free 7-day trial · then US$14.99 a year · [Pricing](https://sheafai.app/pricing)

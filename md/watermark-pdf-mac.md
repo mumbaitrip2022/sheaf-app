@@ -4,25 +4,31 @@ description: "Add a text watermark like Draft, Confidential or your own words to
 url: https://sheafai.app/watermark-pdf-mac
 ---
 
-PDF tool for Mac
-
 # Watermark a PDF on every page.
 
 Mark drafts as Draft, quotes as Confidential, or send a copy with “Copy for ACME only” across every page.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** To watermark a PDF on a Mac, drag it, pause and choose Watermark in Sheaf, pick Draft, Confidential or type your own words, and save. The watermark is drawn into every page so it prints and can’t be clicked away. Preview has no watermark feature.Updated 13 November 2026
+**In short:** To watermark a PDF on a Mac, drag it, pause and choose Watermark in Sheaf, pick Draft, Confidential or type your own words, and save. The watermark is drawn into every page so it prints and can’t be clicked away. Preview has no watermark feature. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 How it works
 
@@ -30,15 +36,15 @@ How it works
 
 No app to open, no window to find. It happens where the file already is.
 
-1. **Drag**
+1. 01**Drag**
 
 Start dragging the file from Finder, Mail, Photos or your desktop.
 
-2. **Pause**
+2. 02**Pause**
 
 Hold still for a moment. Sheaf’s actions open in a circle around your cursor.
 
-3. **Choose More › Watermark**
+3. 03**Choose More › Watermark**
 
 Pick Draft or Confidential, or type your own words.
 
@@ -70,6 +76,16 @@ Drag the file, pause, let go.
 - Drawn into every page
 - Prints with the page
 
+**Sheaf for Mac**
+
+Every PDF tool, right where you drag the file.
+
+- Works offline
+- Originals never changed
+- Undo any result
+- Low yearly price, cancel anytime
+[Download for Mac](https://sheafai.app/download)
+
 ## Watermarks that stay put
 
 Some apps add watermarks as annotations anyone can select and delete. Sheaf draws the words into each page, so they print and stay with the file.
@@ -78,15 +94,7 @@ Some apps add watermarks as annotations anyone can select and delete. Sheaf draw
 
 Sending the same document to several people? Watermark a copy for each one (“Prepared for Jane Doe”) to discourage forwarding, then [add a password](https://sheafai.app/password-protect-pdf-mac).
 
-**Sheaf for Mac**
-
-Every PDF tool, right where you drag the file.
-
-- Works offline
-- Originals never changed
-- Undo any result
-- One purchase, no subscription
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Questions
 
 ## Questions
 
@@ -106,29 +114,30 @@ Keep going
 
 ## Related tools and guides
 
-[**Add page numbers**
+[01**Add page numbers**
 
 “Page 1 of 9”, headers, footers, Bates.
-](https://sheafai.app/add-page-numbers-pdf-mac)[**Password-protect PDF**
+](https://sheafai.app/add-page-numbers-pdf-mac)[02**Password-protect PDF**
 
 Lock a PDF before you send it.
-](https://sheafai.app/password-protect-pdf-mac)[**Redact PDF**
+](https://sheafai.app/password-protect-pdf-mac)[03**Redact PDF**
 
 Removes the text, not just covers it.
-](https://sheafai.app/redact-pdf-mac)[**For small business**
+](https://sheafai.app/redact-pdf-mac)[04**For small business**
 
 Invoices, contracts and receipts.
-](https://sheafai.app/pdf-tools-for-small-business-mac)[**For teachers**
+](https://sheafai.app/pdf-tools-for-small-business-mac)[05**For teachers**
 
 Worksheets, handouts and privacy.
-](https://sheafai.app/pdf-tools-for-teachers-mac)[**Remove PDF metadata**
+](https://sheafai.app/pdf-tools-for-teachers-mac)[06**Remove PDF metadata**
 
 Author, history, comments, hidden layers.
 ](https://sheafai.app/remove-pdf-metadata-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

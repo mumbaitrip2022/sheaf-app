@@ -4,25 +4,31 @@ description: "Sign PDFs on your Mac in seconds: draw your signature once, then p
 url: https://sheafai.app/sign-pdf-mac
 ---
 
-PDF tool for Mac
-
 # Sign a PDF on Mac without printing it.
 
 Leases, offer letters, school forms and invoices. Draw your signature once and put it exactly where it belongs, on any page, in seconds.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** To sign a PDF on a Mac, drag it, pause and choose Sign in Sheaf, then drag your saved signature onto the page. Sheaf keeps the signature only on your Mac and saves a new signed copy. Preview’s Markup › Sign also works for single documents.Updated 13 November 2026
+**In short:** To sign a PDF on a Mac, drag it, pause and choose Sign in Sheaf, then drag your saved signature onto the page. Sheaf keeps the signature only on your Mac and saves a new signed copy. Preview’s Markup › Sign also works for single documents. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 How it works
 
@@ -30,15 +36,15 @@ How it works
 
 No app to open, no window to find. It happens where the file already is.
 
-1. **Drag**
+1. 01**Drag**
 
 Start dragging the file from Finder, Mail, Photos or your desktop.
 
-2. **Pause**
+2. 02**Pause**
 
 Hold still for a moment. Sheaf’s actions open in a circle around your cursor.
 
-3. **Let go on Sign**
+3. 03**Let go on Sign**
 
 Drag your signature where it belongs. Choose first page, last page or every page.
 
@@ -70,6 +76,16 @@ Drag the file, pause, let go.
 - First page, last page or every page
 - Sign several PDFs in the same spot at once
 
+**Sheaf for Mac**
+
+Every PDF tool, right where you drag the file.
+
+- Works offline
+- Originals never changed
+- Undo any result
+- Low yearly price, cancel anytime
+[Download for Mac](https://sheafai.app/download)
+
 ## Sign once, reuse forever
 
 Draw your signature with the trackpad or mouse the first time. Sheaf remembers it on this Mac, so next time signing takes one drag. It’s stored locally and never uploaded.
@@ -86,15 +102,7 @@ In many countries a simple electronic signature is valid for everyday agreements
 
 If the PDF has form fields, [fill them](https://sheafai.app/fill-pdf-form-mac) before signing, then sign the completed copy.
 
-**Sheaf for Mac**
-
-Every PDF tool, right where you drag the file.
-
-- Works offline
-- Originals never changed
-- Undo any result
-- One purchase, no subscription
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Questions
 
 ## Questions
 
@@ -118,29 +126,30 @@ Keep going
 
 ## Related tools and guides
 
-[**Fill PDF forms**
+[01**Fill PDF forms**
 
 Type into forms, lock the answers.
-](https://sheafai.app/fill-pdf-form-mac)[**Merge PDFs**
+](https://sheafai.app/fill-pdf-form-mac)[02**Merge PDFs**
 
 PDFs and images into one file, with bookmarks.
-](https://sheafai.app/merge-pdf-mac)[**Password-protect PDF**
+](https://sheafai.app/merge-pdf-mac)[03**Password-protect PDF**
 
 Lock a PDF before you send it.
-](https://sheafai.app/password-protect-pdf-mac)[**Compress PDF**
+](https://sheafai.app/password-protect-pdf-mac)[04**Compress PDF**
 
 Shrink scans and decks, keep text sharp.
-](https://sheafai.app/compress-pdf-mac)[**For job seekers**
+](https://sheafai.app/compress-pdf-mac)[05**For job seekers**
 
 Résumés, applications, offer letters.
-](https://sheafai.app/pdf-tools-for-job-seekers-mac)[**For real estate**
+](https://sheafai.app/pdf-tools-for-job-seekers-mac)[06**For real estate**
 
 Sign, merge, photos to PDF.
 ](https://sheafai.app/pdf-tools-for-real-estate-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

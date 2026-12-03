@@ -1,100 +1,393 @@
 ---
-title: "Sheaf – Compresser, fusionner et signer des PDF sur Mac"
-description: "Compressez, fusionnez, divisez, signez, caviardez et convertissez vos PDF sur Mac, là où vous les faites glisser. Tout reste sur le Mac. Essai gratuit 7 jours."
+title: "Sheaf PDF – Compresser, fusionner et signer des PDF sur Mac"
+description: "Compressez, fusionnez, signez, caviardez et convertissez vos PDF sur Mac en une seconde. 100 % local : aucun envoi, aucun compte. 7 jours gratuits."
 url: https://sheafai.app/fr/
 ---
 
-App PDF pour Mac
+Outils PDF pour Mac
 
-# Arrêtez de chercher « compresser PDF » sur Google.
+# Arrêtez de chercher « compresser PDF », « fusionner PDF », « signer PDF » et le reste.
 
-Faites glisser un PDF et marquez une pause : compresser, fusionner, signer et plus s’ouvrent autour du pointeur. C’est fait en une seconde, sans Internet.
+Glissez un PDF. Une pause. Choisissez. C’est fait en une seconde, et rien ne quitte votre Mac.
 
-[Télécharger pour Mac](https://apps.apple.com/app/id6830258390)
+[Télécharger](https://sheafai.app/download) [Dès 14,99 US$ par an](https://sheafai.app/pricing)
 
-**Essai gratuit de 7 jours** · puis un seul achat, sans abonnement · macOS 14+
-
-**En bref :** Sheaf est une app PDF pour Mac : faites glisser un fichier, marquez une pause, choisissez une action. Compression, fusion, division, signature, caviardage, OCR et conversion se font entièrement sur le Mac, sans envoi ni compte.Mis à jour le 13 novembre 2026
-
-**Reste sur votre Mac**Aucun envoi, fonctionne hors ligne
-
-**Aucun compte**Rien à créer
-
-**Originaux intacts**Chaque résultat est un nouveau fichier
-
-**Achat unique**Sans abonnement
-
-Comment ça marche
-
-## Trois gestes. Environ une seconde.
-
-Aucune app à ouvrir, aucune fenêtre à chercher. Tout se passe là où se trouve le fichier.
-
-1. **Glissez**
-
-Commencez à faire glisser le fichier depuis le Finder, Mail ou le bureau.
-
-2. **Marquez une pause**
-
-Restez immobile un instant : les actions s’ouvrent en cercle autour du pointeur.
-
-3. **Relâchez**
-
-Relâchez sur une action. Le résultat apparaît à côté de l’original, avec Annuler.
-
-Ce que fait Sheaf
-
-## Les tâches PDF que vous avez vraiment.
-
-[**Compresser un PDF**
-
-Scans et présentations allégés, texte net.
-](https://sheafai.app/fr/compresser-pdf-mac)[**Fusionner des PDF**
-
-PDF et images en un seul fichier, avec signets.
-](https://sheafai.app/fr/fusionner-pdf-mac)[**Signer un PDF**
-
-Dessinez votre signature une fois, placez-la partout.
-](https://sheafai.app/fr/signer-pdf-mac)
-**Caviarder**
-
-Noms, IBAN, téléphones : vraiment supprimés, pas masqués.
-
-**Convertir**
-
-Word en PDF, PDF en Word, JPEG ou PNG.
-
-**OCR**
-
-Les PDF scannés deviennent consultables.
-
-## Vos fichiers ne quittent jamais votre Mac.
-
-Les services PDF en ligne envoient contrats, pièces d’identité et relevés bancaires sur leurs serveurs. Sheaf fait tout sur votre Mac : aucun envoi, aucun compte, aucun suivi. Il fonctionne même Wi-Fi coupé.
-
-## Gratuit 7 jours. Ensuite, elle est à vous.
-
-Pendant l’essai, tout est illimité. Ensuite, 3 actions par jour restent gratuites, ou débloquez tout avec un achat unique, sans abonnement. Partage familial inclus.
+- 7 jours gratuits
+- Sans compte
+- macOS 14+
 
 L’app est entièrement en français.
 
-## Questions
+**Finder**FichierÉditionPrésentationAllerFenêtre jeu. 9:41
 
-Sheaf envoie-t-il mes PDF sur Internet ?
+Rapports
 
-Non. Chaque action s’exécute sur votre Mac. Sheaf n’a ni serveurs ni compte.
+- Favoris
+- Bureau
+- Documents
+- Téléchargements
+- Emplacements
+- Macintosh HD
 
-Sheaf est-il un abonnement ?
+**3**
 
-Non. Essai gratuit de 7 jours, puis un achat unique sur le Mac App Store.
+Pause pour voir les actions
 
-Quels Mac sont compatibles ?
+1. 1
+**Glisser**
 
-macOS 14 Sonoma ou ultérieur, sur Apple Silicon et Intel.
+N’importe quel PDF, d’où vous voulez.
 
-## Votre prochain PDF prendra une seconde.
+2. 2
+**Pause**
 
-Glissez, marquez une pause, relâchez. Gratuit 7 jours, puis à vous pour un seul achat. Partage familial inclus.
-[Télécharger pour Mac](https://apps.apple.com/app/id6830258390)
+Vos actions apparaissent.
 
-Mac App Store · macOS 14 ou ultérieur · Apple Silicon et Intel
+3. 3
+**Lâcher**
+
+77,8 Mo → 9,6 Mo. Terminé.
+
+01Le problème
+
+## Un PDF ne devrait pas exiger un site web.
+
+Envoyer, attendre, subir les pubs, télécharger. Et votre contrat dort chez un inconnu. Le même fichier de 42,7 Mo, deux façons :
+
+**Site PDF en ligne**Envoi · traitement · téléchargement
+
+**0 s**
+
+**Sheaf**Sur votre Mac
+
+**0 s**
+
+42,7 Mo avec un envoi typique à 10 Mbit/s. Accéléré 8×.
+
+### Outils en ligne
+
+1. 01Chercher « compresser PDF »
+2. 02Fermer le bandeau cookies
+3. 03Envoyer le fichier
+4. 04Subir une pub
+5. 05Fouiller Téléchargements
+6. 06Espérer qu’il soit effacé
+
+### Sheaf
+
+1. 01Glisser
+2. 02Pause, lâcher sur Compresser
+3. 03Fini, à côté de l’original
+
+Une seconde.Sans envoi. Sans compte. Sans pub.
+
+02Ce qu’il fait
+
+## Un geste. Tous les PDF.
+
+Compresser, fusionner, signer, caviarder, OCR, convertir. Tout sur votre Mac.
+
+01/ 06
+
+### Compresser
+
+Assez léger pour un e-mail. Texte net.
+[Compresser sur Mac : comment faire](https://sheafai.app/fr/compresser-pdf-mac)
+
+02/ 06
+
+### Fusionner
+
+Plusieurs fichiers, un PDF, avec signets.
+[Fusionner sur Mac : comment faire](https://sheafai.app/fr/fusionner-pdf-mac)
+
+03/ 06
+
+### Signer
+
+Dessinez-la une fois. Signez en une seconde.
+[Signer sur Mac : comment faire](https://sheafai.app/fr/signer-pdf-mac)
+
+04/ 06
+
+### Caviarder
+
+Effacé pour de vrai, pas masqué.
+[Caviarder sur Mac : comment faire](https://sheafai.app/fr/caviarder-pdf-mac)
+
+05/ 06
+
+### Rendre consultable
+
+Des scans à chercher et copier.
+[Rendre consultable sur Mac : comment faire](https://sheafai.app/fr/ocr-pdf-mac)
+
+06/ 06
+
+### Convertir
+
+PDF vers Word et retour. Images, pages web.
+[Convertir sur Mac : comment faire](https://sheafai.app/fr/pdf-en-word-mac)
+
+[Voir toutes les actions](https://sheafai.app/pdf-tools-mac)
+
+03Pourquoi Sheaf
+
+## Rien ne quitte votre Mac.
+
+Contrats. Bulletins de paie. Passeports. Les fichiers que vous ne publieriez jamais, les sites PDF vous demandent de les envoyer. Sheaf, jamais.
+
+Un site PDF
+
+****Leur serveur
+
+Envoyé**0.0 MB**
+
+Sheaf
+
+****Votre Mac
+
+Envoyé**0 octet**Wi-Fi coupé
+
+0
+
+compte à créer
+
+Aucune inscription. Aucun pistage.
+
+0,6 s
+
+pour 42,7 Mo
+
+La puce de votre Mac fait le travail, pas un serveur.
+
+Hors ligne
+
+chaque action
+
+En avion. Derrière un pare-feu. Partout.
+
+[Pourquoi c’est important](https://sheafai.app/fr/pdf-sans-envoi-en-ligne-mac)
+
+Se lance depuis FinderMailPhotosBarre des menus⌃⌥SServices
+
+Fonctionne avec PDFWordRTFMarkdownTextWeb pagesHEICJPEGPNGWebP
+
+04Pour votre métier
+
+## Pensé pour votre vrai travail.
+
+Choisissez votre métier.
+
+Avocats
+
+Assistante juridique · vendredi, 16 h 50
+
+1 200 pages pour ce soir. Chacune numérotée. Aucune donnée client ne doit filer.
+
+#### Aujourd’hui
+
+- Des licences Acrobat Pro juste pour numéroter
+- Des cadres noirs qui laissent le texte dessous
+- Le greffe refuse les fichiers trop lourds
+
+#### Avec Sheaf
+
+- Numérotation Bates de tous les PDF d’un coup
+- Un caviardage qui efface le texte, scans compris
+- Conformes, sous la limite de taille
+
+ [Sheaf pour les cabinets d’avocats](https://sheafai.app/pdf-software-for-law-firms-mac)
+
+Comptables
+
+Comptable · clôture du mois
+
+Trente relevés verrouillés. Trente tableurs qui doivent tomber juste.
+
+#### Aujourd’hui
+
+- Ressaisir ligne par ligne
+- Un mot de passe par client
+- Un copier-coller qui perd une ligne
+
+#### Avec Sheaf
+
+- Relevés vers Excel, vérifiés avec le solde
+- PDF verrouillés ouverts avec les infos client
+- Les lignes fausses, signalées
+
+ [Sheaf pour les experts-comptables](https://sheafai.app/pdf-software-for-accountants-mac)
+
+RH & paie
+
+Responsable paie · jour de paie
+
+Quarante bulletins à protéger. Des dossiers d’embauche pleins de numéros.
+
+#### Aujourd’hui
+
+- Protéger les bulletins un par un
+- Des formulaires fiscaux verrouillés
+- Des numéros d’identité partagés
+
+#### Avec Sheaf
+
+- Les 40 protégés d’un coup
+- Fichiers verrouillés ouverts avec les infos enregistrées
+- Numéros caviardés avant envoi
+
+ [Sheaf pour les RH et la paie](https://sheafai.app/pdf-tools-for-hr-payroll-mac)
+
+Immobilier
+
+Agent · soir d’offre
+
+Offre, diagnostics, douze photos iPhone. Le vendeur les attend ce soir.
+
+#### Aujourd’hui
+
+- Des photos ne sont pas des PDF
+- Trop lourd pour un e-mail
+- Des coordonnées bancaires dans la preuve de fonds
+
+#### Avec Sheaf
+
+- Les photos en un PDF propre
+- Fusionné et allégé pour l’e-mail
+- Numéros de compte caviardés
+
+ [Sheaf pour l’immobilier](https://sheafai.app/pdf-tools-for-real-estate-mac)
+
+Santé
+
+Secrétaire médicale · adressages
+
+Un courrier scanné, un spécialiste qui attend, et des données patient qui ne doivent pas s’égarer.
+
+#### Aujourd’hui
+
+- Données patient sur des sites gratuits
+- Des scans impossibles à chercher
+- Trop lourd pour le portail
+
+#### Avec Sheaf
+
+- Noms, dossiers, dates de naissance caviardés sur le Mac
+- Scans rendus consultables
+- Aucun envoi. Sheaf n’a pas de serveurs.
+
+ [Sheaf pour les cabinets médicaux](https://sheafai.app/pdf-tools-for-healthcare-office-mac)
+
+Étudiants
+
+Étudiante · 23 h 58
+
+Cinq photos de pages manuscrites. La plateforme ferme à minuit. Limite : 10 Mo.
+
+#### Aujourd’hui
+
+- Cinq photos, pas un PDF
+- « Fichier trop volumineux »
+- Des convertisseurs limités par jour
+
+#### Avec Sheaf
+
+- Un PDF, dans l’ordre
+- Sous la limite
+- Fonctionne hors ligne
+
+ [Sheaf pour les étudiants](https://sheafai.app/pdf-tools-for-students-mac)
+
+[Déploiement pour les équipes et l’IT](https://sheafai.app/business)
+
+05Tarifs
+
+## Gratuit à l’essai. Moins qu’un café par mois ensuite.
+
+7 jours illimités. Puis 3 actions gratuites par jour, ou Pro.
+
+### Gratuit
+
+**0 US$**
+
+- 7 jours, illimité
+- Puis 3 actions par jour
+- Ni compte, ni carte
+[Télécharger](https://sheafai.app/download)
+
+Prix de lancement
+
+### Sheaf Pro · 1 Mac
+
+US$26.99**US$14.99**/ an
+
+environ 1,25 US$ par mois
+
+- Actions illimitées
+- Dossiers surveillés et Raccourcis
+- Toutes les mises à jour
+[Prendre Sheaf Pro](https://sheafai.app/buy)
+
+### Sheaf Pro · 3 Mac
+
+US$49.99**US$34.99**/ an
+
+- Tout Pro
+- Une clé, 3 Mac
+- Portable, fixe, Mac familial
+[Prendre 3 Mac](https://sheafai.app/buy-3)
+
+Prix de lancement pour un abonnement avant le 31/12/2026, garanti tant qu’il est actif. Dès le 1/1/2027 : 26,99 US$ et 49,99 US$ par an. Dollars US. Taxes ajoutées au paiement si applicables. Résiliable à tout moment. Remboursé sous 7 jours. [Tous les tarifs](https://sheafai.app/pricing)
+
+- **Notarisée par Apple**S’ouvre sans alerte
+- **Sans compte**Rien à créer
+- **Remboursé sous 7 jours**Pas convaincu ? Remboursé
+- **Tout s’annule**Les originaux ne bougent pas
+- **Faite pour Mac**Apple Silicon et Intel
+
+06Questions
+
+## Questions.
+
+Qu’est-ce que Sheaf ?
+
+Une app Mac qui place les outils PDF là où vous glissez. Une pause, et un cercle d’actions apparaît : compresser, fusionner, diviser, signer, caviarder, convertir et plus.
+
+Mes fichiers sont-ils envoyés ?
+
+Jamais. Tout se passe sur votre Mac, même hors ligne. Ni compte, ni serveur.
+
+Comment marche l’essai ?
+
+7 jours, tout illimité, sans carte. Ensuite, 3 actions gratuites par jour.
+
+Combien coûte Sheaf Pro ?
+
+14,99 US$ par an pour un Mac, 34,99 US$ pour trois, si vous vous abonnez avant le 31/12/2026. Le prix tient tant que vous restez abonné. Ensuite 26,99 US$ et 49,99 US$. Taxes si applicables.
+
+Quels fichiers ?
+
+PDF, Word, RTF, texte, Markdown, pages web, ainsi que HEIC, PNG, WebP et JPEG.
+
+Puis-je annuler ?
+
+Oui, chaque résultat. Les originaux ne sont jamais modifiés.
+
+Sheaf peut-il convertir un relevé bancaire PDF en Excel ?
+
+Oui. Glissez le relevé et choisissez Excel. Chaque ligne est vérifiée avec le solde courant et les écarts sont surlignés. Les relevés scannés ou protégés fonctionnent aussi.
+
+Sheaf convient-il aux avocats et aux comptables ?
+
+Oui. Numérotation Bates, vrai caviardage, suppression des métadonnées et PDF conformes pour le juridique ; relevés vers Excel, déverrouillage des PDF clients et copies certifiées conformes pour la comptabilité.
+
+[Toutes les questions et l’aide](https://sheafai.app/support)
+
+## Votre prochain PDF prend une seconde.
+
+Glisser. Pause. Fini. 7 jours gratuits.
+
+[Télécharger](https://sheafai.app/download)
+
+macOS 14+ · Notarisée par Apple · Rien ne quitte votre Mac

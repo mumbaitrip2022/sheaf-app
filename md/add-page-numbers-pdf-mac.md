@@ -4,25 +4,31 @@ description: "Add page numbers, headers and footers to PDFs on your Mac: “Page
 url: https://sheafai.app/add-page-numbers-pdf-mac
 ---
 
-PDF tool for Mac
-
 # Add page numbers to a PDF in any corner.
 
 “Page 3 of 12” on a contract, chapter numbers on a thesis, exhibit labels on a legal bundle. Preview can’t do it; Sheaf does it in one drag.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** To add page numbers to a PDF on a Mac, drag it, pause and choose Number pages in Sheaf, pick a style like “Page 1 of 9” and a corner, and save. You can skip the first page and add the file name or date. Preview has no page-numbering feature.Updated 13 November 2026
+**In short:** To add page numbers to a PDF on a Mac, drag it, pause and choose Number pages in Sheaf, pick a style like “Page 1 of 9” and a corner, and save. You can skip the first page and add the file name or date. Preview has no page-numbering feature. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 How it works
 
@@ -30,15 +36,15 @@ How it works
 
 No app to open, no window to find. It happens where the file already is.
 
-1. **Drag**
+1. 01**Drag**
 
 Start dragging the file from Finder, Mail, Photos or your desktop.
 
-2. **Pause**
+2. 02**Pause**
 
 Hold still for a moment. Sheaf’s actions open in a circle around your cursor.
 
-3. **Choose More › Number pages**
+3. 03**Choose More › Number pages**
 
 Pick the style and corner; skip the cover if you like.
 
@@ -70,6 +76,16 @@ Drag the file, pause, let go.
 - Any corner, header or footer
 - Skip the cover page
 
+**Sheaf for Mac**
+
+Every PDF tool, right where you drag the file.
+
+- Works offline
+- Originals never changed
+- Undo any result
+- Low yearly price, cancel anytime
+[Download for Mac](https://sheafai.app/download)
+
 ## Styles
 
 - **Page numbers**: 1, Page 1, or Page 1 of 9.
@@ -80,15 +96,7 @@ Drag the file, pause, let go.
 
 Numbers are drawn onto the page, and the existing text and links keep working.
 
-**Sheaf for Mac**
-
-Every PDF tool, right where you drag the file.
-
-- Works offline
-- Originals never changed
-- Undo any result
-- One purchase, no subscription
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Questions
 
 ## Questions
 
@@ -108,29 +116,30 @@ Keep going
 
 ## Related tools and guides
 
-[**Reorder & delete pages**
+[01**Reorder & delete pages**
 
 Across several PDFs, then save one.
-](https://sheafai.app/organize-pdf-pages-mac)[**Watermark PDF**
+](https://sheafai.app/organize-pdf-pages-mac)[02**Watermark PDF**
 
 Draft, Confidential or your own words.
-](https://sheafai.app/watermark-pdf-mac)[**Merge PDFs**
+](https://sheafai.app/watermark-pdf-mac)[03**Merge PDFs**
 
 PDFs and images into one file, with bookmarks.
-](https://sheafai.app/merge-pdf-mac)[**For law firms**
+](https://sheafai.app/merge-pdf-mac)[04**For law firms**
 
 Bates, redaction, court-ready PDFs.
-](https://sheafai.app/pdf-software-for-law-firms-mac)[**For students**
+](https://sheafai.app/pdf-software-for-law-firms-mac)[05**For students**
 
 Assignments, scans and forms.
-](https://sheafai.app/pdf-tools-for-students-mac)[**Word to PDF**
+](https://sheafai.app/pdf-tools-for-students-mac)[06**Word to PDF**
 
 Word, RTF, text and web pages to PDF.
 ](https://sheafai.app/word-to-pdf-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

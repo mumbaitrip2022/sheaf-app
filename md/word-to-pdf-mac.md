@@ -4,25 +4,31 @@ description: "Turn Word documents, RTF, OpenDocument, text, Markdown and web pag
 url: https://sheafai.app/word-to-pdf-mac
 ---
 
-PDF tool for Mac
-
 # Word to PDF on Mac, no Word needed.
 
 Résumés, letters and reports become PDFs that look the same everywhere. Drag ten documents at once and get ten PDFs.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** To convert Word to PDF on a Mac, drag the .docx (or several), pause and choose Convert to PDF in Sheaf. It lays out Word, RTF, OpenDocument, text and Markdown with their own page size and margins, and renders HTML files too. Word and Pages can also export one file at a time.Updated 13 November 2026
+**In short:** To convert Word to PDF on a Mac, drag the .docx (or several), pause and choose Convert to PDF in Sheaf. It lays out Word, RTF, OpenDocument, text and Markdown with their own page size and margins, and renders HTML files too. Word and Pages can also export one file at a time. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 How it works
 
@@ -30,15 +36,15 @@ How it works
 
 No app to open, no window to find. It happens where the file already is.
 
-1. **Drag**
+1. 01**Drag**
 
 Start dragging the file from Finder, Mail, Photos or your desktop.
 
-2. **Pause**
+2. 02**Pause**
 
 Hold still for a moment. Sheaf’s actions open in a circle around your cursor.
 
-3. **Let go on Convert to PDF**
+3. 03**Let go on Convert to PDF**
 
 A PDF appears next to each document, ready to send.
 
@@ -70,11 +76,21 @@ Drag the file, pause, let go.
 - .docx, .doc, .rtf, .odt, .txt, .md, .html
 - No Word or Pages needed
 
+**Sheaf for Mac**
+
+Every PDF tool, right where you drag the file.
+
+- Works offline
+- Originals never changed
+- Undo any result
+- Low yearly price, cancel anytime
+[Download for Mac](https://sheafai.app/download)
+
 ## Which files work
 
 Word (.docx and .doc), RTF, OpenDocument text (.odt), plain text, Markdown and web pages (.html, .webarchive). Sheaf uses the page size and margins saved in the file, and keeps lists, tables and images in place.
 
-Pages, Keynote and Numbers files aren’t converted by the Mac App Store version; export those from the app itself.
+Pages, Keynote and Numbers files, and PowerPoint and Excel files, are turned into PDFs by Apple’s own app for that format, so that app needs to be on your Mac.
 
 ## When to use the app instead
 
@@ -84,15 +100,7 @@ For a document with a complicated design (custom fonts not on your Mac, text box
 
 Combine the PDFs into one with [Merge](https://sheafai.app/merge-pdf-mac), add [page numbers](https://sheafai.app/add-page-numbers-pdf-mac), or [remove the author name](https://sheafai.app/remove-pdf-metadata-mac) before sending.
 
-**Sheaf for Mac**
-
-Every PDF tool, right where you drag the file.
-
-- Works offline
-- Originals never changed
-- Undo any result
-- One purchase, no subscription
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Questions
 
 ## Questions
 
@@ -106,35 +114,36 @@ Yes. Select them all in Finder, drag, and choose Convert to PDF. Each gets its o
 
 Does it work with Pages files?
 
-Not in the Mac App Store version. In Pages, use File › Export To › PDF.
+Yes. Sheaf asks Pages to export the PDF, so Pages needs to be installed. Keynote and Numbers files work the same way.
 
 Keep going
 
 ## Related tools and guides
 
-[**PDF to Word**
+[01**PDF to Word**
 
 Get the text into an editable .docx.
-](https://sheafai.app/pdf-to-word-mac)[**Merge PDFs**
+](https://sheafai.app/pdf-to-word-mac)[02**Merge PDFs**
 
 PDFs and images into one file, with bookmarks.
-](https://sheafai.app/merge-pdf-mac)[**Remove PDF metadata**
+](https://sheafai.app/merge-pdf-mac)[03**Remove PDF metadata**
 
 Author, history, comments, hidden layers.
-](https://sheafai.app/remove-pdf-metadata-mac)[**Add page numbers**
+](https://sheafai.app/remove-pdf-metadata-mac)[04**Add page numbers**
 
 “Page 1 of 9”, headers, footers, Bates.
-](https://sheafai.app/add-page-numbers-pdf-mac)[**For job seekers**
+](https://sheafai.app/add-page-numbers-pdf-mac)[05**For job seekers**
 
 Résumés, applications, offer letters.
-](https://sheafai.app/pdf-tools-for-job-seekers-mac)[**For students**
+](https://sheafai.app/pdf-tools-for-job-seekers-mac)[06**For students**
 
 Assignments, scans and forms.
 ](https://sheafai.app/pdf-tools-for-students-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

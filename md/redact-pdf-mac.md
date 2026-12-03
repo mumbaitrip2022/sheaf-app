@@ -4,25 +4,31 @@ description: "Permanently remove names, emails, phone, card and account numbers 
 url: https://sheafai.app/redact-pdf-mac
 ---
 
-PDF tool for Mac
-
 # Redact a PDF on Mac. Really redact it.
 
 Drawing a black box over text is not redaction: the words underneath can still be copied. Real redaction deletes them from the file.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** To redact a PDF on a Mac, drag it, pause and choose Redact in Sheaf. It finds names, emails, phone, card, account and ID numbers, you review them, and the text under each mark is deleted from the new copy.Updated 13 November 2026
+**In short:** To redact a PDF on a Mac, drag it, pause and choose Redact in Sheaf. It finds names, emails, phone, card, account and ID numbers, you review them, and the text under each mark is deleted from the new copy. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 How it works
 
@@ -30,15 +36,15 @@ How it works
 
 No app to open, no window to find. It happens where the file already is.
 
-1. **Drag**
+1. 01**Drag**
 
 Start dragging the file from Finder, Mail, Photos or your desktop.
 
-2. **Pause**
+2. 02**Pause**
 
 Hold still for a moment. Sheaf’s actions open in a circle around your cursor.
 
-3. **Review and save**
+3. 03**Review and save**
 
 Sheaf lists what it found. Add or remove items, then save a redacted copy.
 
@@ -70,6 +76,16 @@ Drag the file, pause, let go.
 - Deletes the text underneath, also in scans
 - Original kept unchanged
 
+**Sheaf for Mac**
+
+Every PDF tool, right where you drag the file.
+
+- Works offline
+- Originals never changed
+- Undo any result
+- Low yearly price, cancel anytime
+[Download for Mac](https://sheafai.app/download)
+
 ## Why black boxes fail
 
 If you cover text with a shape in a PDF editor, the original text usually stays in the file. Anyone can select it, copy it, or delete the shape. This has leaked court filings and government documents more than once.
@@ -82,15 +98,7 @@ Names, email addresses, phone numbers, payment card numbers, bank account number
 
 A PDF can carry the author’s name, edit history, comments and attachments. Before sending a redacted file outside, [remove hidden data](https://sheafai.app/remove-pdf-metadata-mac) too.
 
-**Sheaf for Mac**
-
-Every PDF tool, right where you drag the file.
-
-- Works offline
-- Originals never changed
-- Undo any result
-- One purchase, no subscription
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Questions
 
 ## Questions
 
@@ -114,29 +122,30 @@ Keep going
 
 ## Related tools and guides
 
-[**Remove PDF metadata**
+[01**Remove PDF metadata**
 
 Author, history, comments, hidden layers.
-](https://sheafai.app/remove-pdf-metadata-mac)[**Password-protect PDF**
+](https://sheafai.app/remove-pdf-metadata-mac)[02**Password-protect PDF**
 
 Lock a PDF before you send it.
-](https://sheafai.app/password-protect-pdf-mac)[**OCR a scanned PDF**
+](https://sheafai.app/password-protect-pdf-mac)[03**OCR a scanned PDF**
 
 Make scans searchable and copyable.
-](https://sheafai.app/ocr-pdf-mac)[**For law firms**
+](https://sheafai.app/ocr-pdf-mac)[04**For law firms**
 
 Bates, redaction, court-ready PDFs.
-](https://sheafai.app/pdf-software-for-law-firms-mac)[**For healthcare offices**
+](https://sheafai.app/pdf-software-for-law-firms-mac)[05**For healthcare offices**
 
 Patient privacy, searchable scans.
-](https://sheafai.app/pdf-tools-for-healthcare-office-mac)[**For teachers**
+](https://sheafai.app/pdf-tools-for-healthcare-office-mac)[06**For teachers**
 
 Worksheets, handouts and privacy.
 ](https://sheafai.app/pdf-tools-for-teachers-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

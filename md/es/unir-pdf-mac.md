@@ -4,25 +4,31 @@ description: "Combina varios PDF e imágenes en un solo PDF en tu Mac, en el ord
 url: https://sheafai.app/es/unir-pdf-mac
 ---
 
-Herramienta PDF para Mac
-
 # Unir PDF en Mac, en el orden que elijas.
 
 Recibos, escaneos, contratos y fotos en un solo PDF. Selecciónalos en el Finder, arrastra y listo, antes de encontrar el menú en Vista Previa.
 
-[Descargar para Mac](https://apps.apple.com/app/id6830258390)
+[Descargar para Mac](https://sheafai.app/download)
 
-**Prueba gratis de 7 días** · después una sola compra, sin suscripción · macOS 14+
+**Prueba gratis de 7 días** · después 14,99 US$ al año · macOS 14+
 
-**En resumen:** Para unir PDF en Mac, selecciónalos en el Finder, arrástralos, haz una pausa y elige Unir en Sheaf. Obtienes un PDF nuevo con un marcador por archivo; los originales no cambian.Actualizado el 13 de noviembre de 2026
+**En resumen:** Para unir PDF en Mac, selecciónalos en el Finder, arrástralos, haz una pausa y elige Unir en Sheaf. Obtienes un PDF nuevo con un marcador por archivo; los originales no cambian. Actualizado el 13 de noviembre de 2026
 
-**Se queda en tu Mac**Sin subir nada, funciona sin conexión
+Se queda en tu Mac
 
-**Sin cuenta**Nada que registrar
+Sin subir nada, funciona sin conexión
 
-**Originales intactos**Cada resultado es un archivo nuevo
+Sin cuenta
 
-**Pago único**Sin suscripción
+Nada que registrar
+
+Originales intactos
+
+Cada resultado es un archivo nuevo
+
+Precio anual bajo
+
+Cancela cuando quieras
 
 Cómo funciona
 
@@ -30,15 +36,15 @@ Cómo funciona
 
 Sin abrir apps ni buscar ventanas. Ocurre donde ya está el archivo.
 
-1. **Arrastra**
+1. 01**Arrastra**
 
 Empieza a arrastrar el archivo desde el Finder, Mail o el escritorio.
 
-2. **Haz una pausa**
+2. 02**Haz una pausa**
 
 Quédate quieto un momento: las acciones se abren en círculo alrededor del puntero.
 
-3. **Suelta sobre Unir**
+3. 03**Suelta sobre Unir**
 
 Aparece un PDF nuevo, en el orden de tu selección, con marcadores.
 
@@ -80,6 +86,8 @@ Se unen en el orden de tu selección. Para mover, girar o borrar páginas, elige
 
 La app está totalmente en español.
 
+Preguntas
+
 ## Preguntas
 
 ¿Puedo unir PDF y JPG?
@@ -96,7 +104,8 @@ Sí. Sheaf crea un archivo nuevo y no toca los originales.
 
 ## Tu próximo PDF tarda un segundo.
 
-Arrastra, haz una pausa, suelta. Gratis 7 días y después tuya con una sola compra. Incluye En familia.
-[Descargar para Mac](https://apps.apple.com/app/id6830258390)
+Arrastra, haz una pausa, suelta. Gratis 7 días y después 14,99 US$ al año en el lanzamiento para un Mac (34,99 US$ para hasta 3 Mac).
 
-Mac App Store · macOS 14 o posterior · Apple Silicon e Intel
+[Descargar para Mac](https://sheafai.app/download)
+
+Descarga en sheafai.app · macOS 14 o posterior · Apple Silicon e Intel

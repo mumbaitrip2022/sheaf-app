@@ -4,25 +4,31 @@ description: "Type into PDF forms on your Mac, then save a copy with the answers
 url: https://sheafai.app/fill-pdf-form-mac
 ---
 
-PDF tool for Mac
-
 # Fill in a PDF form without printing.
 
 Applications, school forms, tax forms, rental forms: type the answers, sign, and send a copy where the answers can’t be edited.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** To fill out a PDF form on a Mac, drag it, pause and choose Fill form in Sheaf, type into the fields, then save a copy (optionally with the answers locked into the page). Preview also lets you type into form fields.Updated 13 November 2026
+**In short:** To fill out a PDF form on a Mac, drag it, pause and choose Fill form in Sheaf, type into the fields, then save a copy (optionally with the answers locked into the page). Preview also lets you type into form fields. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 How it works
 
@@ -30,15 +36,15 @@ How it works
 
 No app to open, no window to find. It happens where the file already is.
 
-1. **Drag**
+1. 01**Drag**
 
 Start dragging the file from Finder, Mail, Photos or your desktop.
 
-2. **Pause**
+2. 02**Pause**
 
 Hold still for a moment. Sheaf’s actions open in a circle around your cursor.
 
-3. **Choose More › Fill form**
+3. 03**Choose More › Fill form**
 
 Type the answers, then save, or lock them so they can’t change.
 
@@ -70,6 +76,16 @@ Drag the file, pause, let go.
 - Lock the answers into the page
 - Sign the completed copy
 
+**Sheaf for Mac**
+
+Every PDF tool, right where you drag the file.
+
+- Works offline
+- Originals never changed
+- Undo any result
+- Low yearly price, cancel anytime
+[Download for Mac](https://sheafai.app/download)
+
 ## Lock the answers
 
 A filled form usually stays editable: anyone can change an answer. Choosing to lock (flatten) the answers draws them into the page, which is what many offices and courts ask for.
@@ -82,15 +98,7 @@ Scanned forms have no fields to type into. Print-and-scan is the fallback, or as
 
 Finish by [signing the PDF](https://sheafai.app/sign-pdf-mac), and [compress](https://sheafai.app/compress-pdf-mac) it if it must be uploaded.
 
-**Sheaf for Mac**
-
-Every PDF tool, right where you drag the file.
-
-- Works offline
-- Originals never changed
-- Undo any result
-- One purchase, no subscription
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Questions
 
 ## Questions
 
@@ -110,29 +118,30 @@ Keep going
 
 ## Related tools and guides
 
-[**Sign PDF**
+[01**Sign PDF**
 
 Draw once, place it anywhere.
-](https://sheafai.app/sign-pdf-mac)[**Compress PDF**
+](https://sheafai.app/sign-pdf-mac)[02**Compress PDF**
 
 Shrink scans and decks, keep text sharp.
-](https://sheafai.app/compress-pdf-mac)[**Merge PDFs**
+](https://sheafai.app/compress-pdf-mac)[03**Merge PDFs**
 
 PDFs and images into one file, with bookmarks.
-](https://sheafai.app/merge-pdf-mac)[**For home paperwork**
+](https://sheafai.app/merge-pdf-mac)[04**For home paperwork**
 
 Taxes, leases, school forms.
-](https://sheafai.app/pdf-tools-for-home-paperwork-mac)[**For students**
+](https://sheafai.app/pdf-tools-for-home-paperwork-mac)[05**For students**
 
 Assignments, scans and forms.
-](https://sheafai.app/pdf-tools-for-students-mac)[**Upload size limits**
+](https://sheafai.app/pdf-tools-for-students-mac)[06**Upload size limits**
 
 IRS, USCIS, ATO and more, with sources.
 ](https://sheafai.app/pdf-size-limits-government-portals)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

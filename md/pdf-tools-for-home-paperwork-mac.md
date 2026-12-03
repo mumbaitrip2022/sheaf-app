@@ -4,46 +4,52 @@ description: "Taxes, leases, insurance claims, school and visa forms: scan, merg
 url: https://sheafai.app/pdf-tools-for-home-paperwork-mac
 ---
 
-Made for home paperwork
-
 # Household paperwork, finally easy.
 
 The tax return, the lease, the insurance claim with twelve photos, the school form due tomorrow. Each one in a single drag.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** Families use Sheaf for household paperwork: turning photos of documents into PDFs, signing leases and school forms, compressing files for government and insurance upload limits, and password-protecting tax documents. One purchase covers the family with Family Sharing.Updated 13 November 2026
+**In short:** Families use Sheaf for household paperwork: turning photos of documents into PDFs, signing leases and school forms, compressing files for government and insurance upload limits, and password-protecting tax documents. The 3-Mac plan covers up to 3 Macs in the family. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 What it does for you
 
 ## The PDF jobs home paperwork actually have.
 
-[**Photos to PDF**
+[01**Photos to PDF**
 
 Snap documents with your iPhone, make one PDF.
-](https://sheafai.app/jpg-to-pdf-mac)[**Sign leases and forms**
+](https://sheafai.app/jpg-to-pdf-mac)[02**Sign leases and forms**
 
 No printer, no scanner.
-](https://sheafai.app/sign-pdf-mac)[**Upload limits**
+](https://sheafai.app/sign-pdf-mac)[03**Upload limits**
 
 Fit tax and visa portal size limits.
-](https://sheafai.app/pdf-size-limits-government-portals)[**Protect tax files**
+](https://sheafai.app/pdf-size-limits-government-portals)[04**Protect tax files**
 
 Lock returns and IDs with a password.
-](https://sheafai.app/password-protect-pdf-mac)[**Fill in forms**
+](https://sheafai.app/password-protect-pdf-mac)[05**Fill in forms**
 
 Type answers, lock them, sign.
-](https://sheafai.app/fill-pdf-form-mac)[**Open locked statements**
+](https://sheafai.app/fill-pdf-form-mac)[06**Open locked statements**
 
 Bank PDFs that need your details.
 ](https://sheafai.app/unlock-password-protected-pdf-mac)
@@ -52,25 +58,17 @@ A typical week
 
 ## From pile of files to done.
 
-1. **Collect**
+1. 01**Collect**
 
 Photograph receipts and letters; drag them from Photos and choose Make PDF.
 
-2. **Complete**
+2. 02**Complete**
 
 Fill the form, sign it, and merge it with the supporting documents.
 
-3. **Send**
+3. 03**Send**
 
 Compress to the portal’s limit, or password-protect it for email.
-
-## One purchase for the family
-
-Sheaf is free for 7 days, then a one-time purchase. Family Sharing lets up to five other family members use it on their Macs at no extra cost.
-
-## Private by design
-
-Tax returns, passports and medical letters never leave your Mac: Sheaf has no servers and no account.
 
 **Why Sheaf**
 
@@ -79,8 +77,18 @@ Built for the files you’d rather not upload.
 - Nothing leaves your Mac
 - No account to create
 - Works offline
-- Family Sharing included
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+- One plan for up to 3 Macs
+[Download for Mac](https://sheafai.app/download)
+
+## One plan for the family’s Macs
+
+Sheaf is free for 7 days, then Sheaf Pro is US$14.99 a year at launch for one Mac, or US$34.99 for up to 3 Macs.
+
+## Private by design
+
+Tax returns, passports and medical letters never leave your Mac: Sheaf has no servers and no account.
+
+Questions
 
 ## Questions
 
@@ -88,9 +96,9 @@ How do I scan documents to PDF on a Mac without a scanner?
 
 Photograph them with your iPhone, drag the photos into Sheaf and choose Make PDF. Continuity Camera can also scan straight into Finder.
 
-Can my family share one purchase?
+Can my family share one plan?
 
-Yes. Sheaf supports Family Sharing.
+Yes, with the 3-Mac plan. Enter the same licence key on each Mac.
 
 How do I make a PDF small enough for a tax or visa portal?
 
@@ -100,29 +108,30 @@ Keep going
 
 ## Related
 
-[**JPG to PDF**
+[01**JPG to PDF**
 
 Photos and scans into one PDF.
-](https://sheafai.app/jpg-to-pdf-mac)[**Sign PDF**
+](https://sheafai.app/jpg-to-pdf-mac)[02**Sign PDF**
 
 Draw once, place it anywhere.
-](https://sheafai.app/sign-pdf-mac)[**Upload size limits**
+](https://sheafai.app/sign-pdf-mac)[03**Upload size limits**
 
 IRS, USCIS, ATO and more, with sources.
-](https://sheafai.app/pdf-size-limits-government-portals)[**Unlock a PDF**
+](https://sheafai.app/pdf-size-limits-government-portals)[04**Unlock a PDF**
 
 Open statements and payslips you’re allowed to.
-](https://sheafai.app/unlock-password-protected-pdf-mac)[**Fill PDF forms**
+](https://sheafai.app/unlock-password-protected-pdf-mac)[05**Fill PDF forms**
 
 Type into forms, lock the answers.
-](https://sheafai.app/fill-pdf-form-mac)[**For students**
+](https://sheafai.app/fill-pdf-form-mac)[06**For students**
 
 Assignments, scans and forms.
 ](https://sheafai.app/pdf-tools-for-students-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

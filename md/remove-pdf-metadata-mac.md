@@ -4,25 +4,31 @@ description: "Remove author name, edit history, comments, attachments, scripts a
 url: https://sheafai.app/remove-pdf-metadata-mac
 ---
 
-PDF tool for Mac
-
 # Remove the hidden data before it leaves.
 
 PDFs quietly carry the author’s name, the software used, comments, old versions and attached files. Clean them before they go outside.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** To remove metadata from a PDF on a Mac, drag it, pause and choose Remove hidden data in Sheaf. It shows what’s there (author, edit history, comments, attachments, scripts, hidden layers), removes it, and saves a clean copy that looks the same.Updated 13 November 2026
+**In short:** To remove metadata from a PDF on a Mac, drag it, pause and choose Remove hidden data in Sheaf. It shows what’s there (author, edit history, comments, attachments, scripts, hidden layers), removes it, and saves a clean copy that looks the same. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 How it works
 
@@ -30,15 +36,15 @@ How it works
 
 No app to open, no window to find. It happens where the file already is.
 
-1. **Drag**
+1. 01**Drag**
 
 Start dragging the file from Finder, Mail, Photos or your desktop.
 
-2. **Pause**
+2. 02**Pause**
 
 Hold still for a moment. Sheaf’s actions open in a circle around your cursor.
 
-3. **Choose More › Remove hidden data**
+3. 03**Choose More › Remove hidden data**
 
 See what’s inside, then save a clean copy.
 
@@ -70,6 +76,16 @@ Drag the file, pause, let go.
 - Comments, attachments, scripts, layers
 - Pages look exactly the same
 
+**Sheaf for Mac**
+
+Every PDF tool, right where you drag the file.
+
+- Works offline
+- Originals never changed
+- Undo any result
+- Low yearly price, cancel anytime
+[Download for Mac](https://sheafai.app/download)
+
 ## What hides in a PDF
 
 - **Document info**: author, title, the app that made it, created and edited dates.
@@ -81,15 +97,7 @@ Drag the file, pause, let go.
 
 Removing metadata cleans what you can’t see; [redaction](https://sheafai.app/redact-pdf-mac) removes what you can. Do both before sending sensitive files outside.
 
-**Sheaf for Mac**
-
-Every PDF tool, right where you drag the file.
-
-- Works offline
-- Originals never changed
-- Undo any result
-- One purchase, no subscription
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Questions
 
 ## Questions
 
@@ -109,29 +117,30 @@ Keep going
 
 ## Related tools and guides
 
-[**Redact PDF**
+[01**Redact PDF**
 
 Removes the text, not just covers it.
-](https://sheafai.app/redact-pdf-mac)[**Password-protect PDF**
+](https://sheafai.app/redact-pdf-mac)[02**Password-protect PDF**
 
 Lock a PDF before you send it.
-](https://sheafai.app/password-protect-pdf-mac)[**Word to PDF**
+](https://sheafai.app/password-protect-pdf-mac)[03**Word to PDF**
 
 Word, RTF, text and web pages to PDF.
-](https://sheafai.app/word-to-pdf-mac)[**For law firms**
+](https://sheafai.app/word-to-pdf-mac)[04**For law firms**
 
 Bates, redaction, court-ready PDFs.
-](https://sheafai.app/pdf-software-for-law-firms-mac)[**For job seekers**
+](https://sheafai.app/pdf-software-for-law-firms-mac)[05**For job seekers**
 
 Résumés, applications, offer letters.
-](https://sheafai.app/pdf-tools-for-job-seekers-mac)[**Watermark PDF**
+](https://sheafai.app/pdf-tools-for-job-seekers-mac)[06**Watermark PDF**
 
 Draft, Confidential or your own words.
 ](https://sheafai.app/watermark-pdf-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

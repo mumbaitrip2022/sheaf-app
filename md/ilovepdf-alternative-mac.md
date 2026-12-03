@@ -4,25 +4,31 @@ description: "Compress, merge, split and convert PDFs on your Mac without iLoveP
 url: https://sheafai.app/ilovepdf-alternative-mac
 ---
 
-Alternative
-
 # Like iLovePDF, but on your Mac.
 
 iLovePDF’s free plan limits how much you can process per task, and files go through its servers. Here’s the offline way to do the same jobs.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** Sheaf does iLovePDF’s common jobs (compress, merge, split, convert, sign, OCR) on your Mac with no per-task limits during the trial or after purchase, and no upload. iLovePDF’s free plan has per-task limits; its desktop app comes with Premium.Updated 13 November 2026
+**In short:** Sheaf does iLovePDF’s common jobs (compress, merge, split, convert, sign, OCR) on your Mac with no per-task limits during the trial or after purchase, and no upload. iLovePDF’s free plan has per-task limits; its desktop app comes with Premium. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 Side by side
 
@@ -50,7 +56,7 @@ Free, built into macOS.
 
 Drag the file, pause, let go.
 
-- One-time purchase
+- Small yearly price, cancel anytime
 - Everything runs on your Mac
 - Compress, merge, sign, OCR, convert in one drag
 
@@ -61,7 +67,7 @@ Details
 |  | iLovePDF | Sheaf |
 | --- | --- | --- |
 | Free use | Free plan with per-task limits | 7-day trial with everything; then 3 actions a day free |
-| Paid | Premium subscription | One-time purchase |
+| Paid | Premium subscription | US$14.99 a year at launch (US$26.99 from 2027), cancel anytime |
 | Where files go | Processed by iLovePDF online | On your Mac only |
 | Desktop app for Mac | With Premium | Yes |
 | Works offline | Desktop app (Premium) | Yes |
@@ -74,6 +80,8 @@ Details
 ## Source
 
 [https://www.ilovepdf.com/pricing](https://www.ilovepdf.com/pricing), checked 13 November 2026.
+
+Questions
 
 ## Questions
 
@@ -93,20 +101,30 @@ Keep going
 
 ## More comparisons
 
-[**Best PDF apps for Mac**
+[01**Best PDF apps for Mac**
 
 Eight apps compared, with prices.
-](https://sheafai.app/best-pdf-apps-for-mac)[**Adobe Acrobat alternative**
+](https://sheafai.app/best-pdf-apps-for-mac)[02**Adobe Acrobat alternative**
 
-When you don’t need a subscription.
-](https://sheafai.app/adobe-acrobat-alternative-mac)[**Smallpdf alternative**
+When you don’t need Acrobat’s plan.
+](https://sheafai.app/adobe-acrobat-alternative-mac)[03**Smallpdf alternative**
 
 The same jobs, without uploading.
-](https://sheafai.app/smallpdf-alternative-mac)
+](https://sheafai.app/smallpdf-alternative-mac)[04**PDF Expert alternative**
+
+For the everyday jobs, not editing.
+](https://sheafai.app/pdf-expert-alternative-mac)[05**UPDF alternative**
+
+Offline, no free-version watermarks.
+](https://sheafai.app/updf-alternative-mac)[06**PDFgear alternative**
+
+Free vs. one drag in Finder.
+](https://sheafai.app/pdfgear-alternative-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

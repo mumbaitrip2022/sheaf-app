@@ -6,11 +6,9 @@ url: https://sheafai.app/bates-numbering-mac
 
 # How to add Bates numbers to PDFs on a Mac
 
-Bates numbering gives every page in a production a unique number, like SMITH000001. Here's how to do it on a Mac without a subscription.
+Bates numbering gives every page in a production a unique number, like SMITH000001. Here's how to do it on a Mac without an Acrobat subscription.
 
-**In short:** To Bates-number PDFs on a Mac, select the files in order, drag them onto Sheaf and choose Number pages › Bates numbers. Set a prefix, start number and number of digits; Sheaf numbers every page across all the PDFs in one sequence, remembers where you stopped for that prefix, and keeps the text searchable.
-
-Updated 9 November 2026
+**In short:** To Bates-number PDFs on a Mac, select the files in order, drag them onto Sheaf and choose Number pages › Bates numbers. Set a prefix, start number and number of digits; Sheaf numbers every page across all the PDFs in one sequence, remembers where you stopped for that prefix, and keeps the text searchable. Updated 9 November 2026
 
 ## Steps
 
@@ -25,20 +23,26 @@ Updated 9 November 2026
 - Run [redaction](https://sheafai.app/redact-pdf-mac) before numbering so page counts don't change afterwards.
 - Keep the white label behind the number so it reads on dark scans.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
-
-Free 7-day trial · then one purchase, no subscription
+Questions
 
 ## Questions
 
-### Does Preview do Bates numbering?
+Does Preview do Bates numbering?
 
 No. Preview can't add page or Bates numbers.
 
-### Can numbering continue from a previous production?
+Can numbering continue from a previous production?
 
 Yes. Sheaf remembers the next number for each prefix on that Mac.
 
-### Can I put the number in a different corner?
+Can I put the number in a different corner?
 
 Yes: bottom right, center or left, or top right.
+
+## Try it on your Mac.
+
+Free for 7 days, every tool unlocked. No account.
+
+[Download for Mac](https://sheafai.app/download)
+
+Free 7-day trial · then US$14.99 a year · [Pricing](https://sheafai.app/pricing)

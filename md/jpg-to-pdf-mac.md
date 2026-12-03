@@ -4,25 +4,31 @@ description: "Turn photos, scans and screenshots into one PDF on your Mac: JPEG,
 url: https://sheafai.app/jpg-to-pdf-mac
 ---
 
-PDF tool for Mac
-
 # Photos to one PDF, straight from Finder or Photos.
 
 Phone photos of a form, receipts for an expense claim, screenshots for a bug report: one tidy PDF, in seconds.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** To convert JPG to PDF on a Mac, select the images in Finder (or drag them out of Photos), pause and choose Make PDF in Sheaf. You get one PDF with a page per image, in your order. Preview can also print images to PDF.Updated 13 November 2026
+**In short:** To convert JPG to PDF on a Mac, select the images in Finder (or drag them out of Photos), pause and choose Make PDF in Sheaf. You get one PDF with a page per image, in your order. Preview can also print images to PDF. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 How it works
 
@@ -30,15 +36,15 @@ How it works
 
 No app to open, no window to find. It happens where the file already is.
 
-1. **Drag**
+1. 01**Drag**
 
 Start dragging the file from Finder, Mail, Photos or your desktop.
 
-2. **Pause**
+2. 02**Pause**
 
 Hold still for a moment. Sheaf’s actions open in a circle around your cursor.
 
-3. **Let go on Make PDF**
+3. 03**Let go on Make PDF**
 
 One PDF appears, a page per image, in the order you selected them.
 
@@ -70,6 +76,16 @@ Drag the file, pause, let go.
 - Drag straight out of Photos
 - Compress it in the same drag after
 
+**Sheaf for Mac**
+
+Every PDF tool, right where you drag the file.
+
+- Works offline
+- Originals never changed
+- Undo any result
+- Low yearly price, cancel anytime
+[Download for Mac](https://sheafai.app/download)
+
 ## Straight from Photos
 
 Drag photos out of the Photos app and pause: Sheaf turns them into a PDF without exporting them first. Handy for documents you photographed with your iPhone.
@@ -82,15 +98,7 @@ Phone photos are big. If the PDF is for email or an upload form, drag it again a
 
 Drag the images together with a PDF and choose [Merge](https://sheafai.app/merge-pdf-mac): pictures and PDF pages become one file.
 
-**Sheaf for Mac**
-
-Every PDF tool, right where you drag the file.
-
-- Works offline
-- Originals never changed
-- Undo any result
-- One purchase, no subscription
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Questions
 
 ## Questions
 
@@ -110,29 +118,30 @@ Keep going
 
 ## Related tools and guides
 
-[**HEIC to JPG**
+[01**HEIC to JPG**
 
 iPhone photos that open everywhere.
-](https://sheafai.app/heic-to-jpg-mac)[**Merge PDFs**
+](https://sheafai.app/heic-to-jpg-mac)[02**Merge PDFs**
 
 PDFs and images into one file, with bookmarks.
-](https://sheafai.app/merge-pdf-mac)[**Compress PDF**
+](https://sheafai.app/merge-pdf-mac)[03**Compress PDF**
 
 Shrink scans and decks, keep text sharp.
-](https://sheafai.app/compress-pdf-mac)[**PDF to JPG**
+](https://sheafai.app/compress-pdf-mac)[04**PDF to JPG**
 
 Every page as a JPEG or PNG.
-](https://sheafai.app/pdf-to-jpg-mac)[**For home paperwork**
+](https://sheafai.app/pdf-to-jpg-mac)[05**For home paperwork**
 
 Taxes, leases, school forms.
-](https://sheafai.app/pdf-tools-for-home-paperwork-mac)[**For real estate**
+](https://sheafai.app/pdf-tools-for-home-paperwork-mac)[06**For real estate**
 
 Sign, merge, photos to PDF.
 ](https://sheafai.app/pdf-tools-for-real-estate-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel

@@ -4,25 +4,31 @@ description: "Gmail caps attachments at 25 MB and many mail servers allow less. 
 url: https://sheafai.app/compress-pdf-for-email-mac
 ---
 
-Guide
-
 # PDF too big to email? Fix it in one drag.
 
 Gmail allows 25 MB of attachments per message, and many work mail servers allow less. Here’s how to get any PDF under the limit without uploading it anywhere.
 
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+[Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then one purchase, no subscription · macOS 14+
+**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
 
-**In short:** To email a PDF that’s too big, compress it with Sheaf’s Fit 25 MB (or the limit your email uses). If it can’t get that small without hurting quality, choose Split › By size to make parts that each fit, and send them in separate emails.Updated 13 November 2026
+**In short:** To email a PDF that’s too big, compress it with Sheaf’s Fit 25 MB (or the limit your email uses). If it can’t get that small without hurting quality, choose Split › By size to make parts that each fit, and send them in separate emails. Updated 13 November 2026
 
-**Stays on your Mac**No upload, works offline
+Stays on your Mac
 
-**No account**Nothing to sign up for
+No upload, works offline
 
-**Originals untouched**Every result is a new file
+No account
 
-**One-time purchase**No subscription
+Nothing to sign up for
+
+Originals untouched
+
+Every result is a new file
+
+Low yearly price
+
+Cancel anytime
 
 How it works
 
@@ -30,15 +36,15 @@ How it works
 
 No app to open, no window to find. It happens where the file already is.
 
-1. **Drag**
+1. 01**Drag**
 
 Start dragging the file from Finder, Mail, Photos or your desktop.
 
-2. **Pause**
+2. 02**Pause**
 
 Hold still for a moment. Sheaf’s actions open in a circle around your cursor.
 
-3. **Choose Compress › Fit 25 MB**
+3. 03**Choose Compress › Fit 25 MB**
 
 Sheaf shrinks it until it fits. Still too big? Split › By size makes parts that fit.
 
@@ -70,6 +76,16 @@ Drag the file, pause, let go.
 - Splits into parts that each fit
 - Text stays sharp
 
+**Sheaf for Mac**
+
+Every PDF tool, right where you drag the file.
+
+- Works offline
+- Originals never changed
+- Undo any result
+- Low yearly price, cancel anytime
+[Download for Mac](https://sheafai.app/download)
+
 ## How big is too big?
 
 Personal Gmail accounts can attach up to 25 MB per message; anything larger is turned into a Google Drive link ([Google’s help page](https://support.google.com/mail/answer/6584)). Other providers and company mail servers set their own limits, and many are lower, so check yours.
@@ -84,15 +100,7 @@ Links work, but the receiver needs to open another site, links expire, and some 
 
 Government and job portals often allow far less, sometimes 2–10 MB. See [PDF size limits for IRS, USCIS, ATO and other portals](https://sheafai.app/pdf-size-limits-government-portals), and use Fit 5 MB.
 
-**Sheaf for Mac**
-
-Every PDF tool, right where you drag the file.
-
-- Works offline
-- Originals never changed
-- Undo any result
-- One purchase, no subscription
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Questions
 
 ## Questions
 
@@ -112,29 +120,30 @@ Keep going
 
 ## Related tools and guides
 
-[**Compress PDF**
+[01**Compress PDF**
 
 Shrink scans and decks, keep text sharp.
-](https://sheafai.app/compress-pdf-mac)[**Split PDF**
+](https://sheafai.app/compress-pdf-mac)[02**Split PDF**
 
 By page, by range or by size.
-](https://sheafai.app/split-pdf-mac)[**Upload size limits**
+](https://sheafai.app/split-pdf-mac)[03**Upload size limits**
 
 IRS, USCIS, ATO and more, with sources.
-](https://sheafai.app/pdf-size-limits-government-portals)[**JPG to PDF**
+](https://sheafai.app/pdf-size-limits-government-portals)[04**JPG to PDF**
 
 Photos and scans into one PDF.
-](https://sheafai.app/jpg-to-pdf-mac)[**For job seekers**
+](https://sheafai.app/jpg-to-pdf-mac)[05**For job seekers**
 
 Résumés, applications, offer letters.
-](https://sheafai.app/pdf-tools-for-job-seekers-mac)[**Merge PDFs**
+](https://sheafai.app/pdf-tools-for-job-seekers-mac)[06**Merge PDFs**
 
 PDFs and images into one file, with bookmarks.
 ](https://sheafai.app/merge-pdf-mac)
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then yours with one purchase. Family Sharing included.
-[Download for Mac](https://apps.apple.com/app/id6830258390)
+Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
 
-Mac App Store · macOS 14 or later · Apple silicon and Intel
+[Download for Mac](https://sheafai.app/download)
+
+Download from sheafai.app · macOS 14 or later · Apple silicon and Intel
