@@ -10,7 +10,7 @@ Bijlagen zijn vaak beperkt tot 20–25 MB en een gescande pdf zit daar snel bove
 
 [Download voor Mac](https://sheafai.app/download)
 
-**7 dagen gratis** · daarna US$ 14,99 per jaar · macOS 14+
+**7 dagen gratis** · daarna eenmalig US$ 14,99 · macOS 14+
 
 **Kort gezegd:** Om een pdf op een Mac te comprimeren, sleep je hem, wacht je even en kies je Comprimeer in Sheaf: de kleinere kopie verschijnt naast het origineel, met scherpe tekst. Het Quartz-filter in Voorvertoning werkt ook, maar maakt tekst vaak wazig. Bijgewerkt op 13 november 2026
 
@@ -26,9 +26,9 @@ Origineel blijft
 
 Elk resultaat is een nieuw bestand
 
-Lage jaarprijs
+Eenmalig betalen
 
-Altijd opzegbaar
+Geen abonnement
 
 Zo werkt het
 
@@ -104,7 +104,7 @@ Online diensten uploaden je document naar hun servers. Gebruik voor privédocume
 
 ## Je volgende pdf kost één seconde.
 
-Slepen, even wachten, loslaten. 7 dagen gratis, daarna US$ 14,99 per jaar bij de lancering voor één Mac (US$ 34,99 voor maximaal 3 Macs).
+Slepen, even wachten, loslaten. 7 dagen gratis, daarna eenmalig US$ 14,99 bij de lancering voor één Mac (US$ 34,99 voor maximaal 3 Macs). Geen abonnement.
 
 [Download voor Mac](https://sheafai.app/download)
 

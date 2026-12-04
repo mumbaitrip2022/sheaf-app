@@ -10,9 +10,9 @@ Sheaf is made by a small independent team for people who fix PDFs in a hurry and
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
-**In short:** Sheaf (sheafai.app) is a PDF app for Mac. Start dragging a file, pause, and actions appear around the cursor: compress, merge, split, sign, redact, OCR, convert and more. Everything runs on the Mac: no uploads, no account. Free for 7 days, then a low yearly price. Updated 27 November 2026
+**In short:** Sheaf (sheafai.app) is a PDF app for Mac. Start dragging a file, pause, and actions appear around the cursor: compress, merge, split, sign, redact, OCR, convert and more. Everything runs on the Mac: no uploads, no account. Free for 7 days, then pay once. Updated 27 November 2026
 
 ## Which Sheaf is this?
 
@@ -27,7 +27,7 @@ How to tell it’s this one: the website is **sheafai.app**, it runs on macOS 14
 | What it is | PDF app for Mac: compress, merge, split, organize, OCR, sign, redact, protect, convert, PDF to Excel, Bates numbers, certified copies |
 | Runs on | macOS 14 Sonoma or later, Apple silicon and Intel |
 | Privacy | Files never leave the Mac. No servers receive documents, no account. It goes online only for the licence and update checks |
-| Price | Free for 7 days, then [Sheaf Pro](https://sheafai.app/pricing) at US$14.99 a year for one Mac (launch price) |
+| Price | Free for 7 days, then [Sheaf Pro](https://sheafai.app/pricing) at US$14.99 once for one Mac, no subscription (launch price) |
 | Languages | Website in 12 languages; app in English, German, French, Spanish, Japanese and Indonesian |
 | First release | November 2026 |
 | Download | [sheafai.app/download](https://sheafai.app/download) (notarized by Apple) |
@@ -43,7 +43,7 @@ Use the paragraph at the top of this page as-is. Logo: [icon.png](https://sheafa
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

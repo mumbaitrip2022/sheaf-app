@@ -10,7 +10,7 @@ Pull out pages 3–7, save every page on its own, or cut a huge scan into parts 
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** To split a PDF on a Mac, drag it, pause and choose Split in Sheaf, then pick every page, a page range, or email-sized parts. New files appear next to the original. In Preview you can drag thumbnails to the desktop or print a page range to PDF. Updated 13 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 How it works
 
@@ -83,7 +83,7 @@ Every PDF tool, right where you drag the file.
 - Works offline
 - Originals never changed
 - Undo any result
-- Low yearly price, cancel anytime
+- Pay once, no subscription
 [Download for Mac](https://sheafai.app/download)
 
 ## Three ways to split
@@ -142,7 +142,7 @@ Eight apps compared, with prices.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

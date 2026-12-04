@@ -10,7 +10,7 @@ De grootte komt van wat er op de pagina’s staat, niet van hoeveel het er zijn.
 
 [Download voor Mac](https://sheafai.app/download)
 
-**7 dagen gratis** · daarna US$ 14,99 per jaar · macOS 14+
+**7 dagen gratis** · daarna eenmalig US$ 14,99 · macOS 14+
 
 **Kort gezegd:** Een pdf is meestal groot door afbeeldingen: kleurenscans in hoge resolutie of telefoonfoto’s op volle grootte. Andere oorzaken zijn ingesloten lettertypen, bewaarde bewerkingsgeschiedenis, bijlagen en formulierlagen. Comprimeren verkleint de afbeeldingen, ‘Remove hidden data’ verwijdert geschiedenis en bijlagen, en ‘Flatten’ voegt lagen samen in de pagina. Bijgewerkt op 27 november 2026
 
@@ -26,9 +26,9 @@ Origineel blijft
 
 Elk resultaat is een nieuw bestand
 
-Lage jaarprijs
+Eenmalig betalen
 
-Altijd opzegbaar
+Geen abonnement
 
 ## De zes gebruikelijke oorzaken
 
@@ -75,7 +75,7 @@ Verder lezen
 
 ## Je volgende pdf kost één seconde.
 
-Slepen, even wachten, loslaten. 7 dagen gratis, daarna US$ 14,99 per jaar bij de lancering voor één Mac (US$ 34,99 voor maximaal 3 Macs).
+Slepen, even wachten, loslaten. 7 dagen gratis, daarna eenmalig US$ 14,99 bij de lancering voor één Mac (US$ 34,99 voor maximaal 3 Macs). Geen abonnement.
 
 [Download voor Mac](https://sheafai.app/download)
 

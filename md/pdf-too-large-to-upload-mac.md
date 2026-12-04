@@ -10,7 +10,7 @@ Job applications, visa and immigration portals, universities and government site
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** When a site says your PDF is too large, find the exact limit on the upload page (per file or in total, KB or MB), then compress to just under it. On a Mac, Preview’s Reduce File Size filter is free but can blur scans; Sheaf’s Compress › Fit 1 MB (or 500 KB, 2, 5, 10 MB) aims under the exact size and keeps text sharp, without uploading the file anywhere. Updated 3 December 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 **Sheaf for Mac**
 
@@ -63,7 +63,7 @@ Open the PDF, choose File › Export, pick Quartz Filter › Reduce File Size an
 
 ## Fix 2: Sheaf, aimed at the exact limit
 
-1. Set Settings › Upload limit once: 500 KB, 1, 2, 5 or 10 MB.
+1. Set Settings › Upload limit once: 100 KB, 200 KB, 500 KB, 1, 2, 5 or 10 MB.
 2. Start dragging the PDF, pause, choose Compress › Fit (your size).
 3. The smaller copy appears beside the original with its new size. Text stays sharp.
 
@@ -120,7 +120,7 @@ Six causes, and the fix for each.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

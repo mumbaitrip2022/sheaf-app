@@ -10,7 +10,7 @@ A PDF often carries more than the page shows: the author’s name, old revisions
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** To send a confidential PDF safely from a Mac: remove its hidden data, redact anything the recipient doesn’t need so the text is truly deleted, protect it with a password you send separately, then compress it so it attaches to the email. In Sheaf each step is one drag and runs offline, so the document is never uploaded on the way. Updated 13 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 Before you press Send
 

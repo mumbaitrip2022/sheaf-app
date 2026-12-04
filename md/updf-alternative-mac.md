@@ -10,9 +10,9 @@ UPDF covers Mac, Windows and phones with one account. If you only need the every
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
-**In short:** Sheaf does the everyday PDF jobs (compress, merge, split, sign, redact, OCR, convert) in one drag on your Mac, without an account, for US$14.99 a year at launch. UPDF’s free version adds trial watermarks to edited files and limits conversions to 2 a day; its paid Pro plan covers up to four devices across Windows, Mac, iOS and Android. Updated 13 November 2026
+**In short:** Sheaf does the everyday PDF jobs (compress, merge, split, sign, redact, OCR, convert) in one drag on your Mac, without an account, for a one-time US$14.99 at launch. UPDF’s free version adds trial watermarks to edited files and limits conversions to 2 a day; its paid Pro plan covers up to four devices across Windows, Mac, iOS and Android. Updated 13 November 2026
 
 Stays on your Mac
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 Side by side
 
@@ -56,7 +56,7 @@ Free, built into macOS.
 
 Drag the file, pause, let go.
 
-- Small yearly price, cancel anytime
+- Pay once, no subscription
 - Everything runs on your Mac
 - Compress, merge, sign, OCR, convert in one drag
 
@@ -67,7 +67,7 @@ Details
 |  | UPDF | Sheaf |
 | --- | --- | --- |
 | Free use | Free version: trial watermarks on edits, 2 conversions a day, 5 OCR uses | 7-day trial with everything; then 3 actions a day free, no watermarks |
-| Paid | UPDF Pro (yearly or lifetime); AI Assistant US$69.00 a year after a 7-day trial | US$14.99 a year at launch (US$26.99 from 2027), cancel anytime |
+| Paid | UPDF Pro (yearly or lifetime); AI Assistant US$69.00 a year after a 7-day trial | a one-time US$14.99 at launch (US$26.99 from 2027), no subscription |
 | Devices | Up to 4, across Windows, Mac, iOS, Android and web | 1 Mac, or up to 3 Macs |
 | Account | Yes | None |
 | Edit text in a PDF | Yes | No |
@@ -125,7 +125,7 @@ Free vs. one drag in Finder.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

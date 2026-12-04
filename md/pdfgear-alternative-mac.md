@@ -10,9 +10,9 @@ We’ll say it first: PDFgear costs nothing and needs no sign-up. Sheaf is for p
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
-**In short:** PDFgear is free, needs no sign-up, and runs on Windows, Mac, iOS, Android and the web, with AI features. Sheaf costs US$14.99 a year at launch and does everyday PDF jobs in one drag from Finder, Mail or Photos, entirely on your Mac, plus professional jobs like Bates numbers, row-checked bank statements and redaction that finds personal data. Updated 13 November 2026
+**In short:** PDFgear is free, needs no sign-up, and runs on Windows, Mac, iOS, Android and the web, with AI features. Sheaf costs a one-time US$14.99 at launch and does everyday PDF jobs in one drag from Finder, Mail or Photos, entirely on your Mac, plus professional jobs like Bates numbers, row-checked bank statements and redaction that finds personal data. Updated 13 November 2026
 
 Stays on your Mac
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 Side by side
 
@@ -56,7 +56,7 @@ Free, built into macOS.
 
 Drag the file, pause, let go.
 
-- Small yearly price, cancel anytime
+- Pay once, no subscription
 - Everything runs on your Mac
 - Compress, merge, sign, OCR, convert in one drag
 
@@ -66,7 +66,7 @@ Details
 
 |  | PDFgear | Sheaf |
 | --- | --- | --- |
-| Price | Free; no paid plans shown | Free 7-day trial, then US$14.99 a year at launch (US$26.99 from 2027) |
+| Price | Free; no paid plans shown | Free 7-day trial, then a one-time US$14.99 at launch (US$26.99 from 2027) |
 | Sign-up | Not needed | Not needed |
 | Platforms | Windows, Mac, iOS, Android, web, Chrome extension | Mac only |
 | How you start a job | Open the app or website | Drag the file anywhere, pause, pick |
@@ -128,7 +128,7 @@ Offline, no free-version watermarks.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

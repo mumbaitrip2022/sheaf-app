@@ -16,7 +16,7 @@ The short answer
 
 For quick everyday jobs without uploading, Sheaf or Preview. For editing the text inside PDFs, Acrobat or PDF Expert. For free with AI, PDFgear. For Mac plus Windows and phone, UPDF. Smallpdf and iLovePDF work in a browser but upload your files.
 
-For quick everyday jobs without uploading, Sheaf (US$14.99 a year at launch) or Preview (free) are the simplest. For editing the text inside PDFs, Adobe Acrobat or PDF Expert. For free with AI, PDFgear. For Mac plus Windows and phone, UPDF. Smallpdf and iLovePDF work in a browser but upload your files.
+For quick everyday jobs without uploading, Sheaf (a one-time US$14.99 at launch) or Preview (free) are the simplest. For editing the text inside PDFs, Adobe Acrobat or PDF Expert. For free with AI, PDFgear. For Mac plus Windows and phone, UPDF. Smallpdf and iLovePDF work in a browser but upload your files.
 
 Side by side
 
@@ -26,7 +26,7 @@ Choose what matters most and the table shows which apps fit.
 
 | App | Price | Billing | Where files are processed | Mac app | Best for (our take) |
 | --- | --- | --- | --- | --- | --- |
-| Sheaf | Free 7-day trial, then US$14.99 a year (launch price to 31 Dec 2026, then US$26.99 a year), plus tax where it applies | Yearly | On your Mac | Download from sheafai.app | Everyday jobs in one drag, without uploading |
+| Sheaf | Free 7-day trial, then US$14.99 once (launch price to 31 Dec 2026, then US$26.99), no subscription, plus tax where it applies | One-time | On your Mac | Download from sheafai.app | Everyday jobs in one drag, without uploading |
 | Apple Preview | Free, built into macOS | — | On your Mac | Built in | Reading, quick markup, simple merges and signatures |
 | Adobe Acrobat | Standard US$14.99/mo, Pro US$19.99/mo (annual plan, billed monthly); month-to-month US$24.99 / US$29.99 ([Adobe](https://www.adobe.com/acrobat/pricing)) | Subscription | Desktop app; Adobe also runs online tools | Yes | Editing PDF text, building forms, Adobe workflows |
 | PDF Expert | Yearly plan or one-time Lifetime (Mac only); price shown in your currency ([Readdle](https://pdfexpert.com/pricing)) | Subscription or one-time | Desktop app | Mac App Store | Reading, annotating and editing on Mac |
@@ -117,7 +117,7 @@ Preview and Sheaf run on your Mac. Smallpdf and iLovePDF’s web tools need the 
 
 Is there a PDF app for Mac without a subscription?
 
-Yes: Preview and PDFgear are free, and PDF Expert and UPDF sell lifetime licences. Sheaf is a low yearly plan (US$14.99 a year at launch) with 3 free actions a day without it.
+Yes: Preview and PDFgear are free, and PDF Expert and UPDF sell lifetime licences. Sheaf Pro is a one-time purchase (US$14.99 at launch), and 3 actions a day stay free without it.
 
 ## Sources
 

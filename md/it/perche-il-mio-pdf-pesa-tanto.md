@@ -10,7 +10,7 @@ Il peso dipende da cosa c’è nelle pagine, non da quante sono. Sei cose spiega
 
 [Scarica per Mac](https://sheafai.app/download)
 
-**Prova gratuita di 7 giorni** · poi 14,99 US$ all’anno · macOS 14+
+**Prova gratuita di 7 giorni** · poi 14,99 US$ una tantum · macOS 14+
 
 **In breve:** Un PDF pesa soprattutto per le immagini: scansioni a colori ad alta risoluzione o foto del telefono a piena dimensione. Altre cause sono font incorporati, cronologia delle modifiche salvata, allegati e livelli dei moduli. Comprimere riduce le immagini, «Remove hidden data» toglie cronologia e allegati, «Flatten» unisce i livelli nella pagina. Aggiornato il 27 novembre 2026
 
@@ -26,9 +26,9 @@ Originali intatti
 
 Ogni risultato è un nuovo file
 
-Prezzo annuale basso
+Pagamento unico
 
-Disdici quando vuoi
+Nessun abbonamento
 
 ## Le sei cause più comuni
 
@@ -75,7 +75,7 @@ Continua
 
 ## Il tuo prossimo PDF richiede un secondo.
 
-Trascina, fermati un attimo, rilascia. Gratis per 7 giorni, poi 14,99 US$ all’anno al lancio per un Mac (34,99 US$ per un massimo di 3 Mac).
+Trascina, fermati un attimo, rilascia. Gratis per 7 giorni, poi 14,99 US$ una tantum al lancio per un Mac (34,99 US$ per un massimo di 3 Mac). Nessun abbonamento.
 
 [Scarica per Mac](https://sheafai.app/download)
 

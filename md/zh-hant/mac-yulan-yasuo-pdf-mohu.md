@@ -10,7 +10,7 @@ url: https://sheafai.app/zh-hant/mac-yulan-yasuo-pdf-mohu
 
 [下載 Mac 版](https://sheafai.app/download)
 
-**免費試用 7 天** · 之後每年 14.99 美元 · macOS 14+
+**免費試用 7 天** · 之後一次買斷 14.99 美元 · macOS 14+
 
 **簡單來說：** 「預覽程式」的「縮小檔案大小」濾鏡會把每張圖片降到很低的解析度並做強 JPEG 壓縮，所以掃描的文字、圖表和照片都會變模糊；Apple 也提醒品質可能下降。解決方法：在 ColorSync 工具程式中複製該濾鏡並改成溫和的設定（約 150 像素/英寸），或使用可選品質等級的 App，例如 Sheaf（Compress › Balanced）。 更新於 2026年11月27日
 
@@ -26,9 +26,9 @@ url: https://sheafai.app/zh-hant/mac-yulan-yasuo-pdf-mohu
 
 每個結果都是新檔案
 
-年費實惠
+一次買斷
 
-隨時取消
+無需訂閱
 
 ## 為什麼會變模糊
 
@@ -77,7 +77,7 @@ Mac 上怎樣壓縮 PDF 又不損失畫質？
 
 ## 下一份 PDF，只要一秒。
 
-拖移、停一下、放開。免費試用 7 天，之後首發價每年 14.99 美元（1 台 Mac），最多 3 台 Mac 為每年 34.99 美元。
+拖移、停一下、放開。免費試用 7 天，之後首發價一次買斷 14.99 美元（1 台 Mac），最多 3 台 Mac 為 34.99 美元。不是訂閱。
 
 [下載 Mac 版](https://sheafai.app/download)
 

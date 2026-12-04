@@ -10,7 +10,7 @@ Candidatures, démarches administratives, inscriptions : chaque site fixe une li
 
 [Télécharger pour Mac](https://sheafai.app/download)
 
-**Essai gratuit de 7 jours** · puis 14,99 $ US par an · macOS 14+
+**Essai gratuit de 7 jours** · puis 14,99 $ US en une fois · macOS 14+
 
 **En bref :** Pour compresser un PDF à 1 Mo sur Mac, réglez une fois Réglages › Limite d’envoi sur 1 Mo dans Sheaf, puis faites glisser le PDF, marquez une pause et choisissez Compresser › Moins de 1 Mo. Sheaf baisse la qualité des images pas à pas jusqu’à ce que le fichier passe, et garde le texte en texte. Si ce n’est pas assez, Découper par taille crée des parties qui passent. Mis à jour le 27 novembre 2026
 
@@ -26,9 +26,9 @@ Originaux intacts
 
 Chaque résultat est un nouveau fichier
 
-Petit prix annuel
+Un seul paiement
 
-Résiliable à tout moment
+Sans abonnement
 
 Comment ça marche
 
@@ -36,7 +36,7 @@ Comment ça marche
 
 1. 01**Choisir la limite**
 
-Réglages › Limite d’envoi : 500 Ko, 1, 2, 5 ou 10 Mo.
+Réglages › Limite d’envoi : 100 Ko, 200 Ko, 500 Ko, 1, 2, 5 ou 10 Mo.
 
 2. 02**Glisser et marquer une pause**
 
@@ -62,6 +62,10 @@ La taille dépend du contenu des pages, pas de leur nombre. Le texte pèse peu ;
 
 Un scan couleur de 40 pages ne peut pas faire 500 Ko et rester lisible, aucun outil ne le fait honnêtement. Ce qui aide : découper en parties qui passent chacune, ne garder que les pages demandées, ou rescanner en noir et blanc, bien plus léger que la couleur.
 
+## 100 Ko et 200 Ko
+
+Certains formulaires demandent 100 ou 200 Ko. Choisissez cette taille dans Réglages › Limite d’envoi. Les documents courts ont le plus de chances ; pour les longs, n’envoyez que les pages demandées.
+
 ## Vérifiez avant d’envoyer
 
 Selon le site, 1 Mo vaut 1 000 000 ou 1 048 576 octets. Sheaf vise sous le plus petit chiffre, donc le fichier passe dans les deux cas. Le résultat affiche toujours la nouvelle taille.
@@ -80,6 +84,10 @@ Peut-on descendre à 500 Ko ?
 
 Oui, avec la limite 500 Ko. Les PDF texte et les scans courts passent ; les longs scans couleur devront peut-être être découpés.
 
+Et 100 ou 200 Ko ?
+
+Oui, dans Réglages › Limite d’envoi. Les documents courts ont le plus de chances ; les longs peuvent devoir être découpés.
+
 Le texte devient-il flou ?
 
 Non. Le texte reste du texte ; seules les images et les scans sont allégés.
@@ -96,7 +104,7 @@ Pour aller plus loin
 
 ## Votre prochain PDF prendra une seconde.
 
-Glissez, marquez une pause, relâchez. Gratuit 7 jours, puis 14,99 $ US par an au lancement pour un Mac (34,99 $ US pour 3 Mac maximum).
+Glissez, marquez une pause, relâchez. Gratuit 7 jours, puis 14,99 $ US en une fois au lancement pour un Mac (34,99 $ US pour 3 Mac maximum). Sans abonnement.
 
 [Télécharger pour Mac](https://sheafai.app/download)
 

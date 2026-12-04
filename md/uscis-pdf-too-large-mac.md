@@ -10,7 +10,7 @@ USCIS online filing rejects evidence files over 12 MB, and password-protected on
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** USCIS online filing accepts files up to 12 MB each, as PDF, JPG or JPEG (TIF for some forms), and they must not be encrypted or password-protected. To get a PDF under 12 MB on a Mac, use Preview’s Reduce File Size filter (free, but it can blur scans) or Sheaf’s Compress › Fit 10 MB, which aims under the size and keeps text sharp. Updated 3 December 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 **Sheaf for Mac**
 
@@ -125,7 +125,7 @@ Why it happens, and three fixes.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

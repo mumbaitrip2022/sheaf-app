@@ -12,7 +12,7 @@ url: https://sheafai.app/zh-hans/pdf-wuxu-shangchuan-mac
 
 [下载 Mac 版](https://sheafai.app/download)
 
-**免费试用 7 天** · 之后每年 14.99 美元 · macOS 14+
+**免费试用 7 天** · 之后一次买断 14.99 美元 · macOS 14+
 
 **简而言之：** Sheaf 是一款 Mac 应用，在你的 Mac 上完成 PDF 的压缩、合并、拆分、签名、涂黑、OCR 和格式转换。文件从不上传，无需账号，所有功能断开 Wi-Fi 也能用。Sheaf 只在检查许可证和更新时联网，不会发送任何文档。 更新于 2026年11月13日
 
@@ -28,9 +28,9 @@ url: https://sheafai.app/zh-hans/pdf-wuxu-shangchuan-mac
 
 每个结果都是新文件
 
-年费实惠
+一次买断
 
-随时取消
+无需订阅
 
 在 Mac 上的选择
 
@@ -128,7 +128,7 @@ Sheaf 联网是为了什么？
 
 ## 下一个 PDF，只需一秒。
 
-拖动、停顿、松开。免费试用 7 天，之后首发价每年 14.99 美元（1 台 Mac），最多 3 台 Mac 为每年 34.99 美元。
+拖动、停顿、松开。免费试用 7 天，之后首发价一次买断 14.99 美元（1 台 Mac），最多 3 台 Mac 为 34.99 美元。不是订阅。
 
 [下载 Mac 版](https://sheafai.app/download)
 

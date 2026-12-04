@@ -10,7 +10,7 @@ Strumenti PDF per Mac
 
 Trascina un PDF. Fermati. Scegli cosa fare. Fatto in un secondo, e niente lascia il tuo Mac.
 
-[Scarica](https://sheafai.app/download) [Da 14,99 US$ l’anno](https://sheafai.app/pricing)
+[Scarica](https://sheafai.app/download) [Da 14,99 US$, una volta sola](https://sheafai.app/pricing)
 
 - 7 giorni gratis
 - Nessun account
@@ -303,7 +303,7 @@ Cinque foto di fogli scritti a mano. Il portale chiude a mezzanotte. Limite: 10 
 
 05Prezzi
 
-## Gratis da provare. Meno di un caffè al mese per tenerlo.
+## Prova gratis. Paghi una volta, è tuo per sempre.
 
 7 giorni illimitati. Poi 3 azioni gratis al giorno, o Pro.
 
@@ -320,9 +320,9 @@ Prezzo di lancio
 
 ### Sheaf Pro · 1 Mac
 
-US$26.99**US$14.99**/ anno
+US$26.99**US$14.99** una tantum
 
-circa 1,25 US$ al mese
+Tuo per sempre. Nessun abbonamento.
 
 - Azioni illimitate
 - Cartelle monitorate e Comandi rapidi
@@ -331,14 +331,14 @@ circa 1,25 US$ al mese
 
 ### Sheaf Pro · 3 Mac
 
-US$49.99**US$34.99**/ anno
+US$49.99**US$34.99** una tantum
 
 - Tutto Pro
 - Una chiave, 3 Mac
 - Portatile, fisso, Mac di famiglia
 [Prendi 3 Mac](https://sheafai.app/buy-3)
 
-Prezzo di lancio per chi si abbona entro il 31/12/2026, bloccato finché resti abbonato. Dal 1/1/2027: 26,99 US$ e 49,99 US$ l’anno. Dollari USA. Tasse al pagamento dove previste. Disdici quando vuoi. Rimborso in 7 giorni. [Tutti i prezzi](https://sheafai.app/pricing)
+Prezzo di lancio fino al 31/12/2026. Dal 1/1/2027: 26,99 US$ e 49,99 US$. Dollari USA. Tasse al pagamento dove previste. Pagamento unico, nessun rinnovo. Rimborso in 7 giorni. [Tutti i prezzi](https://sheafai.app/pricing)
 
 - **Autenticata da Apple**Si apre senza avvisi
 - **Nessun account**Niente da registrare
@@ -364,7 +364,7 @@ Come funziona la prova?
 
 Quanto costa Sheaf Pro?
 
-14,99 US$ l’anno per un Mac, 34,99 US$ per tre, se ti abboni entro il 31/12/2026. Il prezzo resta finché sei abbonato. Poi 26,99 US$ e 49,99 US$. Tasse dove previste.
+Un pagamento unico di 14,99 US$ per un Mac, o 34,99 US$ per tre: nessun abbonamento, tuo per sempre. Prezzo di lancio fino al 31/12/2026; poi 26,99 US$ e 49,99 US$. Tasse dove previste.
 
 Quali file?
 

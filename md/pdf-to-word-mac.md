@@ -10,7 +10,7 @@ Need to edit the words in a PDF? Get them into a Word document you can change, e
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** To convert a PDF to Word on a Mac, drag it, pause, choose Convert › Word in Sheaf. You get a .docx with the PDF’s text and basic styling, page by page; scanned pages are read with on-device text recognition first. The exact layout isn’t kept. Updated 13 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 How it works
 
@@ -83,7 +83,7 @@ Every PDF tool, right where you drag the file.
 - Works offline
 - Originals never changed
 - Undo any result
-- Low yearly price, cancel anytime
+- Pay once, no subscription
 [Download for Mac](https://sheafai.app/download)
 
 ## What comes across
@@ -142,7 +142,7 @@ When you don’t need Acrobat’s plan.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

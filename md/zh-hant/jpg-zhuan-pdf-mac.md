@@ -10,7 +10,7 @@ url: https://sheafai.app/zh-hant/jpg-zhuan-pdf-mac
 
 [下載 Mac 版](https://sheafai.app/download)
 
-**免費試用 7 天** · 之後每年 14.99 美元 · macOS 14+
+**免費試用 7 天** · 之後一次買斷 14.99 美元 · macOS 14+
 
 **簡單來說：** 在 Mac 上把 JPG 轉成 PDF：在 Finder 中選取圖片（或直接從「照片」拖出），稍停一下，在 Sheaf 中選擇「製作 PDF」。你會得到每張圖片一頁、依你順序排列的 PDF。「預覽程式」也可以把圖片列印成 PDF。 更新於 2026年11月13日
 
@@ -26,9 +26,9 @@ url: https://sheafai.app/zh-hant/jpg-zhuan-pdf-mac
 
 每個結果都是新檔案
 
-年費實惠
+一次買斷
 
-隨時取消
+無需訂閱
 
 使用方式
 
@@ -114,7 +114,7 @@ HEIC 照片可以嗎？
 
 ## 下一份 PDF，只要一秒。
 
-拖移、停一下、放開。免費試用 7 天，之後首發價每年 14.99 美元（1 台 Mac），最多 3 台 Mac 為每年 34.99 美元。
+拖移、停一下、放開。免費試用 7 天，之後首發價一次買斷 14.99 美元（1 台 Mac），最多 3 台 Mac 為 34.99 美元。不是訂閱。
 
 [下載 Mac 版](https://sheafai.app/download)
 

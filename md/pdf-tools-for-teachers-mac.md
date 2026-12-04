@@ -10,7 +10,7 @@ Building a handout pack, emailing a newsletter that’s too big, sharing a stude
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** Teachers use Sheaf to merge worksheets into packs, add page numbers, make old scanned handouts searchable, redact student names before sharing examples, and compress files for parent email. Student information never leaves the Mac. Updated 13 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 What it does for you
 
@@ -86,7 +86,7 @@ Schools have good reasons to be careful with student work and names. Sheaf never
 
 ## Price
 
-Free for 7 days with everything. Then 3 actions a day stay free, or unlock everything with Sheaf Pro, US$14.99 a year at launch. Schools can buy Sheaf for Business through Apple School Manager; see [IT & deployment](https://sheafai.app/business).
+Free for 7 days with everything. Then 3 actions a day stay free, or unlock everything with Sheaf Pro, a one-time US$14.99 at launch. Schools can buy Sheaf for Business through Apple School Manager; see [IT & deployment](https://sheafai.app/business).
 
 Questions
 
@@ -130,7 +130,7 @@ Get under 25 MB, or split into parts.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

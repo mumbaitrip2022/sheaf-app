@@ -10,7 +10,7 @@ Portali di lavoro, pratiche, università: ogni sito ha un limite, e «il più pi
 
 [Scarica per Mac](https://sheafai.app/download)
 
-**Prova gratuita di 7 giorni** · poi 14,99 US$ all’anno · macOS 14+
+**Prova gratuita di 7 giorni** · poi 14,99 US$ una tantum · macOS 14+
 
 **In breve:** Per comprimere un PDF a 1 MB sul Mac, imposta una volta in Sheaf Settings › Upload limit su 1 MB, poi trascina il PDF, fai una pausa e scegli Compress › Fit 1 MB. Sheaf abbassa la qualità delle immagini un passo alla volta finché il file ci sta, e il testo resta testo. Se non basta, Split per dimensione crea parti che ci stanno. Aggiornato il 27 novembre 2026
 
@@ -26,9 +26,9 @@ Originali intatti
 
 Ogni risultato è un nuovo file
 
-Prezzo annuale basso
+Pagamento unico
 
-Disdici quando vuoi
+Nessun abbonamento
 
 Come funziona
 
@@ -36,7 +36,7 @@ Come funziona
 
 1. 01**Scegli il limite**
 
-Settings › Upload limit: 500 KB, 1, 2, 5 o 10 MB.
+Settings › Upload limit: 100 KB, 200 KB, 500 KB, 1, 2, 5 o 10 MB.
 
 2. 02**Trascina e fai una pausa**
 
@@ -62,6 +62,10 @@ La dimensione dipende da cosa c’è nelle pagine, non da quante sono. Il testo 
 
 Una scansione a colori di 40 pagine non può pesare 500 KB e restare leggibile: nessuno strumento lo fa onestamente. Aiuta dividerla in parti che ci stanno, tenere solo le pagine richieste o riscansionare in bianco e nero, molto più leggero del colore.
 
+## 100 KB e 200 KB
+
+Alcuni moduli chiedono 100 o 200 KB. Scegli quella dimensione in Settings › Upload limit. I documenti brevi hanno più probabilità; per quelli lunghi invia solo le pagine richieste.
+
 ## Controlla prima di caricare
 
 A seconda del sito, 1 MB vale 1.000.000 o 1.048.576 byte. Sheaf punta sotto il numero più piccolo, quindi il file passa in entrambi i casi. Il risultato mostra sempre la nuova dimensione.
@@ -80,6 +84,10 @@ Si può arrivare a 500 KB?
 
 Sì, con il limite 500 KB. PDF di testo e scansioni brevi ci stanno; lunghe scansioni a colori forse vanno divise.
 
+E 100 o 200 KB?
+
+Sì, in Settings › Upload limit. I documenti brevi hanno più probabilità; quelli lunghi forse vanno divisi.
+
 Il testo diventa sfocato?
 
 No. Il testo resta testo; vengono ridotte solo immagini e scansioni.
@@ -96,7 +104,7 @@ Continua
 
 ## Il tuo prossimo PDF richiede un secondo.
 
-Trascina, fermati un attimo, rilascia. Gratis per 7 giorni, poi 14,99 US$ all’anno al lancio per un Mac (34,99 US$ per un massimo di 3 Mac).
+Trascina, fermati un attimo, rilascia. Gratis per 7 giorni, poi 14,99 US$ una tantum al lancio per un Mac (34,99 US$ per un massimo di 3 Mac). Nessun abbonamento.
 
 [Scarica per Mac](https://sheafai.app/download)
 

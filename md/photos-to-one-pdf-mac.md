@@ -10,7 +10,7 @@ Worksheets for a class, receipts for the accountant, pages of a form for an uplo
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** To turn photos into one PDF on a Mac for free, select them in Finder, Control-click and choose Quick Actions › Create PDF. With Sheaf, select the photos (from Finder or Photos), start dragging, pause and choose Make PDF, then Compress if it must be small for email or an upload form. Name the photos 01, 02, 03 to control the page order. Updated 3 December 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 ## 1. Get the photos onto the Mac
 
@@ -102,7 +102,7 @@ Job sites, visa portals, universities.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

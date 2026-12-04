@@ -10,7 +10,7 @@ PDFs quietly carry the author’s name, the software used, comments, old version
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** To remove metadata from a PDF on a Mac, drag it, pause and choose Remove hidden data in Sheaf. It shows what’s there (author, edit history, comments, attachments, scripts, hidden layers), removes it, and saves a clean copy that looks the same. Updated 13 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 How it works
 
@@ -83,7 +83,7 @@ Every PDF tool, right where you drag the file.
 - Works offline
 - Originals never changed
 - Undo any result
-- Low yearly price, cancel anytime
+- Pay once, no subscription
 [Download for Mac](https://sheafai.app/download)
 
 ## What hides in a PDF
@@ -139,7 +139,7 @@ Draft, Confidential or your own words.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

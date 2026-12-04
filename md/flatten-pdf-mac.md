@@ -10,7 +10,7 @@ A filled form someone could still edit, comments that show up differently in eve
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** To flatten a filled PDF form on a Mac, fill it in Sheaf and choose to lock the answers: they’re drawn into the page and can’t be changed. For a filing, drag the PDF, pause and choose Court-ready: Sheaf flattens it, makes scans searchable, removes hidden data and keeps it under the size limit. Printing to PDF from Preview flattens some files, but not reliably. Updated 13 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 How it works
 
@@ -83,7 +83,7 @@ Every PDF tool, right where you drag the file.
 - Works offline
 - Originals never changed
 - Undo any result
-- Low yearly price, cancel anytime
+- Pay once, no subscription
 [Download for Mac](https://sheafai.app/download)
 
 ## What “flatten” means
@@ -136,7 +136,7 @@ Removes the text, not just covers it.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

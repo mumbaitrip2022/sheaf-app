@@ -1,6 +1,6 @@
 ---
 title: "Adobe Acrobat Alternative for Mac: No Monthly Plan"
-description: "Need to compress, merge, sign and convert PDFs but not Acrobat’s subscription? Compare Acrobat, Preview and Sheaf on price and features."
+description: "Need to compress, merge, sign and convert PDFs but not Acrobat’s subscription? Compare Acrobat, Preview and Sheaf (pay once) on price and features."
 url: https://sheafai.app/adobe-acrobat-alternative-mac
 ---
 
@@ -10,9 +10,9 @@ Most people open Acrobat to compress, merge, sign or convert. If that’s you, y
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
-**In short:** If you mainly compress, merge, split, sign, redact and convert PDFs on a Mac, Sheaf does those in one drag for US$14.99 a year at launch, and Preview covers basics free. Keep Acrobat if you edit the text inside PDFs, build fillable forms or rely on Adobe’s e-signature workflows. Updated 13 November 2026
+**In short:** If you mainly compress, merge, split, sign, redact and convert PDFs on a Mac, Sheaf does those in one drag for a one-time US$14.99 at launch, and Preview covers basics free. Keep Acrobat if you edit the text inside PDFs, build fillable forms or rely on Adobe’s e-signature workflows. Updated 13 November 2026
 
 Stays on your Mac
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 Side by side
 
@@ -56,7 +56,7 @@ Free, built into macOS.
 
 Drag the file, pause, let go.
 
-- Small yearly price, cancel anytime
+- Pay once, no subscription
 - Everything runs on your Mac
 - Compress, merge, sign, OCR, convert in one drag
 
@@ -66,8 +66,8 @@ Details
 
 |  | Adobe Acrobat | Sheaf |
 | --- | --- | --- |
-| Price (US) | Standard US$14.99/mo, Pro US$19.99/mo (annual plan billed monthly); US$24.99/US$29.99 month-to-month | Free 7-day trial, then US$14.99 a year (launch price to 31 Dec 2026, then US$26.99 a year), plus tax where it applies |
-| Billing | Subscription | Yearly plan, cancel anytime; 1 Mac or up to 3 Macs |
+| Price (US) | Standard US$14.99/mo, Pro US$19.99/mo (annual plan billed monthly); US$24.99/US$29.99 month-to-month | Free 7-day trial, then US$14.99 once (launch price to 31 Dec 2026, then US$26.99), no subscription, plus tax where it applies |
+| Billing | Subscription | One-time purchase, no subscription; 1 Mac or up to 3 Macs |
 | Edit text in a PDF | Yes | No |
 | Compress, merge, split, sign | Yes | Yes, in one drag |
 | Redact, OCR, page numbers, watermark | Depends on the plan (see Adobe’s comparison) | Yes |
@@ -80,7 +80,7 @@ Details
 - You build fillable forms or run e-signature workflows with Adobe.
 - You need the same app on Windows and mobile.
 
-If not, a much smaller yearly plan covers the everyday jobs.
+If not, a small one-time purchase covers the everyday jobs.
 
 ## Source
 
@@ -92,7 +92,7 @@ Questions
 
 Is there a free alternative to Adobe Acrobat on Mac?
 
-Preview is free and built in for reading, signing and simple merges. Sheaf has a free 7-day trial, then US$14.99 a year at launch.
+Preview is free and built in for reading, signing and simple merges. Sheaf has a free 7-day trial, then a one-time US$14.99 at launch.
 
 Can I compress a PDF on Mac without Acrobat?
 
@@ -128,7 +128,7 @@ Free vs. one drag in Finder.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

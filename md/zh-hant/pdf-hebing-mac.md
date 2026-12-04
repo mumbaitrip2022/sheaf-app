@@ -10,7 +10,7 @@ url: https://sheafai.app/zh-hant/pdf-hebing-mac
 
 [下載 Mac 版](https://sheafai.app/download)
 
-**免費試用 7 天** · 之後每年 14.99 美元 · macOS 14+
+**免費試用 7 天** · 之後一次買斷 14.99 美元 · macOS 14+
 
 **簡單來說：** 要在 Mac 上合併 PDF，在 Finder 中選取檔案並拖移，停一下後在 Sheaf 中選擇「合併」。你會得到一份新 PDF，每個原始檔對應一個書籤；原始檔維持不變。 更新於 2026年11月13日
 
@@ -26,9 +26,9 @@ url: https://sheafai.app/zh-hant/pdf-hebing-mac
 
 每個結果都是新檔案
 
-年費實惠
+一次買斷
 
-隨時取消
+無需訂閱
 
 使用方式
 
@@ -104,7 +104,7 @@ App 介面目前為英文，可處理任何語言的文件。
 
 ## 下一份 PDF，只要一秒。
 
-拖移、停一下、放開。免費試用 7 天，之後首發價每年 14.99 美元（1 台 Mac），最多 3 台 Mac 為每年 34.99 美元。
+拖移、停一下、放開。免費試用 7 天，之後首發價一次買斷 14.99 美元（1 台 Mac），最多 3 台 Mac 為 34.99 美元。不是訂閱。
 
 [下載 Mac 版](https://sheafai.app/download)
 

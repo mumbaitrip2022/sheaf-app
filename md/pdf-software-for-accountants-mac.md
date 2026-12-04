@@ -70,4 +70,4 @@ Free for 7 days, every tool unlocked. No account.
 
 [Download for Mac](https://sheafai.app/download)
 
-Free 7-day trial · then US$14.99 a year · [Pricing](https://sheafai.app/pricing)
+Free 7-day trial · then US$14.99 once, no subscription · [Pricing](https://sheafai.app/pricing)

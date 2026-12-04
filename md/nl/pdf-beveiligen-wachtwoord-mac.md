@@ -10,7 +10,7 @@ Loonstroken, medische uitslagen, belastingpapieren: voor ze per mail de deur uit
 
 [Download voor Mac](https://sheafai.app/download)
 
-**7 dagen gratis** · daarna US$ 14,99 per jaar · macOS 14+
+**7 dagen gratis** · daarna eenmalig US$ 14,99 · macOS 14+
 
 **Kort gezegd:** Om een pdf op Mac met een wachtwoord te beveiligen, sleep je hem, wacht je even, kies je ‘Beveilig’ in Sheaf en typ je een wachtwoord. Sheaf bewaart een versleutelde kopie die bij het openen om het wachtwoord vraagt. Voorvertoning kan bij het exporteren ook versleutelen. Bijgewerkt op 13 november 2026
 
@@ -26,9 +26,9 @@ Origineel blijft
 
 Elk resultaat is een nieuw bestand
 
-Lage jaarprijs
+Eenmalig betalen
 
-Altijd opzegbaar
+Geen abonnement
 
 Zo werkt het
 
@@ -114,7 +114,7 @@ Verder lezen
 
 ## Je volgende pdf kost één seconde.
 
-Slepen, even wachten, loslaten. 7 dagen gratis, daarna US$ 14,99 per jaar bij de lancering voor één Mac (US$ 34,99 voor maximaal 3 Macs).
+Slepen, even wachten, loslaten. 7 dagen gratis, daarna eenmalig US$ 14,99 bij de lancering voor één Mac (US$ 34,99 voor maximaal 3 Macs). Geen abonnement.
 
 [Download voor Mac](https://sheafai.app/download)
 

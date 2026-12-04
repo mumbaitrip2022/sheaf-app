@@ -10,7 +10,7 @@ Contratti d’affitto, preventivi, moduli: disegna la firma una volta e mettila 
 
 [Scarica per Mac](https://sheafai.app/download)
 
-**Prova gratuita di 7 giorni** · poi 14,99 US$ all’anno · macOS 14+
+**Prova gratuita di 7 giorni** · poi 14,99 US$ una tantum · macOS 14+
 
 **In breve:** Per firmare un PDF su Mac, trascinalo, fermati un attimo e scegli Firma in Sheaf, poi trascina la firma salvata sulla pagina. Resta solo sul tuo Mac e Sheaf salva una nuova copia firmata. Aggiornato il 13 novembre 2026
 
@@ -26,9 +26,9 @@ Originali intatti
 
 Ogni risultato è un nuovo file
 
-Prezzo annuale basso
+Pagamento unico
 
-Disdici quando vuoi
+Nessun abbonamento
 
 Come funziona
 
@@ -104,7 +104,7 @@ Sì. Trascinali insieme e scegli Firma; la firma va nello stesso punto su ognuno
 
 ## Il tuo prossimo PDF richiede un secondo.
 
-Trascina, fermati un attimo, rilascia. Gratis per 7 giorni, poi 14,99 US$ all’anno al lancio per un Mac (34,99 US$ per un massimo di 3 Mac).
+Trascina, fermati un attimo, rilascia. Gratis per 7 giorni, poi 14,99 US$ una tantum al lancio per un Mac (34,99 US$ per un massimo di 3 Mac). Nessun abbonamento.
 
 [Scarica per Mac](https://sheafai.app/download)
 

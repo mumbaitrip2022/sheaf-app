@@ -10,7 +10,7 @@ Belege, Scans, Verträge und Fotos zu einem sauberen PDF. Im Finder auswählen, 
 
 [Für Mac laden](https://sheafai.app/download)
 
-**7 Tage kostenlos** · danach 14,99 US$ pro Jahr · macOS 14+
+**7 Tage kostenlos** · danach einmalig 14,99 US$ · macOS 14+
 
 **Kurz gesagt:** Um PDFs am Mac zusammenzufügen, wähle sie im Finder aus, zieh sie, warte kurz und wähle in Sheaf „Zusammenfügen“. Du bekommst ein neues PDF mit einem Lesezeichen pro Datei; die Originale bleiben unverändert. Aktualisiert am 13. November 2026
 
@@ -26,9 +26,9 @@ Original bleibt
 
 Jedes Ergebnis ist eine neue Datei
 
-Kleiner Jahrespreis
+Einmal zahlen
 
-Jederzeit kündbar
+Kein Abo
 
 So geht’s
 
@@ -104,7 +104,7 @@ Ja. Sheaf erstellt eine neue Datei und verändert die Originale nicht.
 
 ## Dein nächstes PDF dauert eine Sekunde.
 
-Ziehen, kurz warten, loslassen. 7 Tage kostenlos, danach zum Start 14,99 US$ pro Jahr für einen Mac (34,99 US$ für bis zu 3 Macs).
+Ziehen, kurz warten, loslassen. 7 Tage kostenlos, danach zum Start einmalig 14,99 US$ für einen Mac (34,99 US$ für bis zu 3 Macs). Kein Abo.
 
 [Für Mac laden](https://sheafai.app/download)
 

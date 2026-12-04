@@ -10,7 +10,7 @@ Geëxporteerd met Quartz-filter › Verklein bestandsgrootte en nu is de scan on
 
 [Download voor Mac](https://sheafai.app/download)
 
-**7 dagen gratis** · daarna US$ 14,99 per jaar · macOS 14+
+**7 dagen gratis** · daarna eenmalig US$ 14,99 · macOS 14+
 
 **Kort gezegd:** Het filter ‘Verklein bestandsgrootte’ in Voorvertoning brengt elke afbeelding terug naar een lage resolutie met sterke JPEG-compressie, waardoor gescande tekst, grafieken en foto’s wazig worden; Apple waarschuwt dat de kwaliteit kan dalen. Oplossing: een mildere kopie van het filter in ColorSync-hulpprogramma (ongeveer 150 pixels per inch) of een app met kwaliteitsniveaus zoals Sheaf (Compress › Balanced). Bijgewerkt op 27 november 2026
 
@@ -26,9 +26,9 @@ Origineel blijft
 
 Elk resultaat is een nieuw bestand
 
-Lage jaarprijs
+Eenmalig betalen
 
-Altijd opzegbaar
+Geen abonnement
 
 ## Waarom Voorvertoning wazig maakt
 
@@ -77,7 +77,7 @@ Verder lezen
 
 ## Je volgende pdf kost één seconde.
 
-Slepen, even wachten, loslaten. 7 dagen gratis, daarna US$ 14,99 per jaar bij de lancering voor één Mac (US$ 34,99 voor maximaal 3 Macs).
+Slepen, even wachten, loslaten. 7 dagen gratis, daarna eenmalig US$ 14,99 bij de lancering voor één Mac (US$ 34,99 voor maximaal 3 Macs). Geen abonnement.
 
 [Download voor Mac](https://sheafai.app/download)
 

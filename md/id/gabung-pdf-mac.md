@@ -10,7 +10,7 @@ Kuitansi, hasil pindai, kontrak, dan foto jadi satu PDF rapi. Pilih di Finder, s
 
 [Unduh untuk Mac](https://sheafai.app/download)
 
-**Gratis 7 hari** · lalu US$14,99 per tahun · macOS 14+
+**Gratis 7 hari** · lalu sekali bayar US$14,99 · macOS 14+
 
 **Singkatnya:** Untuk menggabungkan PDF di Mac, pilih file di Finder, seret, berhenti sejenak, lalu pilih Gabung di Sheaf. Anda mendapat PDF baru dengan satu penanda per file; file asli tidak berubah. Diperbarui 18 November 2026
 
@@ -26,9 +26,9 @@ Asli tetap utuh
 
 Setiap hasil adalah file baru
 
-Harga tahunan kecil
+Sekali bayar
 
-Batalkan kapan saja
+Tanpa langganan
 
 Caranya
 
@@ -104,7 +104,7 @@ Ya. Sheaf membuat file baru dan tidak menyentuh file asli.
 
 ## PDF Anda berikutnya cukup sedetik.
 
-Seret, berhenti sejenak, lepas. Gratis 7 hari, lalu harga peluncuran US$14,99 per tahun untuk satu Mac (US$34,99 untuk hingga 3 Mac).
+Seret, berhenti sejenak, lepas. Gratis 7 hari, lalu harga peluncuran sekali bayar US$14,99 untuk satu Mac (US$34,99 untuk hingga 3 Mac). Tanpa langganan.
 
 [Unduh untuk Mac](https://sheafai.app/download)
 

@@ -10,7 +10,7 @@ iLovePDF’s free plan limits how much you can process per task, and files go th
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** Sheaf does iLovePDF’s common jobs (compress, merge, split, convert, sign, OCR) on your Mac with no per-task limits during the trial or after purchase, and no upload. iLovePDF’s free plan has per-task limits; its desktop app comes with Premium. Updated 13 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 Side by side
 
@@ -56,7 +56,7 @@ Free, built into macOS.
 
 Drag the file, pause, let go.
 
-- Small yearly price, cancel anytime
+- Pay once, no subscription
 - Everything runs on your Mac
 - Compress, merge, sign, OCR, convert in one drag
 
@@ -67,7 +67,7 @@ Details
 |  | iLovePDF | Sheaf |
 | --- | --- | --- |
 | Free use | Free plan with per-task limits | 7-day trial with everything; then 3 actions a day free |
-| Paid | Premium subscription | US$14.99 a year at launch (US$26.99 from 2027), cancel anytime |
+| Paid | Premium subscription | a one-time US$14.99 at launch (US$26.99 from 2027), no subscription |
 | Where files go | Processed by iLovePDF online | On your Mac only |
 | Desktop app for Mac | With Premium | Yes |
 | Works offline | Desktop app (Premium) | Yes |
@@ -123,7 +123,7 @@ Free vs. one drag in Finder.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

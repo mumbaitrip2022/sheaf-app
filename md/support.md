@@ -1,6 +1,6 @@
 ---
 title: "Sheaf Support: Help, Licence Keys and Contact"
-description: "Help with Sheaf for Mac: installing, the free trial, activating Sheaf Pro, moving to another Mac, cancelling, refunds and how to reach a person."
+description: "Help with Sheaf for Mac: installing, the free trial, activating Sheaf Pro, moving to another Mac, refunds and how to reach a person."
 url: https://sheafai.app/support
 ---
 
@@ -24,7 +24,7 @@ Download it from [sheafai.app/download](https://sheafai.app/download), open the 
 
 How does the free trial work?
 
-Start the 7-day trial to use everything, unlimited, with no card. After the trial you keep 3 free actions a day. Sheaf Pro unlocks everything; see [pricing](https://sheafai.app/pricing).
+The 7-day trial starts by itself the first time you open Sheaf: everything unlimited, no card. Sheaf reminds you the day before it ends, nothing is charged automatically, and you can add 7 more free days once if you need longer. After the trial you keep 3 free actions a day. Sheaf Pro unlocks everything; see [pricing](https://sheafai.app/pricing).
 
 The Finder shortcut doesn’t work
 
@@ -42,9 +42,9 @@ Can I use Sheaf Pro on another Mac?
 
 With the 3-Mac plan, enter the same key on up to 3 Macs. The 1-Mac plan works on one Mac at a time: to move it, open Settings › Sheaf Pro › Remove from this Mac, then enter the key on the new Mac. Need more Macs? Buy the 3-Mac plan, then cancel the 1-Mac plan at [sheafai.app/account](https://sheafai.app/account).
 
-How do I cancel, change my card or get an invoice?
+Where do I find my licence key or invoice?
 
-Open [sheafai.app/account](https://sheafai.app/account), enter the email you bought with and use the link you receive. You can cancel anytime; Sheaf Pro keeps working until the end of the year you paid for. Your licence key is there too.
+Open [sheafai.app/account](https://sheafai.app/account), enter the email you bought with and use the link you receive. Your licence key and invoices are there. Sheaf Pro is a one-time purchase, so there is nothing to cancel and nothing renews.
 
 Can I get a refund?
 

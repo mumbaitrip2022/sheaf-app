@@ -10,7 +10,7 @@ File size comes from what’s inside the pages, not how many there are. Six thin
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** A PDF is usually large because of images: colour scans at high resolution, or phone photos placed at full size. Other causes are embedded fonts, edit history saved into the file, attachments and form layers. Compressing shrinks the images; removing hidden data drops the history and attachments; flattening merges layers into the page. Updated 27 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 **Sheaf for Mac**
 
@@ -105,7 +105,7 @@ Get under 25 MB, or split into parts.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

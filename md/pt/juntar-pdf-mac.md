@@ -10,7 +10,7 @@ Recibos, digitalizações, contratos e fotos em um único PDF. Selecione no Find
 
 [Baixar para Mac](https://sheafai.app/download)
 
-**7 dias grátis** · depois US$ 14,99 por ano · macOS 14+
+**7 dias grátis** · depois US$ 14,99, pagamento único · macOS 14+
 
 **Resumindo:** Para juntar PDFs no Mac, selecione-os no Finder, arraste, pause e escolha Juntar no Sheaf. Você recebe um novo PDF com um marcador por arquivo; os originais não mudam. Atualizado em 13 de novembro de 2026
 
@@ -26,9 +26,9 @@ Originais intactos
 
 Cada resultado é um novo arquivo
 
-Preço anual baixo
+Pagamento único
 
-Cancele quando quiser
+Sem assinatura
 
 Como funciona
 
@@ -104,7 +104,7 @@ Sim. O Sheaf cria um novo arquivo e não mexe nos originais.
 
 ## Seu próximo PDF leva um segundo.
 
-Arraste, pause, solte. Grátis por 7 dias e depois US$ 14,99 por ano no lançamento, para um Mac (US$ 34,99 para até 3 Macs).
+Arraste, pause, solte. Grátis por 7 dias e depois pagamento único de US$ 14,99 no lançamento, para um Mac (US$ 34,99 para até 3 Macs). Sem assinatura.
 
 [Baixar para Mac](https://sheafai.app/download)
 

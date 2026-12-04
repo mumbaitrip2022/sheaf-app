@@ -10,7 +10,7 @@ Alat PDF untuk Mac
 
 Seret PDF. Berhenti sejenak. Pilih aksinya. Beres dalam sedetik, dan tidak ada yang keluar dari Mac Anda.
 
-[Unduh](https://sheafai.app/download) [Mulai US$14,99 per tahun](https://sheafai.app/pricing)
+[Unduh](https://sheafai.app/download) [Mulai US$14,99, sekali bayar](https://sheafai.app/pricing)
 
 - Gratis 7 hari
 - Tanpa akun
@@ -303,7 +303,7 @@ Lima foto halaman tulisan tangan. Portal tutup tengah malam. Batas: 10 MB.
 
 05Harga
 
-## Gratis dicoba. Lebih murah dari secangkir kopi sebulan.
+## Coba gratis. Bayar sekali, milik Anda selamanya.
 
 7 hari tanpa batas. Lalu 3 aksi gratis per hari, atau Pro.
 
@@ -320,9 +320,9 @@ Harga peluncuran
 
 ### Sheaf Pro · 1 Mac
 
-US$26.99**US$14.99**/ tahun
+US$26.99**US$14.99** sekali bayar
 
-sekitar US$1,25 per bulan
+Milik Anda selamanya. Tanpa langganan.
 
 - Aksi tanpa batas
 - Folder dipantau dan Pintasan
@@ -331,14 +331,14 @@ sekitar US$1,25 per bulan
 
 ### Sheaf Pro · 3 Mac
 
-US$49.99**US$34.99**/ tahun
+US$49.99**US$34.99** sekali bayar
 
 - Semua fitur Pro
 - Satu kunci, 3 Mac
 - Laptop, desktop, Mac keluarga
 [Ambil 3 Mac](https://sheafai.app/buy-3)
 
-Harga peluncuran untuk langganan sebelum 31/12/2026, tetap selama berlangganan. Mulai 1/1/2027: US$26,99 dan US$49,99 per tahun. Dolar AS. Pajak saat pembayaran jika berlaku. Batalkan kapan saja. Uang kembali 7 hari. [Semua harga](https://sheafai.app/pricing)
+Harga peluncuran hingga 31/12/2026. Mulai 1/1/2027: US$26,99 dan US$49,99. Dolar AS. Pajak saat pembayaran jika berlaku. Sekali bayar, tanpa perpanjangan. Uang kembali 7 hari. [Semua harga](https://sheafai.app/pricing)
 
 - **Dinotarisasi Apple**Terbuka tanpa peringatan
 - **Tanpa akun**Tak perlu mendaftar
@@ -364,7 +364,7 @@ Bagaimana uji cobanya?
 
 Berapa harga Sheaf Pro?
 
-US$14,99 per tahun untuk satu Mac, US$34,99 untuk hingga tiga, jika berlangganan sebelum 31/12/2026. Harga tetap selama berlangganan. Setelah itu US$26,99 dan US$49,99. Pajak jika berlaku.
+Sekali bayar US$14,99 untuk satu Mac atau US$34,99 untuk hingga tiga: tanpa langganan, milik Anda selamanya. Harga peluncuran hingga 31/12/2026; setelah itu US$26,99 dan US$49,99. Pajak jika berlaku.
 
 File apa saja?
 

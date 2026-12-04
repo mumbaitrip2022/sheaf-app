@@ -10,7 +10,7 @@ Alleen pagina 4 tot 9 voor de boekhouder? Een scan van 60 MB die in geen enkele 
 
 [Download voor Mac](https://sheafai.app/download)
 
-**7 dagen gratis** · daarna US$ 14,99 per jaar · macOS 14+
+**7 dagen gratis** · daarna eenmalig US$ 14,99 · macOS 14+
 
 **Kort gezegd:** Om een pdf op Mac te splitsen, sleep je hem, wacht je even en kies je ‘Splits’ in Sheaf: elke pagina, een paginabereik of delen op e-mailformaat. De nieuwe bestanden verschijnen naast het origineel. In Voorvertoning sleep je miniaturen naar het bureaublad of druk je een bereik af als pdf. Bijgewerkt op 13 november 2026
 
@@ -26,9 +26,9 @@ Origineel blijft
 
 Elk resultaat is een nieuw bestand
 
-Lage jaarprijs
+Eenmalig betalen
 
-Altijd opzegbaar
+Geen abonnement
 
 Zo werkt het
 
@@ -114,7 +114,7 @@ Verder lezen
 
 ## Je volgende pdf kost één seconde.
 
-Slepen, even wachten, loslaten. 7 dagen gratis, daarna US$ 14,99 per jaar bij de lancering voor één Mac (US$ 34,99 voor maximaal 3 Macs).
+Slepen, even wachten, loslaten. 7 dagen gratis, daarna eenmalig US$ 14,99 bij de lancering voor één Mac (US$ 34,99 voor maximaal 3 Macs). Geen abonnement.
 
 [Download voor Mac](https://sheafai.app/download)
 

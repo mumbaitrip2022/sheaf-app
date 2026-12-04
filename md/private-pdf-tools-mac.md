@@ -10,7 +10,7 @@ The documents people fix in a hurry are the ones that matter most: contracts, ta
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** Sheaf is a Mac app that compresses, merges, splits, signs, redacts, OCRs and converts PDFs entirely on your Mac. Files are never uploaded, there is no account, and every action works with Wi-Fi off. Sheaf connects to the internet only to check your licence and for updates; neither sends your documents. Updated 13 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 The difference
 

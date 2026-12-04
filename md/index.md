@@ -10,7 +10,7 @@ PDF tools for Mac
 
 Drag a PDF. Pause. Pick what happens. Done in a second, and nothing leaves your Mac.
 
-[Download](https://sheafai.app/download) [From US$14.99 a year](https://sheafai.app/pricing)
+[Download](https://sheafai.app/download) [From US$14.99, pay once](https://sheafai.app/pricing)
 
 - 7 days free
 - No account
@@ -301,7 +301,7 @@ Five photos of handwritten pages. The portal closes at midnight. Limit: 10 MB.
 
 05Pricing
 
-## Free to try. Less than a coffee a month to keep.
+## Free to try. Pay once to keep it.
 
 7 days unlimited. Then 3 free actions a day, or go Pro.
 
@@ -318,9 +318,9 @@ Launch price
 
 ### Sheaf Pro · 1 Mac
 
-US$26.99**US$14.99**/ year
+US$26.99**US$14.99** once
 
-about US$1.25 a month
+Yours for life. No subscription.
 
 - Unlimited actions
 - Watched folders and Shortcuts
@@ -329,14 +329,14 @@ about US$1.25 a month
 
 ### Sheaf Pro · 3 Macs
 
-US$49.99**US$34.99**/ year
+US$49.99**US$34.99** once
 
 - Everything in Pro
 - One key, 3 Macs
 - Laptop, desktop, family Mac
 [Get 3 Macs](https://sheafai.app/buy-3)
 
-Launch price for subscriptions started by Dec 31, 2026, locked in while you stay subscribed. From Jan 1, 2027: US$26.99 and US$49.99 a year. US dollars. Tax added at checkout where it applies. Cancel anytime. 7-day refund. [Full pricing](https://sheafai.app/pricing)
+Launch price until Dec 31, 2026. From Jan 1, 2027: US$26.99 and US$49.99. US dollars. Tax added at checkout where it applies. One payment, no renewals. 7-day refund. [Full pricing](https://sheafai.app/pricing)
 
 - **Notarized by Apple**Opens without warnings
 - **No account**Nothing to sign up for
@@ -362,7 +362,7 @@ How does the free trial work?
 
 How much is Sheaf Pro?
 
-US$14.99 a year for one Mac, US$34.99 for up to three, if you subscribe by Dec 31, 2026. Your price holds while you stay subscribed. After that: US$26.99 and US$49.99. Tax added where it applies.
+US$14.99 once for one Mac, US$34.99 for up to three. Pay once and keep it for life: no subscription. Launch price until Dec 31, 2026; after that US$26.99 and US$49.99. Tax added where it applies.
 
 Which files does it work with?
 

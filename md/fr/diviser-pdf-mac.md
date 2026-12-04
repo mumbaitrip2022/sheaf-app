@@ -10,7 +10,7 @@ Seulement les pages 4 à 9 pour le comptable ? Un scan de 60 Mo qui ne passe dan
 
 [Télécharger pour Mac](https://sheafai.app/download)
 
-**Essai gratuit de 7 jours** · puis 14,99 $ US par an · macOS 14+
+**Essai gratuit de 7 jours** · puis 14,99 $ US en une fois · macOS 14+
 
 **En bref :** Pour diviser un PDF sur Mac, faites-le glisser, marquez une pause et choisissez « Diviser » dans Sheaf : chaque page, une plage de pages ou des parties à la taille d’un e-mail. Les nouveaux fichiers apparaissent à côté de l’original. Dans Aperçu, glissez des vignettes sur le bureau ou imprimez une plage en PDF. Mis à jour le 13 novembre 2026
 
@@ -26,9 +26,9 @@ Originaux intacts
 
 Chaque résultat est un nouveau fichier
 
-Petit prix annuel
+Un seul paiement
 
-Résiliable à tout moment
+Sans abonnement
 
 Comment ça marche
 
@@ -114,7 +114,7 @@ Pour aller plus loin
 
 ## Votre prochain PDF prendra une seconde.
 
-Glissez, marquez une pause, relâchez. Gratuit 7 jours, puis 14,99 $ US par an au lancement pour un Mac (34,99 $ US pour 3 Mac maximum).
+Glissez, marquez une pause, relâchez. Gratuit 7 jours, puis 14,99 $ US en une fois au lancement pour un Mac (34,99 $ US pour 3 Mac maximum). Sans abonnement.
 
 [Télécharger pour Mac](https://sheafai.app/download)
 

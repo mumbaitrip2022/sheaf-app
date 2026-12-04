@@ -10,7 +10,7 @@ Sites de vagas, concursos, órgãos públicos, faculdades: cada um tem um limite
 
 [Baixar para Mac](https://sheafai.app/download)
 
-**7 dias grátis** · depois US$ 14,99 por ano · macOS 14+
+**7 dias grátis** · depois US$ 14,99, pagamento único · macOS 14+
 
 **Resumindo:** Para comprimir um PDF para 1 MB no Mac, ajuste uma vez Settings › Upload limit para 1 MB no Sheaf; depois arraste o PDF, faça uma pausa e escolha Compress › Fit 1 MB. O Sheaf reduz a qualidade das imagens passo a passo até o arquivo caber, e o texto continua texto. Se não bastar, Split por tamanho cria partes que cabem. Atualizado em 27 de novembro de 2026
 
@@ -26,9 +26,9 @@ Originais intactos
 
 Cada resultado é um novo arquivo
 
-Preço anual baixo
+Pagamento único
 
-Cancele quando quiser
+Sem assinatura
 
 Como funciona
 
@@ -36,7 +36,7 @@ Como funciona
 
 1. 01**Escolha o limite**
 
-Settings › Upload limit: 500 KB, 1, 2, 5 ou 10 MB.
+Settings › Upload limit: 100 KB, 200 KB, 500 KB, 1, 2, 5 ou 10 MB.
 
 2. 02**Arraste e faça uma pausa**
 
@@ -62,6 +62,10 @@ O tamanho depende do que há nas páginas, não de quantas são. Texto ocupa pou
 
 Uma digitalização colorida de 40 páginas não fica com 500 KB e continua legível; nenhuma ferramenta faz isso honestamente. Ajuda dividir em partes que caibam, manter só as páginas pedidas ou digitalizar de novo em preto e branco, que é bem menor que colorido.
 
+## 100 KB e 200 KB
+
+Alguns formulários pedem 100 ou 200 KB. Escolha esse tamanho em Settings › Upload limit. Documentos curtos têm mais chance; nos longos, envie só as páginas pedidas.
+
 ## Confira antes de enviar
 
 Dependendo do site, 1 MB é 1.000.000 ou 1.048.576 bytes. O Sheaf mira abaixo do número menor, então o arquivo passa nos dois casos. O resultado sempre mostra o novo tamanho.
@@ -80,6 +84,10 @@ Dá para chegar a 500 KB?
 
 Sim, com o limite de 500 KB. PDFs de texto e digitalizações curtas cabem; digitalizações longas coloridas talvez precisem ser divididas.
 
+E 100 ou 200 KB?
+
+Sim, em Settings › Upload limit. Documentos curtos têm mais chance; os longos talvez precisem ser divididos.
+
 O texto fica borrado?
 
 Não. O texto continua texto; só imagens e digitalizações são reduzidas.
@@ -96,7 +104,7 @@ Continue
 
 ## Seu próximo PDF leva um segundo.
 
-Arraste, pause, solte. Grátis por 7 dias e depois US$ 14,99 por ano no lançamento, para um Mac (US$ 34,99 para até 3 Macs).
+Arraste, pause, solte. Grátis por 7 dias e depois pagamento único de US$ 14,99 no lançamento, para um Mac (US$ 34,99 para até 3 Macs). Sem assinatura.
 
 [Baixar para Mac](https://sheafai.app/download)
 

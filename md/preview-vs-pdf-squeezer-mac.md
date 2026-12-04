@@ -10,7 +10,7 @@ All three compress on your Mac without uploading. They differ in control, price 
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** Use Preview (free, built in) for an occasional file when a little blur is fine. Use PDF Squeezer (US$19.99 on its site and the Mac App Store) if you only compress and want fine control with your own compression profiles. Use Sheaf if you need to hit an exact size like 1 MB for an upload form, or also merge, split, sign and convert in the same drag. Updated 3 December 2026
 
@@ -26,15 +26,15 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 ## Side by side
 
 |  | Preview | PDF Squeezer 4 | Sheaf |
 | --- | --- | --- | --- |
-| Price | Free, built into macOS | US$19.99 (its site and the Mac App Store); no subscription mentioned | Free 7-day trial, then US$14.99 a year (launch price) |
+| Price | Free, built into macOS | US$19.99 (its site and the Mac App Store); no subscription mentioned | Free 7-day trial, then US$14.99 once, no subscription (launch price) |
 | How you control size | One “Reduce File Size” filter | Predefined profiles or your own, with side-by-side comparison | High quality, Balanced, Smallest, or Fit an exact size |
 | Aim at an exact size (e.g. 1 MB) | No | Not stated on its pages | Yes: 500 KB, 1, 2, 5, 10 or 25 MB |
 | Batch | One file at a time | Yes, files or whole folders | Yes, drag several files |
@@ -50,7 +50,6 @@ For a one-off file where a little softness doesn’t matter, Preview’s File �
 ## When PDF Squeezer is the better pick
 
 - You only ever compress, and want to tune compression profiles yourself and share them.
-- You want a single up-front price instead of a yearly one.
 - You script it from the command line, or need it on Windows too.
 
 ## When Sheaf is the better pick
@@ -81,7 +80,7 @@ Its product and App Store pages don’t mention a target-size setting; you choos
 
 Which is cheapest?
 
-Preview is free. PDF Squeezer is a one-time US$19.99 on its pages. Sheaf is free for 7 days, then a yearly plan, with 3 actions a day free without it.
+Preview is free. PDF Squeezer is a one-time US$19.99 on its pages. Sheaf is free for 7 days, then a one-time purchase (US$14.99 at launch), with 3 actions a day free without it.
 
 Do any of them upload my PDF?
 
@@ -113,7 +112,7 @@ Six causes, and the fix for each.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

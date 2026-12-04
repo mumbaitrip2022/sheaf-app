@@ -10,7 +10,7 @@ Ukuran file berasal dari isi halaman, bukan jumlahnya. Enam hal ini penyebab ham
 
 [Unduh untuk Mac](https://sheafai.app/download)
 
-**Gratis 7 hari** · lalu US$14,99 per tahun · macOS 14+
+**Gratis 7 hari** · lalu sekali bayar US$14,99 · macOS 14+
 
 **Singkatnya:** PDF biasanya besar karena gambar: scan berwarna beresolusi tinggi atau foto HP ukuran penuh. Penyebab lain adalah font tertanam, riwayat edit yang tersimpan, lampiran, dan lapisan formulir. Kompres mengecilkan gambar, “Hapus data tersembunyi” membuang riwayat dan lampiran, dan “Ratakan” menyatukan lapisan ke halaman. Diperbarui 27 November 2026
 
@@ -26,9 +26,9 @@ Asli tetap utuh
 
 Setiap hasil adalah file baru
 
-Harga tahunan kecil
+Sekali bayar
 
-Batalkan kapan saja
+Tanpa langganan
 
 ## Enam penyebab umum
 
@@ -75,7 +75,7 @@ Alat lainnya
 
 ## PDF Anda berikutnya cukup sedetik.
 
-Seret, berhenti sejenak, lepas. Gratis 7 hari, lalu harga peluncuran US$14,99 per tahun untuk satu Mac (US$34,99 untuk hingga 3 Mac).
+Seret, berhenti sejenak, lepas. Gratis 7 hari, lalu harga peluncuran sekali bayar US$14,99 untuk satu Mac (US$34,99 untuk hingga 3 Mac). Tanpa langganan.
 
 [Unduh untuk Mac](https://sheafai.app/download)
 

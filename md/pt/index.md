@@ -10,7 +10,7 @@ Ferramentas de PDF para Mac
 
 Arraste um PDF. Pause. Escolha o que fazer. Pronto em um segundo, e nada sai do seu Mac.
 
-[Baixar](https://sheafai.app/download) [A partir de US$14,99 por ano](https://sheafai.app/pricing)
+[Baixar](https://sheafai.app/download) [A partir de US$14,99, pagamento único](https://sheafai.app/pricing)
 
 - 7 dias grátis
 - Sem conta
@@ -303,7 +303,7 @@ Cinco fotos de folhas à mão. O portal fecha à meia-noite. Limite: 10 MB.
 
 05Preços
 
-## Grátis para testar. Menos que um café por mês para ficar.
+## Teste grátis. Pague uma vez e é seu para sempre.
 
 7 dias ilimitados. Depois, 3 ações grátis por dia, ou Pro.
 
@@ -320,9 +320,9 @@ Preço de lançamento
 
 ### Sheaf Pro · 1 Mac
 
-US$26.99**US$14.99**/ ano
+US$26.99**US$14.99** pagamento único
 
-cerca de US$1,25 por mês
+Seu para sempre. Sem assinatura.
 
 - Ações ilimitadas
 - Pastas monitoradas e Atalhos
@@ -331,14 +331,14 @@ cerca de US$1,25 por mês
 
 ### Sheaf Pro · 3 Macs
 
-US$49.99**US$34.99**/ ano
+US$49.99**US$34.99** pagamento único
 
 - Tudo do Pro
 - Uma chave, 3 Macs
 - Notebook, desktop, Mac da família
 [Assinar 3 Macs](https://sheafai.app/buy-3)
 
-Preço de lançamento para assinaturas até 31/12/2026, garantido enquanto você assinar. A partir de 1/1/2027: US$26,99 e US$49,99 por ano. Dólares americanos. Impostos no pagamento quando se aplicam. Cancele quando quiser. Reembolso em 7 dias. [Todos os preços](https://sheafai.app/pricing)
+Preço de lançamento até 31/12/2026. A partir de 1/1/2027: US$26,99 e US$49,99. Dólares americanos. Impostos no pagamento quando se aplicam. Pagamento único, sem renovação. Reembolso em 7 dias. [Todos os preços](https://sheafai.app/pricing)
 
 - **Notarizado pela Apple**Abre sem alertas
 - **Sem conta**Nada para cadastrar
@@ -364,7 +364,7 @@ Como funciona o teste?
 
 Quanto custa o Sheaf Pro?
 
-US$14,99 por ano para um Mac, US$34,99 para até três, se assinar até 31/12/2026. O preço fica enquanto você for assinante. Depois, US$26,99 e US$49,99. Impostos quando se aplicam.
+Pagamento único de US$14,99 para um Mac ou US$34,99 para até três: sem assinatura, seu para sempre. Preço de lançamento até 31/12/2026; depois, US$26,99 e US$49,99. Impostos quando se aplicam.
 
 Quais arquivos?
 

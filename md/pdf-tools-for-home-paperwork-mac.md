@@ -10,7 +10,7 @@ The tax return, the lease, the insurance claim with twelve photos, the school fo
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** Families use Sheaf for household paperwork: turning photos of documents into PDFs, signing leases and school forms, compressing files for government and insurance upload limits, and password-protecting tax documents. The 3-Mac plan covers up to 3 Macs in the family. Updated 13 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 What it does for you
 
@@ -82,7 +82,7 @@ Built for the files you’d rather not upload.
 
 ## One plan for the family’s Macs
 
-Sheaf is free for 7 days, then Sheaf Pro is US$14.99 a year at launch for one Mac, or US$34.99 for up to 3 Macs.
+Sheaf is free for 7 days, then Sheaf Pro is a one-time US$14.99 at launch for one Mac, or US$34.99 for up to 3 Macs.
 
 ## Private by design
 
@@ -130,7 +130,7 @@ Assignments, scans and forms.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 
