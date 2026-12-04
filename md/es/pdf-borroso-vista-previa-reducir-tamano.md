@@ -10,7 +10,7 @@ url: https://sheafai.app/es/pdf-borroso-vista-previa-reducir-tamano
 
 [Descargar para Mac](https://sheafai.app/download)
 
-**Prueba gratis de 7 días** · después 14,99 US$ al año · macOS 14+
+**Prueba gratis de 7 días** · después 14,99 US$, pago único · macOS 14+
 
 **En resumen:** El filtro «Reducir tamaño del archivo» de Vista Previa baja cada imagen a poca resolución con fuerte compresión JPEG, así que el texto escaneado, los gráficos y las fotos salen borrosos; Apple avisa de que la calidad puede bajar. Solución: una copia más suave del filtro en Utilidad ColorSync (unos 150 píxeles por pulgada) o una app con niveles de calidad como Sheaf (Comprimir › Equilibrado). Actualizado el 27 de noviembre de 2026
 
@@ -26,9 +26,9 @@ Originales intactos
 
 Cada resultado es un archivo nuevo
 
-Precio anual bajo
+Un solo pago
 
-Cancela cuando quieras
+Sin suscripción
 
 ## Por qué Vista Previa lo emborrona
 
@@ -77,7 +77,7 @@ Sigue leyendo
 
 ## Tu próximo PDF tarda un segundo.
 
-Arrastra, haz una pausa, suelta. Gratis 7 días y después 14,99 US$ al año en el lanzamiento para un Mac (34,99 US$ para hasta 3 Mac).
+Arrastra, haz una pausa, suelta. Gratis 7 días y después un solo pago de 14,99 US$ en el lanzamiento para un Mac (34,99 US$ para hasta 3 Mac). Sin suscripción.
 
 [Descargar para Mac](https://sheafai.app/download)
 

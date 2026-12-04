@@ -10,7 +10,7 @@ PDF-Werkzeuge für den Mac
 
 PDF ziehen. Kurz warten. Aktion wählen. In einer Sekunde erledigt – und nichts verlässt deinen Mac.
 
-[Laden](https://sheafai.app/download) [Ab 14,99 US$ pro Jahr](https://sheafai.app/pricing)
+[Laden](https://sheafai.app/download) [Ab 14,99 US$, einmal zahlen](https://sheafai.app/pricing)
 
 - 7 Tage gratis
 - Kein Konto
@@ -303,7 +303,7 @@ Fünf Fotos handschriftlicher Seiten. Das Portal schließt um Mitternacht. Limit
 
 05Preise
 
-## Gratis testen. Behalten für weniger als einen Kaffee im Monat.
+## Gratis testen. Einmal zahlen, für immer behalten.
 
 7 Tage unbegrenzt. Danach 3 Aktionen pro Tag gratis – oder Pro.
 
@@ -320,9 +320,9 @@ Startpreis
 
 ### Sheaf Pro · 1 Mac
 
-US$26.99**US$14.99**/ Jahr
+US$26.99**US$14.99** einmalig
 
-etwa 1,25 US$ im Monat
+Für immer deins. Kein Abo.
 
 - Unbegrenzte Aktionen
 - Überwachte Ordner und Kurzbefehle
@@ -331,14 +331,14 @@ etwa 1,25 US$ im Monat
 
 ### Sheaf Pro · 3 Macs
 
-US$49.99**US$34.99**/ Jahr
+US$49.99**US$34.99** einmalig
 
 - Alles aus Pro
 - Ein Schlüssel, 3 Macs
 - Laptop, Desktop, Familien-Mac
 [Für 3 Macs holen](https://sheafai.app/buy-3)
 
-Startpreis für Abos bis 31.12.2026, fest, solange du abonnierst. Ab 1.1.2027: 26,99 US$ und 49,99 US$ pro Jahr. US-Dollar. Steuern an der Kasse, wo sie anfallen. Jederzeit kündbar. 7 Tage Rückerstattung. [Alle Preise](https://sheafai.app/pricing)
+Startpreis bis 31.12.2026. Ab 1.1.2027: 26,99 US$ und 49,99 US$. US-Dollar. Steuern an der Kasse, wo sie anfallen. Einmalzahlung, keine Verlängerung. 7 Tage Rückerstattung. [Alle Preise](https://sheafai.app/pricing)
 
 - **Von Apple notarisiert**Öffnet ohne Warnung
 - **Kein Konto**Nichts zu registrieren
@@ -364,7 +364,7 @@ Wie funktioniert der Test?
 
 Was kostet Sheaf Pro?
 
-14,99 US$ pro Jahr für einen Mac, 34,99 US$ für bis zu drei – bei Abo bis 31.12.2026. Der Preis bleibt, solange du abonnierst. Danach 26,99 US$ und 49,99 US$. Steuern, wo sie anfallen.
+Einmalig 14,99 US$ für einen Mac, 34,99 US$ für bis zu drei – kein Abo, für immer deins. Startpreis bis 31.12.2026, danach 26,99 US$ und 49,99 US$. Steuern, wo sie anfallen.
 
 Welche Dateien gehen?
 

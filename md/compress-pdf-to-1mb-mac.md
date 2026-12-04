@@ -10,7 +10,7 @@ Job portals, visa forms, university and government sites state a hard limit, and
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** To compress a PDF to 1 MB on a Mac, set Sheaf’s Settings › Upload limit to 1 MB once, then drag the PDF, pause and choose Compress › Fit 1 MB. Sheaf lowers image quality step by step until the file fits, and keeps text as text. If even the smallest version is too big, Split › By size makes parts that each fit. Updated 27 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 How it works
 
@@ -38,7 +38,7 @@ Set the size once; after that it’s one drag.
 
 1. 01**Set the limit**
 
-Settings › Upload limit: 500 KB, 1 MB, 2 MB, 5 MB or 10 MB.
+Settings › Upload limit: 100 KB, 200 KB, 500 KB, 1 MB, 2 MB, 5 MB or 10 MB.
 
 2. 02**Drag and pause**
 
@@ -74,9 +74,9 @@ Size depends on what’s on the pages, not how many there are. Text PDFs are tin
 
 A 40-page colour scan can’t become 500 KB and stay readable; nothing can do that honestly. Three things help: [split](https://sheafai.app/split-pdf-mac) it into parts that each fit (Split › By size), keep only the pages the form asks for with [Extract pages](https://sheafai.app/extract-pages-from-pdf-mac), or rescan in black and white, which is much smaller than colour.
 
-## Why not 100 KB or 200 KB?
+## 100 KB and 200 KB
 
-Some forms in India ask for 100–200 KB. Sheaf’s smallest target today is 500 KB. For tighter limits, try Compress › Smallest on just the pages the form needs; the result always shows the new size, so you know before you upload.
+Many job, exam and government forms (common in India) ask for 100 or 200 KB. Choose that size under Settings › Upload limit. Short documents have the best chance; for longer ones, send only the pages the form asks for. The result always shows the new size, so you know before you upload.
 
 ## Check before you upload
 
@@ -93,6 +93,10 @@ In Sheaf, set Settings › Upload limit to 1 MB, then drag the PDF, pause and ch
 Can I compress a PDF to 500 KB?
 
 Yes: set the upload limit to 500 KB. Text PDFs and short scans fit; long colour scans may need splitting.
+
+Can I compress a PDF to 100 KB or 200 KB?
+
+Yes: choose 100 KB or 200 KB under Settings › Upload limit. Short documents have the best chance; longer files may need splitting.
 
 Will the text get blurry?
 
@@ -128,7 +132,7 @@ Résumés, applications, offer letters.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

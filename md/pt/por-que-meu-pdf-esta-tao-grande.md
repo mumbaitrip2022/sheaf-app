@@ -10,7 +10,7 @@ O tamanho vem do que há nas páginas, não de quantas são. Seis coisas explica
 
 [Baixar para Mac](https://sheafai.app/download)
 
-**7 dias grátis** · depois US$ 14,99 por ano · macOS 14+
+**7 dias grátis** · depois US$ 14,99, pagamento único · macOS 14+
 
 **Resumindo:** Um PDF costuma ser grande por causa das imagens: digitalizações coloridas em alta resolução ou fotos do celular em tamanho total. Outras causas são fontes incorporadas, histórico de edições salvo, anexos e camadas de formulário. Comprimir reduz as imagens, “Remove hidden data” tira o histórico e os anexos, e “Flatten” junta as camadas na página. Atualizado em 27 de novembro de 2026
 
@@ -26,9 +26,9 @@ Originais intactos
 
 Cada resultado é um novo arquivo
 
-Preço anual baixo
+Pagamento único
 
-Cancele quando quiser
+Sem assinatura
 
 ## As seis causas comuns
 
@@ -75,7 +75,7 @@ Continue
 
 ## Seu próximo PDF leva um segundo.
 
-Arraste, pause, solte. Grátis por 7 dias e depois US$ 14,99 por ano no lançamento, para um Mac (US$ 34,99 para até 3 Macs).
+Arraste, pause, solte. Grátis por 7 dias e depois pagamento único de US$ 14,99 no lançamento, para um Mac (US$ 34,99 para até 3 Macs). Sem assinatura.
 
 [Baixar para Mac](https://sheafai.app/download)
 

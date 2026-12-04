@@ -10,7 +10,7 @@ Un PDF scansionato è solo un’immagine: Spotlight non trova nulla, ⌘F nemmen
 
 [Scarica per Mac](https://sheafai.app/download)
 
-**Prova gratuita di 7 giorni** · poi 14,99 US$ all’anno · macOS 14+
+**Prova gratuita di 7 giorni** · poi 14,99 US$ una tantum · macOS 14+
 
 **In breve:** Per fare l’OCR di un PDF su Mac, trascina la scansione, fermati un istante e scegli «Rendi ricercabile» in Sheaf. Ogni pagina viene letta dal riconoscimento del testo di macOS, sul dispositivo; la copia è identica ma si può cercare e copiare. Testo attivo in Anteprima non salva un PDF ricercabile. Aggiornato il 13 novembre 2026
 
@@ -26,9 +26,9 @@ Originali intatti
 
 Ogni risultato è un nuovo file
 
-Prezzo annuale basso
+Pagamento unico
 
-Disdici quando vuoi
+Nessun abbonamento
 
 Come funziona
 
@@ -114,7 +114,7 @@ Continua
 
 ## Il tuo prossimo PDF richiede un secondo.
 
-Trascina, fermati un attimo, rilascia. Gratis per 7 giorni, poi 14,99 US$ all’anno al lancio per un Mac (34,99 US$ per un massimo di 3 Mac).
+Trascina, fermati un attimo, rilascia. Gratis per 7 giorni, poi 14,99 US$ una tantum al lancio per un Mac (34,99 US$ per un massimo di 3 Mac). Nessun abbonamento.
 
 [Scarica per Mac](https://sheafai.app/download)
 

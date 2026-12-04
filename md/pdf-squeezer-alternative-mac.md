@@ -10,9 +10,9 @@ PDF Squeezer is a respected Mac compressor with fine-grained profiles. If your r
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
-**In short:** PDF Squeezer 4 (US$19.99 on its site and the Mac App Store) compresses PDFs on your Mac with predefined or custom profiles, batch processing and side-by-side comparison. Sheaf also compresses on your Mac, adds exact size targets (Fit 500 KB, 1, 2, 5, 10 or 25 MB) and does merge, split, sign, redact, OCR and convert in the same drag, for US$14.99 a year at launch. Updated 13 November 2026
+**In short:** PDF Squeezer 4 (US$19.99 on its site and the Mac App Store) compresses PDFs on your Mac with predefined or custom profiles, batch processing and side-by-side comparison. Sheaf also compresses on your Mac, adds exact size targets (Fit 500 KB, 1, 2, 5, 10 or 25 MB) and does merge, split, sign, redact, OCR and convert in the same drag, for a one-time US$14.99 at launch. Updated 13 November 2026
 
 Stays on your Mac
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 Side by side
 
@@ -56,7 +56,7 @@ Free, built into macOS.
 
 Drag the file, pause, let go.
 
-- Small yearly price, cancel anytime
+- Pay once, no subscription
 - Everything runs on your Mac
 - Compress, merge, sign, OCR, convert in one drag
 
@@ -66,7 +66,7 @@ Details
 
 |  | PDF Squeezer | Sheaf |
 | --- | --- | --- |
-| Price | US$19.99 (its site and the Mac App Store); no subscription mentioned | Free 7-day trial, then US$14.99 a year (launch price to 31 Dec 2026, then US$26.99), plus tax where it applies |
+| Price | US$19.99 (its site and the Mac App Store); no subscription mentioned | Free 7-day trial, then US$14.99 once (launch price to 31 Dec 2026, then US$26.99), no subscription, plus tax where it applies |
 | Compression controls | Predefined or custom profiles; side-by-side comparison | High quality, Balanced, Smallest |
 | Aim at an exact size (1 MB, 500 KB) | Not stated on its pages | Yes: Fit 500 KB, 1, 2, 5, 10 or 25 MB |
 | Merge, split, sign, OCR, redact, convert | Not listed on its product page | Yes |
@@ -77,7 +77,6 @@ Details
 ## When PDF Squeezer is the better choice
 
 - You only compress, and want to tune and share your own compression profiles.
-- You prefer one up-front price to a yearly plan.
 - You automate from the command line, or need Windows too (a Windows version is announced on its site).
 
 It’s a good app. Sheaf is for people whose compressing is part of a bigger job: upload forms, merging, signing, converting.
@@ -128,7 +127,7 @@ Offline, no free-version watermarks.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

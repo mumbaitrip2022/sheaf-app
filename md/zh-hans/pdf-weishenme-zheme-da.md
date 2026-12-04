@@ -10,7 +10,7 @@ url: https://sheafai.app/zh-hans/pdf-weishenme-zheme-da
 
 [下载 Mac 版](https://sheafai.app/download)
 
-**免费试用 7 天** · 之后每年 14.99 美元 · macOS 14+
+**免费试用 7 天** · 之后一次买断 14.99 美元 · macOS 14+
 
 **简而言之：** PDF 过大通常是因为图片：高分辨率的彩色扫描，或按原尺寸放进去的手机照片。其他原因还有嵌入字体、保存下来的编辑历史、附件和表单图层。压缩可以缩小图片，“Remove hidden data”可删除历史和附件，“Flatten”可把图层合并到页面里。 更新于 2026年11月27日
 
@@ -26,9 +26,9 @@ url: https://sheafai.app/zh-hans/pdf-weishenme-zheme-da
 
 每个结果都是新文件
 
-年费实惠
+一次买断
 
-随时取消
+无需订阅
 
 ## 6 个常见原因
 
@@ -75,7 +75,7 @@ url: https://sheafai.app/zh-hans/pdf-weishenme-zheme-da
 
 ## 下一个 PDF，只需一秒。
 
-拖动、停顿、松开。免费试用 7 天，之后首发价每年 14.99 美元（1 台 Mac），最多 3 台 Mac 为每年 34.99 美元。
+拖动、停顿、松开。免费试用 7 天，之后首发价一次买断 14.99 美元（1 台 Mac），最多 3 台 Mac 为 34.99 美元。不是订阅。
 
 [下载 Mac 版](https://sheafai.app/download)
 

@@ -8,7 +8,7 @@ url: https://sheafai.app/features
 
 Sheaf is a Mac app for PDF work. Start dragging a file, pause, and the actions appear around your cursor. Every action runs on your Mac: files aren't uploaded, there's no account, and the original is never changed.
 
-**In short:** Sheaf is a PDF app for macOS 14 or later that compresses, merges, splits, signs, redacts, converts and OCRs PDFs, turns bank statements into Excel, unlocks password-protected statements, adds Bates numbers and stamps certified true copies. It works offline and keeps files on the Mac. It has a free 7-day trial, then a yearly plan (US$14.99 a year at launch). Updated 9 November 2026
+**In short:** Sheaf is a PDF app for macOS 14 or later that compresses, merges, splits, signs, redacts, converts and OCRs PDFs, turns bank statements into Excel, unlocks password-protected statements, adds Bates numbers and stamps certified true copies. It works offline and keeps files on the Mac. It has a free 7-day trial, then a one-time purchase (US$14.99 at launch, no subscription). Updated 9 November 2026
 
 ## Everyday PDF tools
 
@@ -73,7 +73,7 @@ Sheaf is a Mac app for PDF work. Start dragging a file, pause, and the actions a
 | Bates numbering | Yes | No | Varies |
 | Certified true copy stamp | Yes | No | No |
 | Account needed | No | No | Often |
-| Price | Free trial, then US$14.99 a year at launch | Free | Free tiers, subscriptions |
+| Price | Free trial, then a one-time US$14.99 at launch | Free | Free tiers, subscriptions |
 
 ## Built for teams in
 
@@ -93,7 +93,7 @@ No. Every action runs on your Mac. Sheaf has no servers and collects no data.
 
 Is Sheaf a subscription?
 
-Sheaf Pro is a yearly plan. After the free 7-day trial it is US$14.99 a year at launch (US$26.99 from 2027 for new buyers), plus tax where it applies, for one Mac (US$34.99 a year at launch for up to 3 Macs). Without it, 3 actions a day stay free.
+No. Sheaf Pro is a one-time purchase. After the free 7-day trial it is US$14.99 once at launch (US$26.99 from 2027), plus tax where it applies, for one Mac, or US$34.99 once for up to 3 Macs. You keep it for life. Without it, 3 actions a day stay free.
 
 Which countries does Sheaf support?
 
@@ -109,4 +109,4 @@ Free for 7 days, every tool unlocked. No account.
 
 [Download for Mac](https://sheafai.app/download)
 
-Free 7-day trial · then US$14.99 a year · [Pricing](https://sheafai.app/pricing)
+Free 7-day trial · then US$14.99 once, no subscription · [Pricing](https://sheafai.app/pricing)

@@ -10,7 +10,7 @@ Les pièces jointes sont souvent limitées à 20–25 Mo, et un PDF scanné dép
 
 [Télécharger pour Mac](https://sheafai.app/download)
 
-**Essai gratuit de 7 jours** · puis 14,99 $ US par an · macOS 14+
+**Essai gratuit de 7 jours** · puis 14,99 $ US en une fois · macOS 14+
 
 **En bref :** Pour compresser un PDF sur Mac, faites-le glisser, marquez une pause et choisissez Compresser dans Sheaf : la copie allégée apparaît à côté de l’original, le texte reste net. Le filtre « Réduire la taille du fichier » d’Aperçu marche aussi, mais rend souvent le texte flou. Mis à jour le 13 novembre 2026
 
@@ -26,9 +26,9 @@ Originaux intacts
 
 Chaque résultat est un nouveau fichier
 
-Petit prix annuel
+Un seul paiement
 
-Résiliable à tout moment
+Sans abonnement
 
 Comment ça marche
 
@@ -104,7 +104,7 @@ Les services en ligne envoient votre document sur leurs serveurs. Pour des docum
 
 ## Votre prochain PDF prendra une seconde.
 
-Glissez, marquez une pause, relâchez. Gratuit 7 jours, puis 14,99 $ US par an au lancement pour un Mac (34,99 $ US pour 3 Mac maximum).
+Glissez, marquez une pause, relâchez. Gratuit 7 jours, puis 14,99 $ US en une fois au lancement pour un Mac (34,99 $ US pour 3 Mac maximum). Sans abonnement.
 
 [Télécharger pour Mac](https://sheafai.app/download)
 

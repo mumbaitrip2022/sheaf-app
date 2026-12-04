@@ -10,7 +10,7 @@ Portals that cap uploads at a few megabytes, “please send one PDF”, an offer
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** Job seekers use Sheaf to turn a Word résumé into a PDF, combine résumé, cover letter and certificates into one file, get it under a portal’s upload limit, remove hidden author data, and sign offer letters. Everything happens on the Mac. Updated 13 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 What it does for you
 
@@ -130,7 +130,7 @@ IRS, USCIS, ATO and more, with sources.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

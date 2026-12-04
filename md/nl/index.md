@@ -10,7 +10,7 @@ Pdf-gereedschap voor de Mac
 
 Sleep een pdf. Even wachten. Kies wat er gebeurt. Klaar in een seconde, en niets verlaat je Mac.
 
-[Download](https://sheafai.app/download) [Vanaf US$14,99 per jaar](https://sheafai.app/pricing)
+[Download](https://sheafai.app/download) [Vanaf US$14,99, eenmalig](https://sheafai.app/pricing)
 
 - 7 dagen gratis
 - Geen account
@@ -303,7 +303,7 @@ Vijf foto’s van handgeschreven pagina’s. Het portaal sluit om middernacht. L
 
 05Prijzen
 
-## Gratis proberen. Minder dan een koffie per maand om te houden.
+## Gratis proberen. Eén keer betalen, voor altijd van jou.
 
 7 dagen onbeperkt. Daarna 3 gratis acties per dag, of Pro.
 
@@ -320,9 +320,9 @@ Introductieprijs
 
 ### Sheaf Pro · 1 Mac
 
-US$26.99**US$14.99**/ jaar
+US$26.99**US$14.99** eenmalig
 
-ongeveer US$1,25 per maand
+Voor altijd van jou. Geen abonnement.
 
 - Onbeperkte acties
 - Bewaakte mappen en Opdrachten
@@ -331,14 +331,14 @@ ongeveer US$1,25 per maand
 
 ### Sheaf Pro · 3 Macs
 
-US$49.99**US$34.99**/ jaar
+US$49.99**US$34.99** eenmalig
 
 - Alles van Pro
 - Eén sleutel, 3 Macs
 - Laptop, desktop, gezins-Mac
 [Neem 3 Macs](https://sheafai.app/buy-3)
 
-Introductieprijs bij een abonnement vóór 31-12-2026, vast zolang je abonnee blijft. Vanaf 1-1-2027: US$26,99 en US$49,99 per jaar. Amerikaanse dollars. Belasting bij het afrekenen waar van toepassing. Altijd opzegbaar. 7 dagen geld terug. [Alle prijzen](https://sheafai.app/pricing)
+Introductieprijs tot 31-12-2026. Vanaf 1-1-2027: US$26,99 en US$49,99. Amerikaanse dollars. Belasting bij het afrekenen waar van toepassing. Eenmalige betaling, geen verlenging. 7 dagen geld terug. [Alle prijzen](https://sheafai.app/pricing)
 
 - **Genotariseerd door Apple**Opent zonder waarschuwing
 - **Geen account**Niets aan te maken
@@ -364,7 +364,7 @@ Hoe werkt de proef?
 
 Wat kost Sheaf Pro?
 
-US$14,99 per jaar voor één Mac, US$34,99 voor drie, bij een abonnement vóór 31-12-2026. De prijs blijft zolang je abonnee bent. Daarna US$26,99 en US$49,99. Belasting waar van toepassing.
+Eenmalig US$14,99 voor één Mac, US$34,99 voor drie: geen abonnement, voor altijd van jou. Introductieprijs tot 31-12-2026; daarna US$26,99 en US$49,99. Belasting waar van toepassing.
 
 Welke bestanden?
 

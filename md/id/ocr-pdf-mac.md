@@ -10,7 +10,7 @@ PDF hasil pindai hanyalah gambar: Spotlight tak menemukan apa pun, ⌘F juga tid
 
 [Unduh untuk Mac](https://sheafai.app/download)
 
-**Gratis 7 hari** · lalu US$14,99 per tahun · macOS 14+
+**Gratis 7 hari** · lalu sekali bayar US$14,99 · macOS 14+
 
 **Singkatnya:** Untuk OCR PDF di Mac, seret hasil pindai, berhenti sejenak, lalu pilih Jadikan bisa dicari di Sheaf. Tiap halaman dibaca oleh pengenalan teks macOS di perangkat; salinannya terlihat sama persis, tetapi bisa dicari dan disalin. Teks Langsung di Pratinjau tidak menyimpan PDF yang bisa dicari. Diperbarui 18 November 2026
 
@@ -26,9 +26,9 @@ Asli tetap utuh
 
 Setiap hasil adalah file baru
 
-Harga tahunan kecil
+Sekali bayar
 
-Batalkan kapan saja
+Tanpa langganan
 
 Caranya
 
@@ -114,7 +114,7 @@ Alat lainnya
 
 ## PDF Anda berikutnya cukup sedetik.
 
-Seret, berhenti sejenak, lepas. Gratis 7 hari, lalu harga peluncuran US$14,99 per tahun untuk satu Mac (US$34,99 untuk hingga 3 Mac).
+Seret, berhenti sejenak, lepas. Gratis 7 hari, lalu harga peluncuran sekali bayar US$14,99 untuk satu Mac (US$34,99 untuk hingga 3 Mac). Tanpa langganan.
 
 [Unduh untuk Mac](https://sheafai.app/download)
 

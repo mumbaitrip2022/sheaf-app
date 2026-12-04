@@ -10,7 +10,7 @@ Bewerbungsportale, Behörden und Hochschulen nennen ein hartes Limit, und „so 
 
 [Für Mac laden](https://sheafai.app/download)
 
-**7 Tage kostenlos** · danach 14,99 US$ pro Jahr · macOS 14+
+**7 Tage kostenlos** · danach einmalig 14,99 US$ · macOS 14+
 
 **Kurz gesagt:** Um ein PDF am Mac auf 1 MB zu verkleinern, stell in Sheaf einmal Einstellungen › Upload-Grenze auf 1 MB. Dann zieh das PDF, warte kurz und wähle Komprimieren › Unter 1 MB. Sheaf senkt die Bildqualität schrittweise, bis die Datei passt, und lässt Text als Text. Reicht das nicht, macht Teilen nach Größe passende Teile. Aktualisiert am 27. November 2026
 
@@ -26,9 +26,9 @@ Original bleibt
 
 Jedes Ergebnis ist eine neue Datei
 
-Kleiner Jahrespreis
+Einmal zahlen
 
-Jederzeit kündbar
+Kein Abo
 
 So geht’s
 
@@ -36,7 +36,7 @@ So geht’s
 
 1. 01**Grenze wählen**
 
-Einstellungen › Upload-Grenze: 500 KB, 1, 2, 5 oder 10 MB.
+Einstellungen › Upload-Grenze: 100 KB, 200 KB, 500 KB, 1, 2, 5 oder 10 MB.
 
 2. 02**Ziehen und warten**
 
@@ -62,6 +62,10 @@ Die Größe hängt davon ab, was auf den Seiten ist, nicht wie viele es sind. Te
 
 Ein 40-seitiger Farbscan wird nicht lesbar 500 KB groß, das kann kein Werkzeug ehrlich. Was hilft: in Teile teilen, die jeweils passen (Teilen nach Größe), nur die verlangten Seiten behalten, oder in Schwarzweiß neu scannen, das ist viel kleiner als Farbe.
 
+## 100 KB und 200 KB
+
+Manche Formulare verlangen 100 oder 200 KB. Wähle diese Größe unter Einstellungen › Upload-Grenze. Kurze Dokumente haben die besten Chancen; bei längeren schick nur die verlangten Seiten.
+
 ## Vor dem Hochladen prüfen
 
 Manche Formulare rechnen 1 MB als 1.000.000 Byte, andere als 1.048.576 Byte. Sheaf zielt unter die kleinere Zahl, so passt die Datei in beiden Fällen. Das Ergebnis zeigt immer die neue Größe.
@@ -84,6 +88,10 @@ Geht auch 500 KB?
 
 Ja, mit der Upload-Grenze 500 KB. Text-PDFs und kurze Scans passen; lange Farbscans muss man eventuell teilen.
 
+Geht auch 100 oder 200 KB?
+
+Ja, unter Einstellungen › Upload-Grenze. Kurze Dokumente haben die besten Chancen; längere eventuell teilen.
+
 Wird der Text unscharf?
 
 Nein. Text bleibt Text; nur Bilder und Scans werden verkleinert.
@@ -100,7 +108,7 @@ Weiter
 
 ## Dein nächstes PDF dauert eine Sekunde.
 
-Ziehen, kurz warten, loslassen. 7 Tage kostenlos, danach zum Start 14,99 US$ pro Jahr für einen Mac (34,99 US$ für bis zu 3 Macs).
+Ziehen, kurz warten, loslassen. 7 Tage kostenlos, danach zum Start einmalig 14,99 US$ für einen Mac (34,99 US$ für bis zu 3 Macs). Kein Abo.
 
 [Für Mac laden](https://sheafai.app/download)
 

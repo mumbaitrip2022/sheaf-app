@@ -10,7 +10,7 @@ Contratos de alquiler, presupuestos, formularios: dibuja tu firma una vez y ponl
 
 [Descargar para Mac](https://sheafai.app/download)
 
-**Prueba gratis de 7 días** · después 14,99 US$ al año · macOS 14+
+**Prueba gratis de 7 días** · después 14,99 US$, pago único · macOS 14+
 
 **En resumen:** Para firmar un PDF en Mac, arrástralo, haz una pausa y elige Firmar en Sheaf; luego arrastra tu firma guardada a la página. Se guarda solo en tu Mac y Sheaf crea una copia firmada nueva. Actualizado el 13 de noviembre de 2026
 
@@ -26,9 +26,9 @@ Originales intactos
 
 Cada resultado es un archivo nuevo
 
-Precio anual bajo
+Un solo pago
 
-Cancela cuando quieras
+Sin suscripción
 
 Cómo funciona
 
@@ -104,7 +104,7 @@ Sí. Arrástralos juntos y elige Firmar; la firma va al mismo sitio en cada uno.
 
 ## Tu próximo PDF tarda un segundo.
 
-Arrastra, haz una pausa, suelta. Gratis 7 días y después 14,99 US$ al año en el lanzamiento para un Mac (34,99 US$ para hasta 3 Mac).
+Arrastra, haz una pausa, suelta. Gratis 7 días y después un solo pago de 14,99 US$ en el lanzamiento para un Mac (34,99 US$ para hasta 3 Mac). Sin suscripción.
 
 [Descargar para Mac](https://sheafai.app/download)
 

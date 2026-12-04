@@ -10,7 +10,7 @@ Price lists, reports, invoices and statements arrive as PDFs. Get the numbers in
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** To convert a PDF to Excel on a Mac, drag it, pause and choose Excel in Sheaf. Each table in the PDF becomes its own sheet in an .xlsx file. Bank and card statements get a dedicated layout, with every row checked against the running balance. It runs offline. Updated 13 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 How it works
 
@@ -83,7 +83,7 @@ Every PDF tool, right where you drag the file.
 - Works offline
 - Originals never changed
 - Undo any result
-- Low yearly price, cancel anytime
+- Pay once, no subscription
 [Download for Mac](https://sheafai.app/download)
 
 ## Tables, not just text
@@ -140,7 +140,7 @@ Invoices, contracts and receipts.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

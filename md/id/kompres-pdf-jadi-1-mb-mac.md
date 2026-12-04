@@ -10,7 +10,7 @@ Portal lowongan kerja, CPNS, beasiswa, kampus: semuanya punya batas ukuran, dan 
 
 [Unduh untuk Mac](https://sheafai.app/download)
 
-**Gratis 7 hari** · lalu US$14,99 per tahun · macOS 14+
+**Gratis 7 hari** · lalu sekali bayar US$14,99 · macOS 14+
 
 **Singkatnya:** Untuk mengompres PDF jadi 1 MB di Mac, atur sekali Pengaturan › Batas unggah ke 1 MB di Sheaf, lalu seret PDF, berhenti sebentar, dan pilih Kompres › Di bawah 1 MB. Sheaf menurunkan kualitas gambar sedikit demi sedikit sampai file muat, dan teks tetap teks. Jika belum cukup, Pisah berdasarkan ukuran membuat bagian-bagian yang masing-masing muat. Diperbarui 27 November 2026
 
@@ -26,9 +26,9 @@ Asli tetap utuh
 
 Setiap hasil adalah file baru
 
-Harga tahunan kecil
+Sekali bayar
 
-Batalkan kapan saja
+Tanpa langganan
 
 Caranya
 
@@ -36,7 +36,7 @@ Caranya
 
 1. 01**Pilih batas**
 
-Pengaturan › Batas unggah: 500 KB, 1, 2, 5, atau 10 MB.
+Pengaturan › Batas unggah: 100 KB, 200 KB, 500 KB, 1, 2, 5, atau 10 MB.
 
 2. 02**Seret dan berhenti sebentar**
 
@@ -62,6 +62,10 @@ Ukuran tergantung isi halaman, bukan jumlahnya. Teks itu kecil; hasil scan dan f
 
 Scan berwarna 40 halaman tidak bisa jadi 500 KB dan tetap terbaca; tidak ada alat yang bisa jujur melakukannya. Yang membantu: pisahkan jadi bagian yang masing-masing muat, simpan hanya halaman yang diminta, atau scan ulang hitam-putih, yang jauh lebih kecil daripada berwarna.
 
+## 100 KB dan 200 KB
+
+Banyak formulir lamaran, ujian, dan pemerintah meminta 100 atau 200 KB. Pilih ukuran itu di Pengaturan › Batas unggah. Dokumen pendek punya peluang terbaik; untuk yang panjang, kirim hanya halaman yang diminta.
+
 ## Cek sebelum mengunggah
 
 Tergantung situsnya, 1 MB dihitung 1.000.000 atau 1.048.576 byte. Sheaf menargetkan di bawah angka yang lebih kecil, jadi file lolos di keduanya. Hasilnya selalu menampilkan ukuran baru.
@@ -80,6 +84,10 @@ Bisa sampai 500 KB?
 
 Bisa, dengan batas 500 KB. PDF teks dan scan pendek muat; scan berwarna yang panjang mungkin perlu dipisah.
 
+Bisa 100 atau 200 KB?
+
+Bisa, di Pengaturan › Batas unggah. Dokumen pendek punya peluang terbaik; yang panjang mungkin perlu dipisah.
+
 Apakah teksnya jadi buram?
 
 Tidak. Teks tetap teks; hanya gambar dan hasil scan yang dikecilkan.
@@ -96,7 +104,7 @@ Alat lainnya
 
 ## PDF Anda berikutnya cukup sedetik.
 
-Seret, berhenti sejenak, lepas. Gratis 7 hari, lalu harga peluncuran US$14,99 per tahun untuk satu Mac (US$34,99 untuk hingga 3 Mac).
+Seret, berhenti sejenak, lepas. Gratis 7 hari, lalu harga peluncuran sekali bayar US$14,99 untuk satu Mac (US$34,99 untuk hingga 3 Mac). Tanpa langganan.
 
 [Unduh untuk Mac](https://sheafai.app/download)
 

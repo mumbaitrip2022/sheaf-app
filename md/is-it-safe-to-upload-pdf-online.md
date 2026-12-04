@@ -10,7 +10,7 @@ Online PDF tools are quick and often free. Before you drop a passport scan or a 
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** Uploading a PDF to an online tool sends a full copy to that company’s servers, where it is processed and kept for as long as its policy says. Reputable sites encrypt the transfer and delete files on a schedule, but you can’t verify either. For IDs, financial, medical, legal or client documents, the safest option is a tool that works on your own computer, so no copy is ever made. Updated 13 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 The trip your file takes
 

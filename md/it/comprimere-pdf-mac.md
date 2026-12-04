@@ -10,7 +10,7 @@ Gli allegati email sono spesso limitati a 20–25 MB e un PDF scansionato li sup
 
 [Scarica per Mac](https://sheafai.app/download)
 
-**Prova gratuita di 7 giorni** · poi 14,99 US$ all’anno · macOS 14+
+**Prova gratuita di 7 giorni** · poi 14,99 US$ una tantum · macOS 14+
 
 **In breve:** Per comprimere un PDF su Mac, trascinalo, fermati un attimo e scegli Comprimi in Sheaf: la copia più leggera compare accanto all’originale, con il testo nitido. Anche il filtro «Riduci dimensioni file» di Anteprima funziona, ma spesso sfoca il testo. Aggiornato il 13 novembre 2026
 
@@ -26,9 +26,9 @@ Originali intatti
 
 Ogni risultato è un nuovo file
 
-Prezzo annuale basso
+Pagamento unico
 
-Disdici quando vuoi
+Nessun abbonamento
 
 Come funziona
 
@@ -104,7 +104,7 @@ I servizi online caricano il documento sui loro server. Per documenti privati us
 
 ## Il tuo prossimo PDF richiede un secondo.
 
-Trascina, fermati un attimo, rilascia. Gratis per 7 giorni, poi 14,99 US$ all’anno al lancio per un Mac (34,99 US$ per un massimo di 3 Mac).
+Trascina, fermati un attimo, rilascia. Gratis per 7 giorni, poi 14,99 US$ una tantum al lancio per un Mac (34,99 US$ per un massimo di 3 Mac). Nessun abbonamento.
 
 [Scarica per Mac](https://sheafai.app/download)
 

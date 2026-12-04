@@ -10,7 +10,7 @@ Portales de empleo, trámites, universidades: cada web marca un límite, y «lo 
 
 [Descargar para Mac](https://sheafai.app/download)
 
-**Prueba gratis de 7 días** · después 14,99 US$ al año · macOS 14+
+**Prueba gratis de 7 días** · después 14,99 US$, pago único · macOS 14+
 
 **En resumen:** Para comprimir un PDF a 1 MB en Mac, pon una vez Ajustes › Límite de subida en 1 MB en Sheaf; luego arrastra el PDF, haz una pausa y elige Comprimir › Menos de 1 MB. Sheaf baja la calidad de las imágenes paso a paso hasta que el archivo cabe, y el texto sigue siendo texto. Si no basta, Dividir por tamaño crea partes que caben. Actualizado el 27 de noviembre de 2026
 
@@ -26,9 +26,9 @@ Originales intactos
 
 Cada resultado es un archivo nuevo
 
-Precio anual bajo
+Un solo pago
 
-Cancela cuando quieras
+Sin suscripción
 
 Cómo funciona
 
@@ -36,7 +36,7 @@ Cómo funciona
 
 1. 01**Elige el límite**
 
-Ajustes › Límite de subida: 500 KB, 1, 2, 5 o 10 MB.
+Ajustes › Límite de subida: 100 KB, 200 KB, 500 KB, 1, 2, 5 o 10 MB.
 
 2. 02**Arrastra y haz una pausa**
 
@@ -62,6 +62,10 @@ El tamaño depende de lo que hay en las páginas, no de cuántas son. El texto o
 
 Un escaneo en color de 40 páginas no puede quedarse en 500 KB y seguir legible; ninguna herramienta lo hace honestamente. Ayuda dividirlo en partes que quepan, dejar solo las páginas que pide el formulario o volver a escanear en blanco y negro, que ocupa mucho menos.
 
+## 100 KB y 200 KB
+
+Algunos formularios piden 100 o 200 KB. Elige ese tamaño en Ajustes › Límite de subida. Los documentos cortos tienen más posibilidades; con los largos, envía solo las páginas necesarias.
+
 ## Compruébalo antes de subir
 
 Según la web, 1 MB son 1.000.000 o 1.048.576 bytes. Sheaf apunta por debajo del número menor, así que el archivo pasa en ambos casos. El resultado siempre muestra el nuevo tamaño.
@@ -80,6 +84,10 @@ En Sheaf, pon Ajustes › Límite de subida en 1 MB, arrastra el PDF, haz una pa
 
 Sí, con el límite de 500 KB. Los PDF de texto y los escaneos cortos caben; los escaneos largos en color quizá haya que dividirlos.
 
+¿Y 100 o 200 KB?
+
+Sí, en Ajustes › Límite de subida. Los documentos cortos tienen más posibilidades; los largos quizá haya que dividirlos.
+
 ¿Se vuelve borroso el texto?
 
 No. El texto sigue siendo texto; solo se reducen las imágenes y los escaneos.
@@ -96,7 +104,7 @@ Sigue leyendo
 
 ## Tu próximo PDF tarda un segundo.
 
-Arrastra, haz una pausa, suelta. Gratis 7 días y después 14,99 US$ al año en el lanzamiento para un Mac (34,99 US$ para hasta 3 Mac).
+Arrastra, haz una pausa, suelta. Gratis 7 días y después un solo pago de 14,99 US$ en el lanzamiento para un Mac (34,99 US$ para hasta 3 Mac). Sin suscripción.
 
 [Descargar para Mac](https://sheafai.app/download)
 

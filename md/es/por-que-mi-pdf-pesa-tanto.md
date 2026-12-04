@@ -10,7 +10,7 @@ El tamaño viene de lo que hay en las páginas, no de cuántas son. Seis cosas e
 
 [Descargar para Mac](https://sheafai.app/download)
 
-**Prueba gratis de 7 días** · después 14,99 US$ al año · macOS 14+
+**Prueba gratis de 7 días** · después 14,99 US$, pago único · macOS 14+
 
 **En resumen:** Un PDF suele pesar mucho por las imágenes: escaneos en color a alta resolución o fotos del móvil a tamaño completo. Otras causas son fuentes incrustadas, historial de cambios guardado, adjuntos y capas de formulario. Comprimir reduce las imágenes, «Eliminar datos ocultos» quita el historial y los adjuntos, y «Acoplar» integra las capas en la página. Actualizado el 27 de noviembre de 2026
 
@@ -26,9 +26,9 @@ Originales intactos
 
 Cada resultado es un archivo nuevo
 
-Precio anual bajo
+Un solo pago
 
-Cancela cuando quieras
+Sin suscripción
 
 ## Las seis causas habituales
 
@@ -75,7 +75,7 @@ Sigue leyendo
 
 ## Tu próximo PDF tarda un segundo.
 
-Arrastra, haz una pausa, suelta. Gratis 7 días y después 14,99 US$ al año en el lanzamiento para un Mac (34,99 US$ para hasta 3 Mac).
+Arrastra, haz una pausa, suelta. Gratis 7 días y después un solo pago de 14,99 US$ en el lanzamiento para un Mac (34,99 US$ para hasta 3 Mac). Sin suscripción.
 
 [Descargar para Mac](https://sheafai.app/download)
 

@@ -10,7 +10,7 @@ Retoucher un contrat, citer un rapport, refaire un vieux formulaire : voici comm
 
 [Télécharger pour Mac](https://sheafai.app/download)
 
-**Essai gratuit de 7 jours** · puis 14,99 $ US par an · macOS 14+
+**Essai gratuit de 7 jours** · puis 14,99 $ US en une fois · macOS 14+
 
 **En bref :** Pour convertir un PDF en Word sur Mac, faites-le glisser, marquez une pause et choisissez « Convertir › Word » dans Sheaf. Vous obtenez un .docx avec le texte et la mise en forme de base, page par page ; les scans sont d’abord lus par la reconnaissance de texte du Mac. La mise en page exacte n’est pas conservée. Mis à jour le 13 novembre 2026
 
@@ -26,9 +26,9 @@ Originaux intacts
 
 Chaque résultat est un nouveau fichier
 
-Petit prix annuel
+Un seul paiement
 
-Résiliable à tout moment
+Sans abonnement
 
 Comment ça marche
 
@@ -114,7 +114,7 @@ Pour aller plus loin
 
 ## Votre prochain PDF prendra une seconde.
 
-Glissez, marquez une pause, relâchez. Gratuit 7 jours, puis 14,99 $ US par an au lancement pour un Mac (34,99 $ US pour 3 Mac maximum).
+Glissez, marquez une pause, relâchez. Gratuit 7 jours, puis 14,99 $ US en une fois au lancement pour un Mac (34,99 $ US pour 3 Mac maximum). Sans abonnement.
 
 [Télécharger pour Mac](https://sheafai.app/download)
 

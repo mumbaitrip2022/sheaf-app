@@ -1,4 +1,4 @@
-/buy https://checkout.dodopayments.com/buy/pdt_0NsCY3H76kgSGTuu5TPIY?quantity=1&redirect_url=https%3A%2F%2Fsheafai.app%2Fthanks 302
-/buy-3 https://checkout.dodopayments.com/buy/pdt_0NsCb3xohXiClj57TKC9r?quantity=1&redirect_url=https%3A%2F%2Fsheafai.app%2Fthanks 302
+/buy https://checkout.dodopayments.com/buy/pdt_0NtKnFYL3G3T58Zt2LB0n?quantity=1&redirect_url=https%3A%2F%2Fsheafai.app%2Fthanks 302
+/buy-3 https://checkout.dodopayments.com/buy/pdt_0NtKnFZdATdq0w0Fk6mmb?quantity=1&redirect_url=https%3A%2F%2Fsheafai.app%2Fthanks 302
 /account https://customer.dodopayments.com/login/bus_0NrYd1QcPvZe5ZKMLpdpO 302
-/download/Sheaf.dmg /download/Sheaf-1.0.0.dmg 302
+/download/Sheaf.dmg /download/Sheaf-1.0.2.dmg 302

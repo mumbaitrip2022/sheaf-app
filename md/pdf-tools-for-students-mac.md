@@ -10,7 +10,7 @@ Upload limits on Canvas and Moodle, phone photos of handwritten work, scanned re
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** Students use Sheaf to compress assignments under upload limits, merge photos of handwritten work into one PDF, make scanned readings searchable, and turn essays into PDFs. It runs on the Mac with no account, and the 3-Mac plan covers a laptop and a desktop. Updated 13 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 What it does for you
 
@@ -86,7 +86,7 @@ Free PDF sites cap the number of files or tasks per day, and they upload your wo
 
 ## Price
 
-Free for 7 days with everything unlocked. After that, 3 actions a day stay free, and Sheaf Pro unlocks everything for US$14.99 a year at launch. The 3-Mac plan (US$34.99) covers a student’s laptop and the family Mac with one key.
+Free for 7 days with everything unlocked. After that, 3 actions a day stay free, and Sheaf Pro unlocks everything for a one-time US$14.99 at launch. The 3-Mac plan (US$34.99) covers a student’s laptop and the family Mac with one key.
 
 Questions
 
@@ -94,7 +94,7 @@ Questions
 
 Is there a free PDF app for Mac students?
 
-Preview is free and built into macOS. Sheaf has a free 7-day trial and then 3 free actions a day; unlimited use is a yearly plan (US$14.99 a year at launch).
+Preview is free and built into macOS. Sheaf has a free 7-day trial and then 3 free actions a day; unlimited use is a one-time purchase (US$14.99 at launch).
 
 How do I make my assignment PDF smaller for Canvas or Moodle?
 
@@ -130,7 +130,7 @@ Eight apps compared, with prices.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

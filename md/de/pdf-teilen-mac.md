@@ -10,7 +10,7 @@ Nur die Seiten 4 bis 9 für den Steuerberater? Ein 60-MB-Scan, der in keine Mail
 
 [Für Mac laden](https://sheafai.app/download)
 
-**7 Tage kostenlos** · danach 14,99 US$ pro Jahr · macOS 14+
+**7 Tage kostenlos** · danach einmalig 14,99 US$ · macOS 14+
 
 **Kurz gesagt:** Um ein PDF am Mac zu teilen, zieh es, warte kurz und wähle in Sheaf „Teilen“: jede Seite einzeln, ein Seitenbereich oder Teile in E-Mail-Größe. Die neuen Dateien erscheinen neben dem Original. In Vorschau ziehst du Miniaturen auf den Schreibtisch oder druckst einen Bereich als PDF. Aktualisiert am 13. November 2026
 
@@ -26,9 +26,9 @@ Original bleibt
 
 Jedes Ergebnis ist eine neue Datei
 
-Kleiner Jahrespreis
+Einmal zahlen
 
-Jederzeit kündbar
+Kein Abo
 
 So geht’s
 
@@ -114,7 +114,7 @@ Weiter
 
 ## Dein nächstes PDF dauert eine Sekunde.
 
-Ziehen, kurz warten, loslassen. 7 Tage kostenlos, danach zum Start 14,99 US$ pro Jahr für einen Mac (34,99 US$ für bis zu 3 Macs).
+Ziehen, kurz warten, loslassen. 7 Tage kostenlos, danach zum Start einmalig 14,99 US$ für einen Mac (34,99 US$ für bis zu 3 Macs). Kein Abo.
 
 [Für Mac laden](https://sheafai.app/download)
 

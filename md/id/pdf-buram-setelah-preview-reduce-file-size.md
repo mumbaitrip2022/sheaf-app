@@ -10,7 +10,7 @@ Sudah ekspor dengan Quartz Filter › Reduce File Size dan scan-nya jadi tidak t
 
 [Unduh untuk Mac](https://sheafai.app/download)
 
-**Gratis 7 hari** · lalu US$14,99 per tahun · macOS 14+
+**Gratis 7 hari** · lalu sekali bayar US$14,99 · macOS 14+
 
 **Singkatnya:** Filter Reduce File Size di Preview menurunkan setiap gambar ke resolusi rendah dengan kompresi JPEG yang kuat, sehingga teks hasil scan, grafik, dan foto jadi buram; Apple sendiri menyebut kualitasnya bisa turun. Solusinya: salinan filter yang lebih lembut di ColorSync Utility (sekitar 150 piksel per inci), atau app dengan tingkat kualitas seperti Sheaf (Kompres › Seimbang). Diperbarui 27 November 2026
 
@@ -26,9 +26,9 @@ Asli tetap utuh
 
 Setiap hasil adalah file baru
 
-Harga tahunan kecil
+Sekali bayar
 
-Batalkan kapan saja
+Tanpa langganan
 
 ## Kenapa Preview membuat buram
 
@@ -77,7 +77,7 @@ Alat lainnya
 
 ## PDF Anda berikutnya cukup sedetik.
 
-Seret, berhenti sejenak, lepas. Gratis 7 hari, lalu harga peluncuran US$14,99 per tahun untuk satu Mac (US$34,99 untuk hingga 3 Mac).
+Seret, berhenti sejenak, lepas. Gratis 7 hari, lalu harga peluncuran sekali bayar US$14,99 untuk satu Mac (US$34,99 untuk hingga 3 Mac). Tanpa langganan.
 
 [Unduh untuk Mac](https://sheafai.app/download)
 

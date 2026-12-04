@@ -10,9 +10,9 @@ Smallpdf is handy in a browser. But every file goes to their platform, and Pro i
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
-**In short:** Sheaf does the same everyday jobs as Smallpdf (compress, merge, split, sign, convert, OCR) on your Mac, offline, for US$14.99 a year at launch. Smallpdf runs in the browser, so files go to its web platform, and Pro is billed annually per user. Updated 13 November 2026
+**In short:** Sheaf does the same everyday jobs as Smallpdf (compress, merge, split, sign, convert, OCR) on your Mac, offline, for a one-time US$14.99 at launch. Smallpdf runs in the browser, so files go to its web platform, and Pro is billed annually per user. Updated 13 November 2026
 
 Stays on your Mac
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 Side by side
 
@@ -56,7 +56,7 @@ Free, built into macOS.
 
 Drag the file, pause, let go.
 
-- Small yearly price, cancel anytime
+- Pay once, no subscription
 - Everything runs on your Mac
 - Compress, merge, sign, OCR, convert in one drag
 
@@ -67,7 +67,7 @@ Details
 |  | Smallpdf | Sheaf |
 | --- | --- | --- |
 | Where files go | Uploaded to Smallpdf’s web platform | Nowhere: processed on your Mac |
-| Billing | Pro billed annually per user, 7-day free trial | 7-day free trial, then US$14.99 a year at launch |
+| Billing | Pro billed annually per user, 7-day free trial | 7-day free trial, then a one-time US$14.99 at launch |
 | Works offline | No (browser) | Yes |
 | Mac app | None listed (Windows and mobile apps) | Yes, download from sheafai.app |
 | Speed | Upload, process, download | About a second, where the file is |
@@ -96,7 +96,7 @@ Smallpdf describes encrypted transfer, but files still go to its platform. For c
 
 What’s the cheapest Smallpdf alternative for Mac?
 
-Preview is free for basics. Sheaf is US$14.99 a year at launch after a free 7-day trial.
+Preview is free for basics. Sheaf is a one-time US$14.99 at launch after a free 7-day trial.
 
 Keep going
 
@@ -124,7 +124,7 @@ Free vs. one drag in Finder.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

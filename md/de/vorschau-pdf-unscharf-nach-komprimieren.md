@@ -10,7 +10,7 @@ Mit Quartz-Filter › Dateigröße reduzieren exportiert, und jetzt ist der Scan
 
 [Für Mac laden](https://sheafai.app/download)
 
-**7 Tage kostenlos** · danach 14,99 US$ pro Jahr · macOS 14+
+**7 Tage kostenlos** · danach einmalig 14,99 US$ · macOS 14+
 
 **Kurz gesagt:** Der Filter „Dateigröße reduzieren“ in Vorschau rechnet jedes Bild auf eine niedrige Auflösung herunter und komprimiert es stark als JPEG. Darum werden gescannter Text, Diagramme und Fotos unscharf; Apple weist darauf hin, dass die Qualität sinken kann. Abhilfe: eine sanftere Kopie des Filters im ColorSync-Dienstprogramm (etwa 150 Pixel pro Zoll) oder eine App mit Qualitätsstufen wie Sheaf (Komprimieren › Ausgewogen). Aktualisiert am 27. November 2026
 
@@ -26,9 +26,9 @@ Original bleibt
 
 Jedes Ergebnis ist eine neue Datei
 
-Kleiner Jahrespreis
+Einmal zahlen
 
-Jederzeit kündbar
+Kein Abo
 
 ## Warum Vorschau unscharf macht
 
@@ -77,7 +77,7 @@ Weiter
 
 ## Dein nächstes PDF dauert eine Sekunde.
 
-Ziehen, kurz warten, loslassen. 7 Tage kostenlos, danach zum Start 14,99 US$ pro Jahr für einen Mac (34,99 US$ für bis zu 3 Macs).
+Ziehen, kurz warten, loslassen. 7 Tage kostenlos, danach zum Start einmalig 14,99 US$ für einen Mac (34,99 US$ für bis zu 3 Macs). Kein Abo.
 
 [Für Mac laden](https://sheafai.app/download)
 

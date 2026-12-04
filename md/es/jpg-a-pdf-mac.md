@@ -10,7 +10,7 @@ Recibos fotografiados, páginas sacadas con el móvil, capturas para un trámite
 
 [Descargar para Mac](https://sheafai.app/download)
 
-**Prueba gratis de 7 días** · después 14,99 US$ al año · macOS 14+
+**Prueba gratis de 7 días** · después 14,99 US$, pago único · macOS 14+
 
 **En resumen:** Para convertir JPG a PDF en Mac, selecciona las imágenes en el Finder (o arrástralas desde Fotos), haz una pausa y elige «Crear PDF» en Sheaf. Obtienes un PDF con una página por imagen, en tu orden. Vista Previa también puede imprimir imágenes como PDF. Actualizado el 13 de noviembre de 2026
 
@@ -26,9 +26,9 @@ Originales intactos
 
 Cada resultado es un archivo nuevo
 
-Precio anual bajo
+Un solo pago
 
-Cancela cuando quieras
+Sin suscripción
 
 Cómo funciona
 
@@ -114,7 +114,7 @@ Sigue leyendo
 
 ## Tu próximo PDF tarda un segundo.
 
-Arrastra, haz una pausa, suelta. Gratis 7 días y después 14,99 US$ al año en el lanzamiento para un Mac (34,99 US$ para hasta 3 Mac).
+Arrastra, haz una pausa, suelta. Gratis 7 días y después un solo pago de 14,99 US$ en el lanzamiento para un Mac (34,99 US$ para hasta 3 Mac). Sin suscripción.
 
 [Descargar para Mac](https://sheafai.app/download)
 

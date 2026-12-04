@@ -10,7 +10,7 @@ Só as páginas 4 a 9 para o contador? Uma digitalização de 60 MB que não cab
 
 [Baixar para Mac](https://sheafai.app/download)
 
-**7 dias grátis** · depois US$ 14,99 por ano · macOS 14+
+**7 dias grátis** · depois US$ 14,99, pagamento único · macOS 14+
 
 **Resumindo:** Para dividir um PDF no Mac, arraste-o, pause e escolha “Dividir” no Sheaf: cada página, um intervalo de páginas ou partes do tamanho de um e-mail. Os novos arquivos aparecem ao lado do original. No Pré-Visualização, arraste miniaturas para a mesa ou imprima um intervalo como PDF. Atualizado em 13 de novembro de 2026
 
@@ -26,9 +26,9 @@ Originais intactos
 
 Cada resultado é um novo arquivo
 
-Preço anual baixo
+Pagamento único
 
-Cancele quando quiser
+Sem assinatura
 
 Como funciona
 
@@ -114,7 +114,7 @@ Continue
 
 ## Seu próximo PDF leva um segundo.
 
-Arraste, pause, solte. Grátis por 7 dias e depois US$ 14,99 por ano no lançamento, para um Mac (US$ 34,99 para até 3 Macs).
+Arraste, pause, solte. Grátis por 7 dias e depois pagamento único de US$ 14,99 no lançamento, para um Mac (US$ 34,99 para até 3 Macs). Sem assinatura.
 
 [Baixar para Mac](https://sheafai.app/download)
 

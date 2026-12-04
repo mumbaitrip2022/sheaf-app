@@ -1,6 +1,6 @@
 ---
 title: "PDF Tools for Small Business on Mac: Invoices, Contracts"
-description: "Sign contracts, merge invoices and receipts, turn bank statements into Excel, watermark quotes and automate folders. A small yearly price."
+description: "Sign contracts, merge invoices and receipts, turn bank statements into Excel, watermark quotes and automate folders. Pay once."
 url: https://sheafai.app/pdf-tools-for-small-business-mac
 ---
 
@@ -10,9 +10,9 @@ Contracts to sign, receipts to file, statements for the bookkeeper, quotes to se
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
-**In short:** Small business owners and freelancers use Sheaf to sign contracts, merge invoices and receipts for the accountant, convert bank statements to Excel, watermark quotes, and automate repetitive PDF jobs with watched folders and Shortcuts. Sheaf Pro is US$14.99 a year at launch, less than many tools charge a month. Updated 13 November 2026
+**In short:** Small business owners and freelancers use Sheaf to sign contracts, merge invoices and receipts for the accountant, convert bank statements to Excel, watermark quotes, and automate repetitive PDF jobs with watched folders and Shortcuts. Sheaf Pro is a one-time US$14.99 at launch, less than many tools charge for a single month. Updated 13 November 2026
 
 Stays on your Mac
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 What it does for you
 
@@ -80,9 +80,9 @@ Built for the files you’d rather not upload.
 - One plan for up to 3 Macs
 [Download for Mac](https://sheafai.app/download)
 
-## A small yearly price
+## Pay once, no subscription
 
-Small businesses pay for plenty of software every month. Sheaf is free for 7 days, then Sheaf Pro is US$14.99 a year at launch for one Mac or US$34.99 for up to 3 Macs (plus tax where it applies), cancel anytime.
+Small businesses pay for plenty of software every month. Sheaf is free for 7 days, then Sheaf Pro is a one-time US$14.99 at launch for one Mac or US$34.99 for up to 3 Macs (plus tax where it applies). No subscription, nothing renews.
 
 ## Client files stay with you
 
@@ -94,7 +94,7 @@ Questions
 
 Is Sheaf a subscription?
 
-Sheaf Pro is a yearly plan: free for 7 days, then US$14.99 a year at launch. Without it, 3 actions a day stay free.
+No. Sheaf Pro is a one-time purchase: free for 7 days, then US$14.99 once at launch, yours for life. Without it, 3 actions a day stay free.
 
 Can I convert bank statements to Excel?
 
@@ -130,7 +130,7 @@ Draft, Confidential or your own words.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

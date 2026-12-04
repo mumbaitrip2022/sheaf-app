@@ -10,9 +10,9 @@ PDF Expert is an excellent reader and editor. But if your day is compress, merge
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
-**In short:** If you mainly compress, merge, split, sign, redact and convert PDFs, Sheaf does each in one drag from Finder for US$14.99 a year at launch. PDF Expert, by Readdle, is a full reader and editor with Yearly and Lifetime Premium plans; keep it if you edit text inside PDFs or annotate a lot. Updated 13 November 2026
+**In short:** If you mainly compress, merge, split, sign, redact and convert PDFs, Sheaf does each in one drag from Finder for a one-time US$14.99 at launch. PDF Expert, by Readdle, is a full reader and editor with Yearly and Lifetime Premium plans; keep it if you edit text inside PDFs or annotate a lot. Updated 13 November 2026
 
 Stays on your Mac
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 Side by side
 
@@ -56,7 +56,7 @@ Free, built into macOS.
 
 Drag the file, pause, let go.
 
-- Small yearly price, cancel anytime
+- Pay once, no subscription
 - Everything runs on your Mac
 - Compress, merge, sign, OCR, convert in one drag
 
@@ -66,7 +66,7 @@ Details
 
 |  | PDF Expert | Sheaf |
 | --- | --- | --- |
-| Plans | Premium Yearly or Lifetime; price shown in your currency on Readdle’s page; 30-day money-back guarantee | Free 7-day trial, then US$14.99 a year (launch price to 31 Dec 2026, then US$26.99), plus tax where it applies |
+| Plans | Premium Yearly or Lifetime; price shown in your currency on Readdle’s page; 30-day money-back guarantee | Free 7-day trial, then US$14.99 once (launch price to 31 Dec 2026, then US$26.99), no subscription, plus tax where it applies |
 | Platforms | Yearly: iPhone, iPad and Mac. Lifetime: Mac only | Mac only |
 | Edit text in a PDF | Yes | No |
 | How you start a job | Open the file in the app | Drag the file anywhere, pause, pick |
@@ -92,7 +92,7 @@ Questions
 
 Is there a cheaper alternative to PDF Expert on Mac?
 
-Preview is free for basics. Sheaf is US$14.99 a year at launch for everyday jobs like compress, merge, sign, redact and convert; it doesn’t edit text.
+Preview is free for basics. Sheaf is a one-time US$14.99 at launch for everyday jobs like compress, merge, sign, redact and convert; it doesn’t edit text.
 
 Does Sheaf edit PDF text like PDF Expert?
 
@@ -128,7 +128,7 @@ Free vs. one drag in Finder.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

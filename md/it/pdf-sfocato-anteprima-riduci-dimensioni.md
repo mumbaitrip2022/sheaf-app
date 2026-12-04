@@ -10,7 +10,7 @@ Hai esportato con Filtro Quartz › Riduci dimensioni file e la scansione non si
 
 [Scarica per Mac](https://sheafai.app/download)
 
-**Prova gratuita di 7 giorni** · poi 14,99 US$ all’anno · macOS 14+
+**Prova gratuita di 7 giorni** · poi 14,99 US$ una tantum · macOS 14+
 
 **In breve:** Il filtro «Riduci dimensioni file» di Anteprima riduce ogni immagine a bassa risoluzione con forte compressione JPEG, quindi testo scansionato, grafici e foto diventano sfocati; Apple avverte che la qualità può calare. Soluzione: una copia più delicata del filtro in Utility ColorSync (circa 150 pixel per pollice) o un’app con livelli di qualità come Sheaf (Compress › Balanced). Aggiornato il 27 novembre 2026
 
@@ -26,9 +26,9 @@ Originali intatti
 
 Ogni risultato è un nuovo file
 
-Prezzo annuale basso
+Pagamento unico
 
-Disdici quando vuoi
+Nessun abbonamento
 
 ## Perché Anteprima sfoca
 
@@ -77,7 +77,7 @@ Continua
 
 ## Il tuo prossimo PDF richiede un secondo.
 
-Trascina, fermati un attimo, rilascia. Gratis per 7 giorni, poi 14,99 US$ all’anno al lancio per un Mac (34,99 US$ per un massimo di 3 Mac).
+Trascina, fermati un attimo, rilascia. Gratis per 7 giorni, poi 14,99 US$ una tantum al lancio per un Mac (34,99 US$ per un massimo di 3 Mac). Nessun abbonamento.
 
 [Scarica per Mac](https://sheafai.app/download)
 

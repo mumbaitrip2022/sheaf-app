@@ -10,7 +10,7 @@ Le poids vient du contenu des pages, pas de leur nombre. Six causes expliquent p
 
 [Télécharger pour Mac](https://sheafai.app/download)
 
-**Essai gratuit de 7 jours** · puis 14,99 $ US par an · macOS 14+
+**Essai gratuit de 7 jours** · puis 14,99 $ US en une fois · macOS 14+
 
 **En bref :** Un PDF est surtout lourd à cause des images : scans couleur en haute résolution ou photos de téléphone en pleine taille. Autres causes : polices intégrées, historique de modifications enregistré, pièces jointes et calques de formulaire. Compresser allège les images, « Supprimer les données cachées » retire l’historique et les pièces jointes, « Aplatir » fond les calques dans la page. Mis à jour le 27 novembre 2026
 
@@ -26,9 +26,9 @@ Originaux intacts
 
 Chaque résultat est un nouveau fichier
 
-Petit prix annuel
+Un seul paiement
 
-Résiliable à tout moment
+Sans abonnement
 
 ## Les six causes habituelles
 
@@ -75,7 +75,7 @@ Pour aller plus loin
 
 ## Votre prochain PDF prendra une seconde.
 
-Glissez, marquez une pause, relâchez. Gratuit 7 jours, puis 14,99 $ US par an au lancement pour un Mac (34,99 $ US pour 3 Mac maximum).
+Glissez, marquez une pause, relâchez. Gratuit 7 jours, puis 14,99 $ US en une fois au lancement pour un Mac (34,99 $ US pour 3 Mac maximum). Sans abonnement.
 
 [Télécharger pour Mac](https://sheafai.app/download)
 

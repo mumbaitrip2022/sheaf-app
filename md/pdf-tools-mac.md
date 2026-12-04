@@ -13,7 +13,7 @@ Compress, merge, split, sign, redact, convert, OCR and more. Each one opens arou
 
 29 toolsNo uploadNo accountFree for 7 days
 
-Sheaf puts more than twenty PDF and image tools in one place: start dragging a file, pause, and choose. Everything runs on the Mac with no upload or account, free for 7 days and then US$14.99 a year at launch.
+Sheaf puts more than twenty PDF and image tools in one place: start dragging a file, pause, and choose. Everything runs on the Mac with no upload or account, free for 7 days and then a one-time US$14.99 at launch.
 
 ## Shrink and send
 

@@ -10,7 +10,7 @@ Vacaturesites, overheidsloketten, hogescholen: elke site heeft een harde limiet,
 
 [Download voor Mac](https://sheafai.app/download)
 
-**7 dagen gratis** · daarna US$ 14,99 per jaar · macOS 14+
+**7 dagen gratis** · daarna eenmalig US$ 14,99 · macOS 14+
 
 **Kort gezegd:** Om een pdf op de Mac te verkleinen tot 1 MB, zet je in Sheaf één keer Settings › Upload limit op 1 MB. Sleep daarna de pdf, wacht even en kies Compress › Fit 1 MB. Sheaf verlaagt de beeldkwaliteit stap voor stap tot het bestand past, en tekst blijft tekst. Lukt het niet, dan maakt Split op grootte delen die elk passen. Bijgewerkt op 27 november 2026
 
@@ -26,9 +26,9 @@ Origineel blijft
 
 Elk resultaat is een nieuw bestand
 
-Lage jaarprijs
+Eenmalig betalen
 
-Altijd opzegbaar
+Geen abonnement
 
 Zo werkt het
 
@@ -36,7 +36,7 @@ Zo werkt het
 
 1. 01**Kies de limiet**
 
-Settings › Upload limit: 500 KB, 1, 2, 5 of 10 MB.
+Settings › Upload limit: 100 KB, 200 KB, 500 KB, 1, 2, 5 of 10 MB.
 
 2. 02**Slepen en even wachten**
 
@@ -62,6 +62,10 @@ De grootte hangt af van wat er op de pagina’s staat, niet van hoeveel het er z
 
 Een kleurenscan van 40 pagina’s wordt niet leesbaar 500 KB; geen enkel programma doet dat eerlijk. Wat helpt: splitsen in delen die elk passen, alleen de gevraagde pagina’s houden, of opnieuw scannen in zwart-wit, dat is veel kleiner dan kleur.
 
+## 100 KB en 200 KB
+
+Sommige formulieren vragen 100 of 200 KB. Kies die grootte onder Settings › Upload limit. Korte documenten hebben de meeste kans; stuur bij lange alleen de gevraagde pagina’s.
+
 ## Controleer voor het uploaden
 
 Afhankelijk van de site is 1 MB 1.000.000 of 1.048.576 bytes. Sheaf mikt onder het kleinste getal, dus het bestand past in beide gevallen. Het resultaat toont altijd de nieuwe grootte.
@@ -80,6 +84,10 @@ Kan het ook 500 KB worden?
 
 Ja, met de limiet 500 KB. Tekst-pdf’s en korte scans passen; lange kleurenscans moet je misschien splitsen.
 
+En 100 of 200 KB?
+
+Ja, onder Settings › Upload limit. Korte documenten hebben de meeste kans; lange moet je misschien splitsen.
+
 Wordt de tekst wazig?
 
 Nee. Tekst blijft tekst; alleen afbeeldingen en scans worden kleiner.
@@ -96,7 +104,7 @@ Verder lezen
 
 ## Je volgende pdf kost één seconde.
 
-Slepen, even wachten, loslaten. 7 dagen gratis, daarna US$ 14,99 per jaar bij de lancering voor één Mac (US$ 34,99 voor maximaal 3 Macs).
+Slepen, even wachten, loslaten. 7 dagen gratis, daarna eenmalig US$ 14,99 bij de lancering voor één Mac (US$ 34,99 voor maximaal 3 Macs). Geen abonnement.
 
 [Download voor Mac](https://sheafai.app/download)
 

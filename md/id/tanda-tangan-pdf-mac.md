@@ -10,7 +10,7 @@ Tak perlu cetak, tanda tangan, lalu pindai lagi. Begini cara menandatangani PDF 
 
 [Unduh untuk Mac](https://sheafai.app/download)
 
-**Gratis 7 hari** · lalu US$14,99 per tahun · macOS 14+
+**Gratis 7 hari** · lalu sekali bayar US$14,99 · macOS 14+
 
 **Singkatnya:** Untuk menandatangani PDF di Mac, seret file, berhenti sejenak, pilih Tanda tangan di Sheaf, lalu seret tanda tangan tersimpan ke halaman. Tanda tangan hanya disimpan di Mac Anda, dan Sheaf membuat salinan bertanda tangan yang baru. Diperbarui 18 November 2026
 
@@ -26,9 +26,9 @@ Asli tetap utuh
 
 Setiap hasil adalah file baru
 
-Harga tahunan kecil
+Sekali bayar
 
-Batalkan kapan saja
+Tanpa langganan
 
 Caranya
 
@@ -104,7 +104,7 @@ Bisa. Seret bersamaan dan pilih Tanda tangan; tanda tangan diletakkan di posisi 
 
 ## PDF Anda berikutnya cukup sedetik.
 
-Seret, berhenti sejenak, lepas. Gratis 7 hari, lalu harga peluncuran US$14,99 per tahun untuk satu Mac (US$34,99 untuk hingga 3 Mac).
+Seret, berhenti sejenak, lepas. Gratis 7 hari, lalu harga peluncuran sekali bayar US$14,99 untuk satu Mac (US$34,99 untuk hingga 3 Mac). Tanpa langganan.
 
 [Unduh untuk Mac](https://sheafai.app/download)
 

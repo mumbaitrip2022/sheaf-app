@@ -10,7 +10,7 @@ url: https://sheafai.app/zh-hant/pdf-yasuo-dao-1mb-mac
 
 [下載 Mac 版](https://sheafai.app/download)
 
-**免費試用 7 天** · 之後每年 14.99 美元 · macOS 14+
+**免費試用 7 天** · 之後一次買斷 14.99 美元 · macOS 14+
 
 **簡單來說：** 在 Mac 上把 PDF 壓縮到 1MB：先在 Sheaf 的 Settings › Upload limit 設為 1 MB（只要一次），然後拖曳 PDF、稍停，選擇 Compress › Fit 1 MB。Sheaf 會逐步降低圖片品質直到檔案達標，文字始終維持為文字。還是太大，就用 Split 依大小分割成每份都達標的檔案。 更新於 2026年11月27日
 
@@ -26,9 +26,9 @@ url: https://sheafai.app/zh-hant/pdf-yasuo-dao-1mb-mac
 
 每個結果都是新檔案
 
-年費實惠
+一次買斷
 
-隨時取消
+無需訂閱
 
 使用方式
 
@@ -36,7 +36,7 @@ url: https://sheafai.app/zh-hant/pdf-yasuo-dao-1mb-mac
 
 1. 01**選擇上限**
 
-Settings › Upload limit：500 KB、1、2、5 或 10 MB。
+Settings › Upload limit：100 KB、200 KB、500 KB、1、2、5 或 10 MB。
 
 2. 02**拖曳並稍停**
 
@@ -62,6 +62,10 @@ Compress › Fit 1 MB。較小的副本會出現在原檔旁邊。
 
 40 頁的彩色掃描檔不可能在清楚可讀的情況下變成 500KB，任何工具都做不到。有用的做法：分割成每份都達標的檔案、只保留要求的頁面，或改用黑白重新掃描，黑白比彩色小得多。
 
+## 100KB 和 200KB
+
+有些表單要求 100KB 或 200KB。在 Settings › Upload limit 選擇對應大小。頁數少的檔案最容易達標；頁數多時，只上傳要求的頁面。
+
 ## 上傳前確認
 
 不同網站對 1MB 的算法不同：1,000,000 位元組或 1,048,576 位元組。Sheaf 以較小的數字為目標，所以兩種都能通過。結果一定會顯示新的大小。
@@ -80,6 +84,10 @@ Mac 上怎麼把 PDF 壓到 1MB 以下？
 
 能，把上限設為 500 KB。文字 PDF 和短的掃描檔可以達標，長的彩色掃描檔可能需要分割。
 
+能壓到 100KB 或 200KB 嗎？
+
+能，在 Settings › Upload limit 中選擇。頁數少的檔案最容易達標，長檔案可能需要分割。
+
 文字會變模糊嗎？
 
 不會。文字仍是文字，只壓縮圖片和掃描頁。
@@ -96,7 +104,7 @@ Mac 上怎麼把 PDF 壓到 1MB 以下？
 
 ## 下一份 PDF，只要一秒。
 
-拖移、停一下、放開。免費試用 7 天，之後首發價每年 14.99 美元（1 台 Mac），最多 3 台 Mac 為每年 34.99 美元。
+拖移、停一下、放開。免費試用 7 天，之後首發價一次買斷 14.99 美元（1 台 Mac），最多 3 台 Mac 為 34.99 美元。不是訂閱。
 
 [下載 Mac 版](https://sheafai.app/download)
 

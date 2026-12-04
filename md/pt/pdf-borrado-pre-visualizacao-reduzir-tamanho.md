@@ -10,7 +10,7 @@ Exportou com Filtro Quartz › Reduzir Tamanho do Arquivo e a digitalização fi
 
 [Baixar para Mac](https://sheafai.app/download)
 
-**7 dias grátis** · depois US$ 14,99 por ano · macOS 14+
+**7 dias grátis** · depois US$ 14,99, pagamento único · macOS 14+
 
 **Resumindo:** O filtro “Reduzir Tamanho do Arquivo” da Pré-Visualização reduz cada imagem a baixa resolução com forte compressão JPEG, por isso texto digitalizado, gráficos e fotos ficam borrados; a Apple avisa que a qualidade pode cair. Solução: uma cópia mais suave do filtro no Utilitário ColorSync (cerca de 150 pixels por polegada) ou um app com níveis de qualidade como o Sheaf (Compress › Balanced). Atualizado em 27 de novembro de 2026
 
@@ -26,9 +26,9 @@ Originais intactos
 
 Cada resultado é um novo arquivo
 
-Preço anual baixo
+Pagamento único
 
-Cancele quando quiser
+Sem assinatura
 
 ## Por que a Pré-Visualização borra
 
@@ -77,7 +77,7 @@ Continue
 
 ## Seu próximo PDF leva um segundo.
 
-Arraste, pause, solte. Grátis por 7 dias e depois US$ 14,99 por ano no lançamento, para um Mac (US$ 34,99 para até 3 Macs).
+Arraste, pause, solte. Grátis por 7 dias e depois pagamento único de US$ 14,99 no lançamento, para um Mac (US$ 34,99 para até 3 Macs). Sem assinatura.
 
 [Baixar para Mac](https://sheafai.app/download)
 

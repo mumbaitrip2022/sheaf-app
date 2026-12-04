@@ -10,7 +10,7 @@ You exported with Quartz Filter › Reduce File Size and the scan is now unreada
 
 [Download for Mac](https://sheafai.app/download)
 
-**Free 7-day trial** · then US$14.99 a year at launch · macOS 14+
+**Free 7-day trial** · then a one-time US$14.99 at launch · macOS 14+
 
 **In short:** Preview’s Reduce File Size filter scales every image down to a low resolution with strong JPEG compression, so scanned text, charts and photos turn blurry; Apple notes the result may be lower quality. Fix it by making a gentler copy of the filter in ColorSync Utility (about 150 pixels per inch), or use an app with quality levels, such as Sheaf’s Compress › Balanced. Updated 27 November 2026
 
@@ -26,9 +26,9 @@ Originals untouched
 
 Every result is a new file
 
-Low yearly price
+Pay once
 
-Cancel anytime
+No subscription
 
 **Sheaf for Mac**
 
@@ -107,7 +107,7 @@ Eight apps compared, with prices.
 
 ## Your next PDF takes one second.
 
-Drag it, pause, let go. Free for 7 days, then US$14.99 a year at launch for one Mac (US$34.99 for 3 Macs).
+Drag it, pause, let go. Free for 7 days, then a one-time US$14.99 at launch for one Mac (US$34.99 for 3 Macs).
 
 [Download for Mac](https://sheafai.app/download)
 

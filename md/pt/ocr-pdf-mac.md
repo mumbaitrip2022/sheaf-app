@@ -10,7 +10,7 @@ Um PDF digitalizado é só uma imagem: o Spotlight não acha nada, o ⌘F també
 
 [Baixar para Mac](https://sheafai.app/download)
 
-**7 dias grátis** · depois US$ 14,99 por ano · macOS 14+
+**7 dias grátis** · depois US$ 14,99, pagamento único · macOS 14+
 
 **Resumindo:** Para fazer OCR em um PDF no Mac, arraste a digitalização, pause e escolha “Tornar pesquisável” no Sheaf. Cada página é lida pelo reconhecimento de texto do macOS, no aparelho; a cópia fica idêntica, mas dá para buscar e copiar. O Texto ao Vivo do Pré-Visualização não salva um PDF pesquisável. Atualizado em 13 de novembro de 2026
 
@@ -26,9 +26,9 @@ Originais intactos
 
 Cada resultado é um novo arquivo
 
-Preço anual baixo
+Pagamento único
 
-Cancele quando quiser
+Sem assinatura
 
 Como funciona
 
@@ -114,7 +114,7 @@ Continue
 
 ## Seu próximo PDF leva um segundo.
 
-Arraste, pause, solte. Grátis por 7 dias e depois US$ 14,99 por ano no lançamento, para um Mac (US$ 34,99 para até 3 Macs).
+Arraste, pause, solte. Grátis por 7 dias e depois pagamento único de US$ 14,99 no lançamento, para um Mac (US$ 34,99 para até 3 Macs). Sem assinatura.
 
 [Baixar para Mac](https://sheafai.app/download)
 

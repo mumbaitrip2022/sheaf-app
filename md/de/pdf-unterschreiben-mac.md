@@ -10,7 +10,7 @@ Mietverträge, Angebote, Formulare: Unterschrift einmal zeichnen und genau dort 
 
 [Für Mac laden](https://sheafai.app/download)
 
-**7 Tage kostenlos** · danach 14,99 US$ pro Jahr · macOS 14+
+**7 Tage kostenlos** · danach einmalig 14,99 US$ · macOS 14+
 
 **Kurz gesagt:** Um ein PDF am Mac zu unterschreiben, zieh es, warte kurz und wähle in Sheaf „Unterschreiben“, dann zieh deine gespeicherte Unterschrift auf die Seite. Sie bleibt nur auf deinem Mac; Sheaf speichert eine neue, unterschriebene Kopie. Aktualisiert am 13. November 2026
 
@@ -26,9 +26,9 @@ Original bleibt
 
 Jedes Ergebnis ist eine neue Datei
 
-Kleiner Jahrespreis
+Einmal zahlen
 
-Jederzeit kündbar
+Kein Abo
 
 So geht’s
 
@@ -104,7 +104,7 @@ Ja. Zieh sie zusammen und wähle „Unterschreiben“; die Unterschrift kommt be
 
 ## Dein nächstes PDF dauert eine Sekunde.
 
-Ziehen, kurz warten, loslassen. 7 Tage kostenlos, danach zum Start 14,99 US$ pro Jahr für einen Mac (34,99 US$ für bis zu 3 Macs).
+Ziehen, kurz warten, loslassen. 7 Tage kostenlos, danach zum Start einmalig 14,99 US$ für einen Mac (34,99 US$ für bis zu 3 Macs). Kein Abo.
 
 [Für Mac laden](https://sheafai.app/download)
 

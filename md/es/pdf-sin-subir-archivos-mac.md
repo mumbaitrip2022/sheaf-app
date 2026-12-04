@@ -10,7 +10,7 @@ Los documentos que arreglamos con prisa en una web son justo los más delicados:
 
 [Descargar para Mac](https://sheafai.app/download)
 
-**Prueba gratis de 7 días** · después 14,99 US$ al año · macOS 14+
+**Prueba gratis de 7 días** · después 14,99 US$, pago único · macOS 14+
 
 **En resumen:** Sheaf es una app para Mac que comprime, une, divide, firma, oculta datos, hace buscables con OCR y convierte PDF por completo en tu Mac. Los archivos nunca se suben, no hay cuenta y cada acción funciona sin wifi. Sheaf solo se conecta para comprobar la licencia y buscar actualizaciones, sin enviar ningún documento. Actualizado el 13 de noviembre de 2026
 
@@ -26,9 +26,9 @@ Originales intactos
 
 Cada resultado es un archivo nuevo
 
-Precio anual bajo
+Un solo pago
 
-Cancela cuando quieras
+Sin suscripción
 
 Tus opciones en Mac
 
@@ -126,7 +126,7 @@ Sigue leyendo
 
 ## Tu próximo PDF tarda un segundo.
 
-Arrastra, haz una pausa, suelta. Gratis 7 días y después 14,99 US$ al año en el lanzamiento para un Mac (34,99 US$ para hasta 3 Mac).
+Arrastra, haz una pausa, suelta. Gratis 7 días y después un solo pago de 14,99 US$ en el lanzamiento para un Mac (34,99 US$ para hasta 3 Mac). Sin suscripción.
 
 [Descargar para Mac](https://sheafai.app/download)
 
